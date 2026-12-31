@@ -1,0 +1,421 @@
+{
+  "generatedAt": "2026-12-31",
+  "provider": "Google Gemma 4 (local via Ollama)",
+  "model": "gemma4:26b",
+  "modelDigest": "001e5dafc3c77684",
+  "parameterSize": "25.2B",
+  "quantization": "Q4_K_M",
+  "ollamaVersion": "0.40.22",
+  "reasonLocal": "Consumer Gemini API (ai.google.dev) is region-restricted in Hong Kong, so inference ran locally on RTX 4090.",
+  "telemetry": {
+    "requests": 4,
+    "elapsedSeconds": 21.15,
+    "promptTokens": 10893,
+    "evalTokens": 4875,
+    "reposExpected": 81,
+    "reposClassified": 81,
+    "retriedCount": 0,
+    "droppedUnknownNames": [],
+    "stillMissing": []
+  },
+  "themes": [
+    {
+      "name": "Game Mods & Addons",
+      "count": 17,
+      "description": "WoW Ascension Lua addons, RimWorld tools, Palworld schemas, Football Manager modding."
+    },
+    {
+      "name": "Media, Audio & 3D Tools",
+      "count": 17,
+      "description": "Audio restoration, ebook/audiobook alignment, G-code/3D printing, image/video/vector processing."
+    },
+    {
+      "name": "AI & Agent Tooling",
+      "count": 14,
+      "description": "LLM loops, MCP tooling, ComfyUI/VLM quality gates, agent conformance, research daemons."
+    },
+    {
+      "name": "Security & Supply Chain",
+      "count": 12,
+      "description": "Package auditing, provenance, secret linting, CI/GitHub Actions guards, dependency risk gates."
+    },
+    {
+      "name": "Dev Tooling & Apps",
+      "count": 11,
+      "description": "Editor plugins, cache managers, standalone CLIs, static sites, migrations, and general software."
+    },
+    {
+      "name": "Home & Self-Hosted Infra",
+      "count": 10,
+      "description": "Home Assistant, Frigate NVR, Immich, self-hosted operational apps and storage utilities."
+    }
+  ],
+  "repoClassifications": {
+    ".github": {
+      "theme": "Dev Tooling & Apps",
+      "summary": "Default community health files for the Booyaka101 user"
+    },
+    "Booyaka101": {
+      "theme": "Dev Tooling & Apps",
+      "summary": "A personal profile README repository"
+    },
+    "CCTracker": {
+      "theme": "Game Mods & Addons",
+      "summary": "Crowd control and interrupt tracker for WoW Ascension"
+    },
+    "FirstLogin": {
+      "theme": "Game Mods & Addons",
+      "summary": "Minecraft plugin that displays a message upon a players first login"
+    },
+    "Scrap": {
+      "theme": "Game Mods & Addons",
+      "summary": "Junk seller addon for WoW Ascension featuring Bagnon and AdiBags integration."
+    },
+    "actions-attic": {
+      "theme": "Security & Supply Chain",
+      "summary": "Archives GitHub Actions runs and jobs with provenance and DSSE attestations"
+    },
+    "agent-plugins-conformance-kit": {
+      "theme": "AI & Agent Tooling",
+      "summary": "Conformance test suite for Agent Plugins 1.0.0 client loaders."
+    },
+    "agentscript-nvim": {
+      "theme": "Dev Tooling & Apps",
+      "summary": "Neovim plugin providing syntax highlighting and LSP support for Salesforce Agent Scripts."
+    },
+    "amspaint": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Semantic multi-color STL-to-3MF auto-painter for 3D printing"
+    },
+    "booyaka101.github.io": {
+      "theme": "Dev Tooling & Apps",
+      "summary": "Landing page for tools regarding Home Assistant, ESLint, and npm security"
+    },
+    "breakdig": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Identifies drum-only bars in music and exports them as SP-404 loops."
+    },
+    "caps-brief": {
+      "theme": "AI & Agent Tooling",
+      "summary": "AI morning briefing appended to Capacities Daily Notes"
+    },
+    "cargo-witness": {
+      "theme": "Security & Supply Chain",
+      "summary": "Detects Rust supply-chain attacks by diffing crate artifacts against git source"
+    },
+    "chronoscast": {
+      "theme": "Home & Self-Hosted Infra",
+      "summary": "Local household energy and solar load forecaster for Home Assistant"
+    },
+    "clearcombattext": {
+      "theme": "Game Mods & Addons",
+      "summary": "Provides readable scrolling combat text for WoW via Lua"
+    },
+    "comfy-import-guard": {
+      "theme": "AI & Agent Tooling",
+      "summary": "Predicts ComfyUI custom-node import breakage caused by internal changes"
+    },
+    "comfyui-node-safety-check": {
+      "theme": "Security & Supply Chain",
+      "summary": "Browser-based static analysis safety check for ComfyUI custom nodes"
+    },
+    "comfyui-node-safety-test-fixtures": {
+      "theme": "Security & Supply Chain",
+      "summary": "Static test fixtures mirroring attack patterns for a ComfyUI safety scanner"
+    },
+    "comfyui-vlm-gates": {
+      "theme": "AI & Agent Tooling",
+      "summary": "Multi-VLM consensus gates and quality scoring for AI image pipelines"
+    },
+    "comfyui-workflow-rescue": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Browser-based recovery tool for ComfyUI workflows embedded in video files"
+    },
+    "cse-bridge": {
+      "theme": "Home & Self-Hosted Infra",
+      "summary": "Self-hosted drop-in replacement for Google Custom Search API using SearXNG"
+    },
+    "cutloom": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Raster-to-vector and CAM cut-prep toolkit for embroidery and laser-cutting"
+    },
+    "delveforge": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Converts TTRPG dungeon PDFs into player maps and VTT modules"
+    },
+    "diskstack": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Merges multiple floppy disk dumps into a single best possible image."
+    },
+    "doze": {
+      "theme": "AI & Agent Tooling",
+      "summary": "Uses local Gemma to teach and reuse recurring chore mappings"
+    },
+    "earforge": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Local GPU workbench for transcribing recordings into multi-instrument MIDI."
+    },
+    "economy-guardian": {
+      "theme": "Game Mods & Addons",
+      "summary": "An economy add on for World of Warcraft"
+    },
+    "eslint10-matrix": {
+      "theme": "Dev Tooling & Apps",
+      "summary": "Provides a compatibility matrix for upgrading repositories to ESLint 10."
+    },
+    "estian-tattler": {
+      "theme": "Game Mods & Addons",
+      "summary": "A RimWorld colony tabloid using Claude Agent SDK for data citation"
+    },
+    "fm27-patchguard": {
+      "theme": "Game Mods & Addons",
+      "summary": "Cross-platform mod manager and diagnostic tool for Football Manager 27"
+    },
+    "focuspull": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "CLI for metric video depth and rack-focus bokeh rendering"
+    },
+    "foleymatch": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Local video-to-SFX tool and sound library vault"
+    },
+    "foreversniper": {
+      "theme": "Game Mods & Addons",
+      "summary": "An auction deal sniper for WoW that learns market prices"
+    },
+    "frigate-recap": {
+      "theme": "Home & Self-Hosted Infra",
+      "summary": "Creates a single MP4 digest from daily Frigate NVR events"
+    },
+    "frigate-tier": {
+      "theme": "Home & Self-Hosted Infra",
+      "summary": "Moves old Frigate NVR recordings to slower storage while maintaining playability."
+    },
+    "fudog-js": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Preview NDI feeds on a discovery server in Linux Go apps"
+    },
+    "gainmap-audit": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Detects photos that lost HDR gain map metadata during editing"
+    },
+    "gemcatch": {
+      "theme": "AI & Agent Tooling",
+      "summary": "CLI for background execution of Gemini Interactions API research prompts"
+    },
+    "ghas-free-pack": {
+      "theme": "Security & Supply Chain",
+      "summary": "Free security scanning for Shell, Dockerfiles, Terraform, and PHP"
+    },
+    "grok-loop-kit": {
+      "theme": "AI & Agent Tooling",
+      "summary": "Context compaction for xAI Responses API agent loops"
+    },
+    "grokscope": {
+      "theme": "AI & Agent Tooling",
+      "summary": "CLI tool providing real-time developer intelligence from X using Grok 4.5."
+    },
+    "grooveclean": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Removes clicks and crackle from vinyl and 78rpm audio transfers."
+    },
+    "hass-breakage-radar": {
+      "theme": "Home & Self-Hosted Infra",
+      "summary": "Detects breaking changes in Home Assistant custom integrations via daily HACS crawls."
+    },
+    "immich-moments": {
+      "theme": "Home & Self-Hosted Infra",
+      "summary": "Provides scene, face, and speech search for videos in Immich libraries."
+    },
+    "immich-triage": {
+      "theme": "Home & Self-Hosted Infra",
+      "summary": "Web app and CLI for ranking and triaging Immich photo duplicates."
+    },
+    "linepatch": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Audio surgery workbench for spoken-word and sung-lyric processing"
+    },
+    "llm-judge-blind-spot": {
+      "theme": "AI & Agent Tooling",
+      "summary": "Tests if LLM judges notice planted errors in Kaggle Benchmark tasks"
+    },
+    "manyhands": {
+      "theme": "AI & Agent Tooling",
+      "summary": "Runs local OCR models to identify disagreements in handwriting recognition"
+    },
+    "mcp-app-debug": {
+      "theme": "AI & Agent Tooling",
+      "summary": "Local debug host for Model Context Protocol applications"
+    },
+    "mcp-vet": {
+      "theme": "AI & Agent Tooling",
+      "summary": "Scans MCP server source for patterns breaking the 2026 Model Context Protocol spec."
+    },
+    "npm-install-census": {
+      "theme": "Security & Supply Chain",
+      "summary": "Daily census of scripts running at npm install time"
+    },
+    "npm-script-lens": {
+      "theme": "Security & Supply Chain",
+      "summary": "Analyzes npm install scripts to inspect behavior and resolved provenance identity."
+    },
+    "pal-schema-collect": {
+      "theme": "Game Mods & Addons",
+      "summary": "Validates PalSchema Schema Generator output and submits it to a hub"
+    },
+    "palschema-hub": {
+      "theme": "Game Mods & Addons",
+      "summary": "Community schema registry and validator for Palworld PalSchema raw-table mods."
+    },
+    "pmpt-eject": {
+      "theme": "Dev Tooling & Apps",
+      "summary": "Tool to rescue and hot-fix OpenAI reusable prompt objects"
+    },
+    "pnpm11-ci-guard": {
+      "theme": "Security & Supply Chain",
+      "summary": "Detects and fixes pnpm v11 failure patterns in CI workflows"
+    },
+    "porter": {
+      "theme": "Dev Tooling & Apps",
+      "summary": "Declarative deployment system that carries files and commands to remote servers."
+    },
+    "quackworks": {
+      "theme": "Game Mods & Addons",
+      "summary": "A pure-Lua mod loader and expansion set for CorsixTH"
+    },
+    "readalign": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Creates EPUB 3 files with Media Overlays from audiobooks and ebooks."
+    },
+    "rim-loadorder-agent": {
+      "theme": "Game Mods & Addons",
+      "summary": "An agent that explains RimWorld mod errors using Claude Agent SDK"
+    },
+    "rimbisect": {
+      "theme": "Game Mods & Addons",
+      "summary": "Identifies problematic RimWorld mods by relaunching the game on load order halves."
+    },
+    "rimpatch": {
+      "theme": "Game Mods & Addons",
+      "summary": "Finds broken RimWorld PatchOperations without launching the game"
+    },
+    "rimsave-xray": {
+      "theme": "Game Mods & Addons",
+      "summary": "Analyzes RimWorld save files to identify performance bloat and lag"
+    },
+    "roomscale": {
+      "theme": "AI & Agent Tooling",
+      "summary": "Offline desktop room planner powered by Molmo3-4B"
+    },
+    "roomtwin": {
+      "theme": "Home & Self-Hosted Infra",
+      "summary": "Home Assistant card displaying 3D room scans with pinned sensors."
+    },
+    "runner-drift": {
+      "theme": "Security & Supply Chain",
+      "summary": "Detects and reports GitHub Actions runner-image tool drift"
+    },
+    "rust-symbol-audit": {
+      "theme": "Security & Supply Chain",
+      "summary": "Triage gate for Rust dependency PRs that inspects symbols and provenance."
+    },
+    "rust-symbol-audit-demo": {
+      "theme": "Security & Supply Chain",
+      "summary": "Demo of a GitHub Action that posts capability diffs on Cargo.lock bumps"
+    },
+    "scanverdict": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Identifies video scan types and cadences to verify restoration fixes"
+    },
+    "shoebox": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Batch photo-archive restorer with colorization and face restoration capabilities."
+    },
+    "shopify-upseller": {
+      "theme": "Dev Tooling & Apps",
+      "summary": "Local upsell rules engine for testing Shopify product page and cart upsells"
+    },
+    "shoptill-pos": {
+      "theme": "Dev Tooling & Apps",
+      "summary": "Open-source WooCommerce point of sale WordPress plugin and browser till"
+    },
+    "studio-os": {
+      "theme": "Home & Self-Hosted Infra",
+      "summary": "Self-hosted studio management software for booking and memberships for fitness businesses."
+    },
+    "thedailyfable": {
+      "theme": "AI & Agent Tooling",
+      "summary": "Daily generative art pieces made end-to-end by AI"
+    },
+    "ts7-compat-guard": {
+      "theme": "Dev Tooling & Apps",
+      "summary": "Scanner for TypeScript 7.0 and tsgo readiness including compiler-API dependency checks."
+    },
+    "unjxld": {
+      "theme": "Home & Self-Hosted Infra",
+      "summary": "Converts Samsung Expert RAW files to JPEG-XL for self-hosted photo managers"
+    },
+    "uv-cache-warden": {
+      "theme": "Dev Tooling & Apps",
+      "summary": "Enforces a size budget on the uv package cache using LRU eviction."
+    },
+    "vaseweld": {
+      "theme": "Media, Audio & 3D Tools",
+      "summary": "Welds two G-code files to enable mid-print spiral vase mode transitions."
+    },
+    "whyhidden": {
+      "theme": "Game Mods & Addons",
+      "summary": "Shows which values the WoW client hides from addons"
+    },
+    "wow-addon-sim": {
+      "theme": "Game Mods & Addons",
+      "summary": "Runs WoW addons headlessly to catch Lua errors without the client"
+    },
+    "wow-secret-lint": {
+      "theme": "Security & Supply Chain",
+      "summary": "Finds Secret Value violations in WoW retail Lua addons via CLI."
+    }
+  },
+  "headline": "A massive Q3-Q4 surge driven by automation tooling, security audits, and home infrastructure monitoring.",
+  "patterns": [
+    {
+      "title": "Automated Infrastructure Auditing",
+      "observation": "The developer builds tools to detect breaking changes in large ecosystems before they impact users.",
+      "evidence": "hass-breakage-radar (79 stars) crawls 7,526 HACS repos for Home Assistant compatibility."
+    },
+    {
+      "title": "Supply Chain Security Focus",
+      "observation": "Significant effort is directed toward inspecting package manager behaviors and dependency risks.",
+      "evidence": "npm-script-lens and rust-symbol-audit analyze install scripts and compiled symbols for capability creep."
+    },
+    {
+      "title": "Agentic Tooling and Conformance",
+      "observation": "Development shifted toward ensuring AI agents and MCP servers adhere to strict protocol specifications.",
+      "evidence": "agent-plugins-conformance-kit and mcp-vet address the 2026-07-28 Model Context Protocol spec."
+    },
+    {
+      "title": "Niche Media and Modding Utilities",
+      "observation": "A consistent secondary stream of work supports specialized media processing and game modding.",
+      "evidence": "vaseweld (G-code), readalign (EPUB 3), and Scrap (WoW Ascension) represent these domains."
+    }
+  ],
+  "blindSpots": [
+    "Extreme workload volatility with 1,268 contributions in December following a quiet Q1.",
+    "Heavy reliance on Python (27 repos) and JavaScript (18 repos) compared to lower Rust usage.",
+    "Low engagement in peer review, with only 8 PR reviews recorded against 986 PRs."
+  ],
+  "monthNotes": {
+    "2026-01": "Zero contributions and no new repositories recorded.",
+    "2026-02": "Single contribution made to an existing repository.",
+    "2026-03": "Minimal activity with only one contribution recorded.",
+    "2026-04": "Activity increased with 13 contributions and two new WoW addons.",
+    "2026-05": "Shift toward AI tooling with 96 contributions and ComfyUI work.",
+    "2026-06": "Focus on upstream contributions and plumbing with 69 contributions.",
+    "2026-07": "128-day streak begins with 367 contributions and 13 DEV posts.",
+    "2026-08": "High output of 763 contributions including the launch of breakage-radar.",
+    "2026-09": "Peak repo creation month with 19 new original repositories.",
+    "2026-10": "Activity slowed to 407 contributions during Hacktoberfest.",
+    "2026-11": "The 128-day streak concluded with 218 contributions.",
+    "2026-12": "Massive year-end surge with 1,268 contributions and peak daily output."
+  }
+}

@@ -1,0 +1,6241 @@
+{
+  "generatedAt": "2026-12-31",
+  "author": {
+    "name": "Christo Bosch",
+    "handle": "Booyaka101",
+    "githubUrl": "https://github.com/Booyaka101",
+    "devUrl": "https://dev.to/booyaka101"
+  },
+  "summary": {
+    "totalContributions": 3910,
+    "commits": 2754,
+    "pullRequests": 986,
+    "issues": 55,
+    "reviews": 8,
+    "activeDays": 211,
+    "totalDays": 365,
+    "longestStreak": 128,
+    "streakStart": "2026-07-16",
+    "streakEnd": "2026-11-20",
+    "peakDate": "2026-12-22",
+    "peakCount": 172,
+    "publicReposActive": 113,
+    "originalReposActive": 81,
+    "originalReposCreated": 76,
+    "forksActive": 32,
+    "totalStars": 130,
+    "devPosts": 33,
+    "devReactions": 28,
+    "devComments": 16,
+    "challengeEntries": 6
+  },
+  "calendarWeeks": [
+    [
+      {
+        "date": "2026-01-01",
+        "count": 0
+      },
+      {
+        "date": "2026-01-02",
+        "count": 0
+      },
+      {
+        "date": "2026-01-03",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-01-04",
+        "count": 0
+      },
+      {
+        "date": "2026-01-05",
+        "count": 0
+      },
+      {
+        "date": "2026-01-06",
+        "count": 0
+      },
+      {
+        "date": "2026-01-07",
+        "count": 0
+      },
+      {
+        "date": "2026-01-08",
+        "count": 0
+      },
+      {
+        "date": "2026-01-09",
+        "count": 0
+      },
+      {
+        "date": "2026-01-10",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-01-11",
+        "count": 0
+      },
+      {
+        "date": "2026-01-12",
+        "count": 0
+      },
+      {
+        "date": "2026-01-13",
+        "count": 0
+      },
+      {
+        "date": "2026-01-14",
+        "count": 0
+      },
+      {
+        "date": "2026-01-15",
+        "count": 0
+      },
+      {
+        "date": "2026-01-16",
+        "count": 0
+      },
+      {
+        "date": "2026-01-17",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-01-18",
+        "count": 0
+      },
+      {
+        "date": "2026-01-19",
+        "count": 0
+      },
+      {
+        "date": "2026-01-20",
+        "count": 0
+      },
+      {
+        "date": "2026-01-21",
+        "count": 0
+      },
+      {
+        "date": "2026-01-22",
+        "count": 0
+      },
+      {
+        "date": "2026-01-23",
+        "count": 0
+      },
+      {
+        "date": "2026-01-24",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-01-25",
+        "count": 0
+      },
+      {
+        "date": "2026-01-26",
+        "count": 0
+      },
+      {
+        "date": "2026-01-27",
+        "count": 0
+      },
+      {
+        "date": "2026-01-28",
+        "count": 0
+      },
+      {
+        "date": "2026-01-29",
+        "count": 0
+      },
+      {
+        "date": "2026-01-30",
+        "count": 0
+      },
+      {
+        "date": "2026-01-31",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-02-01",
+        "count": 0
+      },
+      {
+        "date": "2026-02-02",
+        "count": 0
+      },
+      {
+        "date": "2026-02-03",
+        "count": 1
+      },
+      {
+        "date": "2026-02-04",
+        "count": 0
+      },
+      {
+        "date": "2026-02-05",
+        "count": 0
+      },
+      {
+        "date": "2026-02-06",
+        "count": 0
+      },
+      {
+        "date": "2026-02-07",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-02-08",
+        "count": 0
+      },
+      {
+        "date": "2026-02-09",
+        "count": 0
+      },
+      {
+        "date": "2026-02-10",
+        "count": 0
+      },
+      {
+        "date": "2026-02-11",
+        "count": 0
+      },
+      {
+        "date": "2026-02-12",
+        "count": 0
+      },
+      {
+        "date": "2026-02-13",
+        "count": 0
+      },
+      {
+        "date": "2026-02-14",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-02-15",
+        "count": 0
+      },
+      {
+        "date": "2026-02-16",
+        "count": 0
+      },
+      {
+        "date": "2026-02-17",
+        "count": 0
+      },
+      {
+        "date": "2026-02-18",
+        "count": 0
+      },
+      {
+        "date": "2026-02-19",
+        "count": 0
+      },
+      {
+        "date": "2026-02-20",
+        "count": 0
+      },
+      {
+        "date": "2026-02-21",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-02-22",
+        "count": 0
+      },
+      {
+        "date": "2026-02-23",
+        "count": 0
+      },
+      {
+        "date": "2026-02-24",
+        "count": 0
+      },
+      {
+        "date": "2026-02-25",
+        "count": 0
+      },
+      {
+        "date": "2026-02-26",
+        "count": 0
+      },
+      {
+        "date": "2026-02-27",
+        "count": 0
+      },
+      {
+        "date": "2026-02-28",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-03-01",
+        "count": 0
+      },
+      {
+        "date": "2026-03-02",
+        "count": 0
+      },
+      {
+        "date": "2026-03-03",
+        "count": 0
+      },
+      {
+        "date": "2026-03-04",
+        "count": 0
+      },
+      {
+        "date": "2026-03-05",
+        "count": 0
+      },
+      {
+        "date": "2026-03-06",
+        "count": 1
+      },
+      {
+        "date": "2026-03-07",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-03-08",
+        "count": 0
+      },
+      {
+        "date": "2026-03-09",
+        "count": 0
+      },
+      {
+        "date": "2026-03-10",
+        "count": 0
+      },
+      {
+        "date": "2026-03-11",
+        "count": 0
+      },
+      {
+        "date": "2026-03-12",
+        "count": 0
+      },
+      {
+        "date": "2026-03-13",
+        "count": 0
+      },
+      {
+        "date": "2026-03-14",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-03-15",
+        "count": 0
+      },
+      {
+        "date": "2026-03-16",
+        "count": 0
+      },
+      {
+        "date": "2026-03-17",
+        "count": 0
+      },
+      {
+        "date": "2026-03-18",
+        "count": 0
+      },
+      {
+        "date": "2026-03-19",
+        "count": 0
+      },
+      {
+        "date": "2026-03-20",
+        "count": 0
+      },
+      {
+        "date": "2026-03-21",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-03-22",
+        "count": 0
+      },
+      {
+        "date": "2026-03-23",
+        "count": 0
+      },
+      {
+        "date": "2026-03-24",
+        "count": 0
+      },
+      {
+        "date": "2026-03-25",
+        "count": 0
+      },
+      {
+        "date": "2026-03-26",
+        "count": 0
+      },
+      {
+        "date": "2026-03-27",
+        "count": 0
+      },
+      {
+        "date": "2026-03-28",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-03-29",
+        "count": 0
+      },
+      {
+        "date": "2026-03-30",
+        "count": 0
+      },
+      {
+        "date": "2026-03-31",
+        "count": 0
+      },
+      {
+        "date": "2026-04-01",
+        "count": 0
+      },
+      {
+        "date": "2026-04-02",
+        "count": 0
+      },
+      {
+        "date": "2026-04-03",
+        "count": 0
+      },
+      {
+        "date": "2026-04-04",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-04-05",
+        "count": 0
+      },
+      {
+        "date": "2026-04-06",
+        "count": 0
+      },
+      {
+        "date": "2026-04-07",
+        "count": 0
+      },
+      {
+        "date": "2026-04-08",
+        "count": 0
+      },
+      {
+        "date": "2026-04-09",
+        "count": 0
+      },
+      {
+        "date": "2026-04-10",
+        "count": 0
+      },
+      {
+        "date": "2026-04-11",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-04-12",
+        "count": 0
+      },
+      {
+        "date": "2026-04-13",
+        "count": 2
+      },
+      {
+        "date": "2026-04-14",
+        "count": 0
+      },
+      {
+        "date": "2026-04-15",
+        "count": 4
+      },
+      {
+        "date": "2026-04-16",
+        "count": 2
+      },
+      {
+        "date": "2026-04-17",
+        "count": 4
+      },
+      {
+        "date": "2026-04-18",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-04-19",
+        "count": 0
+      },
+      {
+        "date": "2026-04-20",
+        "count": 0
+      },
+      {
+        "date": "2026-04-21",
+        "count": 0
+      },
+      {
+        "date": "2026-04-22",
+        "count": 0
+      },
+      {
+        "date": "2026-04-23",
+        "count": 0
+      },
+      {
+        "date": "2026-04-24",
+        "count": 0
+      },
+      {
+        "date": "2026-04-25",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-04-26",
+        "count": 0
+      },
+      {
+        "date": "2026-04-27",
+        "count": 1
+      },
+      {
+        "date": "2026-04-28",
+        "count": 0
+      },
+      {
+        "date": "2026-04-29",
+        "count": 0
+      },
+      {
+        "date": "2026-04-30",
+        "count": 0
+      },
+      {
+        "date": "2026-05-01",
+        "count": 20
+      },
+      {
+        "date": "2026-05-02",
+        "count": 7
+      }
+    ],
+    [
+      {
+        "date": "2026-05-03",
+        "count": 0
+      },
+      {
+        "date": "2026-05-04",
+        "count": 8
+      },
+      {
+        "date": "2026-05-05",
+        "count": 3
+      },
+      {
+        "date": "2026-05-06",
+        "count": 0
+      },
+      {
+        "date": "2026-05-07",
+        "count": 0
+      },
+      {
+        "date": "2026-05-08",
+        "count": 0
+      },
+      {
+        "date": "2026-05-09",
+        "count": 3
+      }
+    ],
+    [
+      {
+        "date": "2026-05-10",
+        "count": 17
+      },
+      {
+        "date": "2026-05-11",
+        "count": 0
+      },
+      {
+        "date": "2026-05-12",
+        "count": 11
+      },
+      {
+        "date": "2026-05-13",
+        "count": 0
+      },
+      {
+        "date": "2026-05-14",
+        "count": 0
+      },
+      {
+        "date": "2026-05-15",
+        "count": 0
+      },
+      {
+        "date": "2026-05-16",
+        "count": 1
+      }
+    ],
+    [
+      {
+        "date": "2026-05-17",
+        "count": 2
+      },
+      {
+        "date": "2026-05-18",
+        "count": 0
+      },
+      {
+        "date": "2026-05-19",
+        "count": 0
+      },
+      {
+        "date": "2026-05-20",
+        "count": 3
+      },
+      {
+        "date": "2026-05-21",
+        "count": 2
+      },
+      {
+        "date": "2026-05-22",
+        "count": 4
+      },
+      {
+        "date": "2026-05-23",
+        "count": 2
+      }
+    ],
+    [
+      {
+        "date": "2026-05-24",
+        "count": 4
+      },
+      {
+        "date": "2026-05-25",
+        "count": 1
+      },
+      {
+        "date": "2026-05-26",
+        "count": 2
+      },
+      {
+        "date": "2026-05-27",
+        "count": 0
+      },
+      {
+        "date": "2026-05-28",
+        "count": 1
+      },
+      {
+        "date": "2026-05-29",
+        "count": 3
+      },
+      {
+        "date": "2026-05-30",
+        "count": 1
+      }
+    ],
+    [
+      {
+        "date": "2026-05-31",
+        "count": 1
+      },
+      {
+        "date": "2026-06-01",
+        "count": 0
+      },
+      {
+        "date": "2026-06-02",
+        "count": 2
+      },
+      {
+        "date": "2026-06-03",
+        "count": 2
+      },
+      {
+        "date": "2026-06-04",
+        "count": 0
+      },
+      {
+        "date": "2026-06-05",
+        "count": 0
+      },
+      {
+        "date": "2026-06-06",
+        "count": 9
+      }
+    ],
+    [
+      {
+        "date": "2026-06-07",
+        "count": 19
+      },
+      {
+        "date": "2026-06-08",
+        "count": 6
+      },
+      {
+        "date": "2026-06-09",
+        "count": 6
+      },
+      {
+        "date": "2026-06-10",
+        "count": 8
+      },
+      {
+        "date": "2026-06-11",
+        "count": 4
+      },
+      {
+        "date": "2026-06-12",
+        "count": 8
+      },
+      {
+        "date": "2026-06-13",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-06-14",
+        "count": 0
+      },
+      {
+        "date": "2026-06-15",
+        "count": 0
+      },
+      {
+        "date": "2026-06-16",
+        "count": 2
+      },
+      {
+        "date": "2026-06-17",
+        "count": 1
+      },
+      {
+        "date": "2026-06-18",
+        "count": 0
+      },
+      {
+        "date": "2026-06-19",
+        "count": 1
+      },
+      {
+        "date": "2026-06-20",
+        "count": 1
+      }
+    ],
+    [
+      {
+        "date": "2026-06-21",
+        "count": 0
+      },
+      {
+        "date": "2026-06-22",
+        "count": 0
+      },
+      {
+        "date": "2026-06-23",
+        "count": 0
+      },
+      {
+        "date": "2026-06-24",
+        "count": 0
+      },
+      {
+        "date": "2026-06-25",
+        "count": 0
+      },
+      {
+        "date": "2026-06-26",
+        "count": 0
+      },
+      {
+        "date": "2026-06-27",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-06-28",
+        "count": 0
+      },
+      {
+        "date": "2026-06-29",
+        "count": 0
+      },
+      {
+        "date": "2026-06-30",
+        "count": 0
+      },
+      {
+        "date": "2026-07-01",
+        "count": 0
+      },
+      {
+        "date": "2026-07-02",
+        "count": 0
+      },
+      {
+        "date": "2026-07-03",
+        "count": 0
+      },
+      {
+        "date": "2026-07-04",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-07-05",
+        "count": 0
+      },
+      {
+        "date": "2026-07-06",
+        "count": 1
+      },
+      {
+        "date": "2026-07-07",
+        "count": 0
+      },
+      {
+        "date": "2026-07-08",
+        "count": 0
+      },
+      {
+        "date": "2026-07-09",
+        "count": 1
+      },
+      {
+        "date": "2026-07-10",
+        "count": 0
+      },
+      {
+        "date": "2026-07-11",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-07-12",
+        "count": 0
+      },
+      {
+        "date": "2026-07-13",
+        "count": 0
+      },
+      {
+        "date": "2026-07-14",
+        "count": 2
+      },
+      {
+        "date": "2026-07-15",
+        "count": 0
+      },
+      {
+        "date": "2026-07-16",
+        "count": 19
+      },
+      {
+        "date": "2026-07-17",
+        "count": 2
+      },
+      {
+        "date": "2026-07-18",
+        "count": 1
+      }
+    ],
+    [
+      {
+        "date": "2026-07-19",
+        "count": 40
+      },
+      {
+        "date": "2026-07-20",
+        "count": 9
+      },
+      {
+        "date": "2026-07-21",
+        "count": 25
+      },
+      {
+        "date": "2026-07-22",
+        "count": 13
+      },
+      {
+        "date": "2026-07-23",
+        "count": 27
+      },
+      {
+        "date": "2026-07-24",
+        "count": 28
+      },
+      {
+        "date": "2026-07-25",
+        "count": 15
+      }
+    ],
+    [
+      {
+        "date": "2026-07-26",
+        "count": 2
+      },
+      {
+        "date": "2026-07-27",
+        "count": 140
+      },
+      {
+        "date": "2026-07-28",
+        "count": 22
+      },
+      {
+        "date": "2026-07-29",
+        "count": 7
+      },
+      {
+        "date": "2026-07-30",
+        "count": 7
+      },
+      {
+        "date": "2026-07-31",
+        "count": 6
+      },
+      {
+        "date": "2026-08-01",
+        "count": 9
+      }
+    ],
+    [
+      {
+        "date": "2026-08-02",
+        "count": 6
+      },
+      {
+        "date": "2026-08-03",
+        "count": 9
+      },
+      {
+        "date": "2026-08-04",
+        "count": 4
+      },
+      {
+        "date": "2026-08-05",
+        "count": 53
+      },
+      {
+        "date": "2026-08-06",
+        "count": 25
+      },
+      {
+        "date": "2026-08-07",
+        "count": 22
+      },
+      {
+        "date": "2026-08-08",
+        "count": 21
+      }
+    ],
+    [
+      {
+        "date": "2026-08-09",
+        "count": 10
+      },
+      {
+        "date": "2026-08-10",
+        "count": 13
+      },
+      {
+        "date": "2026-08-11",
+        "count": 16
+      },
+      {
+        "date": "2026-08-12",
+        "count": 52
+      },
+      {
+        "date": "2026-08-13",
+        "count": 31
+      },
+      {
+        "date": "2026-08-14",
+        "count": 28
+      },
+      {
+        "date": "2026-08-15",
+        "count": 118
+      }
+    ],
+    [
+      {
+        "date": "2026-08-16",
+        "count": 3
+      },
+      {
+        "date": "2026-08-17",
+        "count": 58
+      },
+      {
+        "date": "2026-08-18",
+        "count": 22
+      },
+      {
+        "date": "2026-08-19",
+        "count": 15
+      },
+      {
+        "date": "2026-08-20",
+        "count": 16
+      },
+      {
+        "date": "2026-08-21",
+        "count": 7
+      },
+      {
+        "date": "2026-08-22",
+        "count": 32
+      }
+    ],
+    [
+      {
+        "date": "2026-08-23",
+        "count": 18
+      },
+      {
+        "date": "2026-08-24",
+        "count": 36
+      },
+      {
+        "date": "2026-08-25",
+        "count": 4
+      },
+      {
+        "date": "2026-08-26",
+        "count": 18
+      },
+      {
+        "date": "2026-08-27",
+        "count": 16
+      },
+      {
+        "date": "2026-08-28",
+        "count": 25
+      },
+      {
+        "date": "2026-08-29",
+        "count": 16
+      }
+    ],
+    [
+      {
+        "date": "2026-08-30",
+        "count": 34
+      },
+      {
+        "date": "2026-08-31",
+        "count": 26
+      },
+      {
+        "date": "2026-09-01",
+        "count": 18
+      },
+      {
+        "date": "2026-09-02",
+        "count": 50
+      },
+      {
+        "date": "2026-09-03",
+        "count": 14
+      },
+      {
+        "date": "2026-09-04",
+        "count": 14
+      },
+      {
+        "date": "2026-09-05",
+        "count": 32
+      }
+    ],
+    [
+      {
+        "date": "2026-09-06",
+        "count": 4
+      },
+      {
+        "date": "2026-09-07",
+        "count": 32
+      },
+      {
+        "date": "2026-09-08",
+        "count": 17
+      },
+      {
+        "date": "2026-09-09",
+        "count": 16
+      },
+      {
+        "date": "2026-09-10",
+        "count": 32
+      },
+      {
+        "date": "2026-09-11",
+        "count": 8
+      },
+      {
+        "date": "2026-09-12",
+        "count": 24
+      }
+    ],
+    [
+      {
+        "date": "2026-09-13",
+        "count": 23
+      },
+      {
+        "date": "2026-09-14",
+        "count": 27
+      },
+      {
+        "date": "2026-09-15",
+        "count": 40
+      },
+      {
+        "date": "2026-09-16",
+        "count": 46
+      },
+      {
+        "date": "2026-09-17",
+        "count": 37
+      },
+      {
+        "date": "2026-09-18",
+        "count": 26
+      },
+      {
+        "date": "2026-09-19",
+        "count": 5
+      }
+    ],
+    [
+      {
+        "date": "2026-09-20",
+        "count": 8
+      },
+      {
+        "date": "2026-09-21",
+        "count": 28
+      },
+      {
+        "date": "2026-09-22",
+        "count": 28
+      },
+      {
+        "date": "2026-09-23",
+        "count": 13
+      },
+      {
+        "date": "2026-09-24",
+        "count": 7
+      },
+      {
+        "date": "2026-09-25",
+        "count": 23
+      },
+      {
+        "date": "2026-09-26",
+        "count": 9
+      }
+    ],
+    [
+      {
+        "date": "2026-09-27",
+        "count": 62
+      },
+      {
+        "date": "2026-09-28",
+        "count": 20
+      },
+      {
+        "date": "2026-09-29",
+        "count": 18
+      },
+      {
+        "date": "2026-09-30",
+        "count": 26
+      },
+      {
+        "date": "2026-10-01",
+        "count": 1
+      },
+      {
+        "date": "2026-10-02",
+        "count": 1
+      },
+      {
+        "date": "2026-10-03",
+        "count": 34
+      }
+    ],
+    [
+      {
+        "date": "2026-10-04",
+        "count": 27
+      },
+      {
+        "date": "2026-10-05",
+        "count": 23
+      },
+      {
+        "date": "2026-10-06",
+        "count": 19
+      },
+      {
+        "date": "2026-10-07",
+        "count": 32
+      },
+      {
+        "date": "2026-10-08",
+        "count": 1
+      },
+      {
+        "date": "2026-10-09",
+        "count": 1
+      },
+      {
+        "date": "2026-10-10",
+        "count": 17
+      }
+    ],
+    [
+      {
+        "date": "2026-10-11",
+        "count": 73
+      },
+      {
+        "date": "2026-10-12",
+        "count": 24
+      },
+      {
+        "date": "2026-10-13",
+        "count": 6
+      },
+      {
+        "date": "2026-10-14",
+        "count": 7
+      },
+      {
+        "date": "2026-10-15",
+        "count": 1
+      },
+      {
+        "date": "2026-10-16",
+        "count": 5
+      },
+      {
+        "date": "2026-10-17",
+        "count": 4
+      }
+    ],
+    [
+      {
+        "date": "2026-10-18",
+        "count": 1
+      },
+      {
+        "date": "2026-10-19",
+        "count": 35
+      },
+      {
+        "date": "2026-10-20",
+        "count": 5
+      },
+      {
+        "date": "2026-10-21",
+        "count": 5
+      },
+      {
+        "date": "2026-10-22",
+        "count": 13
+      },
+      {
+        "date": "2026-10-23",
+        "count": 4
+      },
+      {
+        "date": "2026-10-24",
+        "count": 9
+      }
+    ],
+    [
+      {
+        "date": "2026-10-25",
+        "count": 34
+      },
+      {
+        "date": "2026-10-26",
+        "count": 14
+      },
+      {
+        "date": "2026-10-27",
+        "count": 4
+      },
+      {
+        "date": "2026-10-28",
+        "count": 1
+      },
+      {
+        "date": "2026-10-29",
+        "count": 2
+      },
+      {
+        "date": "2026-10-30",
+        "count": 3
+      },
+      {
+        "date": "2026-10-31",
+        "count": 1
+      }
+    ],
+    [
+      {
+        "date": "2026-11-01",
+        "count": 21
+      },
+      {
+        "date": "2026-11-02",
+        "count": 8
+      },
+      {
+        "date": "2026-11-03",
+        "count": 23
+      },
+      {
+        "date": "2026-11-04",
+        "count": 1
+      },
+      {
+        "date": "2026-11-05",
+        "count": 4
+      },
+      {
+        "date": "2026-11-06",
+        "count": 1
+      },
+      {
+        "date": "2026-11-07",
+        "count": 8
+      }
+    ],
+    [
+      {
+        "date": "2026-11-08",
+        "count": 6
+      },
+      {
+        "date": "2026-11-09",
+        "count": 9
+      },
+      {
+        "date": "2026-11-10",
+        "count": 22
+      },
+      {
+        "date": "2026-11-11",
+        "count": 1
+      },
+      {
+        "date": "2026-11-12",
+        "count": 1
+      },
+      {
+        "date": "2026-11-13",
+        "count": 1
+      },
+      {
+        "date": "2026-11-14",
+        "count": 1
+      }
+    ],
+    [
+      {
+        "date": "2026-11-15",
+        "count": 25
+      },
+      {
+        "date": "2026-11-16",
+        "count": 17
+      },
+      {
+        "date": "2026-11-17",
+        "count": 11
+      },
+      {
+        "date": "2026-11-18",
+        "count": 6
+      },
+      {
+        "date": "2026-11-19",
+        "count": 3
+      },
+      {
+        "date": "2026-11-20",
+        "count": 4
+      },
+      {
+        "date": "2026-11-21",
+        "count": 0
+      }
+    ],
+    [
+      {
+        "date": "2026-11-22",
+        "count": 7
+      },
+      {
+        "date": "2026-11-23",
+        "count": 5
+      },
+      {
+        "date": "2026-11-24",
+        "count": 11
+      },
+      {
+        "date": "2026-11-25",
+        "count": 1
+      },
+      {
+        "date": "2026-11-26",
+        "count": 1
+      },
+      {
+        "date": "2026-11-27",
+        "count": 10
+      },
+      {
+        "date": "2026-11-28",
+        "count": 1
+      }
+    ],
+    [
+      {
+        "date": "2026-11-29",
+        "count": 8
+      },
+      {
+        "date": "2026-11-30",
+        "count": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 20
+      },
+      {
+        "date": "2026-12-02",
+        "count": 51
+      },
+      {
+        "date": "2026-12-03",
+        "count": 47
+      },
+      {
+        "date": "2026-12-04",
+        "count": 23
+      },
+      {
+        "date": "2026-12-05",
+        "count": 21
+      }
+    ],
+    [
+      {
+        "date": "2026-12-06",
+        "count": 25
+      },
+      {
+        "date": "2026-12-07",
+        "count": 26
+      },
+      {
+        "date": "2026-12-08",
+        "count": 22
+      },
+      {
+        "date": "2026-12-09",
+        "count": 60
+      },
+      {
+        "date": "2026-12-10",
+        "count": 53
+      },
+      {
+        "date": "2026-12-11",
+        "count": 37
+      },
+      {
+        "date": "2026-12-12",
+        "count": 8
+      }
+    ],
+    [
+      {
+        "date": "2026-12-13",
+        "count": 51
+      },
+      {
+        "date": "2026-12-14",
+        "count": 14
+      },
+      {
+        "date": "2026-12-15",
+        "count": 32
+      },
+      {
+        "date": "2026-12-16",
+        "count": 9
+      },
+      {
+        "date": "2026-12-17",
+        "count": 17
+      },
+      {
+        "date": "2026-12-18",
+        "count": 5
+      },
+      {
+        "date": "2026-12-19",
+        "count": 22
+      }
+    ],
+    [
+      {
+        "date": "2026-12-20",
+        "count": 147
+      },
+      {
+        "date": "2026-12-21",
+        "count": 91
+      },
+      {
+        "date": "2026-12-22",
+        "count": 172
+      },
+      {
+        "date": "2026-12-23",
+        "count": 56
+      },
+      {
+        "date": "2026-12-24",
+        "count": 4
+      },
+      {
+        "date": "2026-12-25",
+        "count": 19
+      },
+      {
+        "date": "2026-12-26",
+        "count": 90
+      }
+    ],
+    [
+      {
+        "date": "2026-12-27",
+        "count": 58
+      },
+      {
+        "date": "2026-12-28",
+        "count": 17
+      },
+      {
+        "date": "2026-12-29",
+        "count": 5
+      },
+      {
+        "date": "2026-12-30",
+        "count": 41
+      },
+      {
+        "date": "2026-12-31",
+        "count": 25
+      }
+    ]
+  ],
+  "dailyEvents": {
+    "2026-08-08": {
+      "repos": [
+        "hass-breakage-radar"
+      ],
+      "posts": []
+    },
+    "2026-09-05": {
+      "repos": [
+        "vaseweld"
+      ],
+      "posts": []
+    },
+    "2026-07-27": {
+      "repos": [
+        "studio-os",
+        "ghas-free-pack",
+        "pnpm11-ci-guard"
+      ],
+      "posts": [
+        "GitHub put Shell, Dockerfiles, Terraform and PHP behind a paywall. Here's a free Action that scans them."
+      ]
+    },
+    "2026-07-20": {
+      "repos": [
+        "palschema-hub"
+      ],
+      "posts": []
+    },
+    "2026-09-02": {
+      "repos": [
+        "uv-cache-warden"
+      ],
+      "posts": []
+    },
+    "2026-09-03": {
+      "repos": [
+        "frigate-tier"
+      ],
+      "posts": []
+    },
+    "2026-09-18": {
+      "repos": [
+        "readalign"
+      ],
+      "posts": []
+    },
+    "2026-07-19": {
+      "repos": [
+        "rust-symbol-audit",
+        "gemcatch",
+        "rust-symbol-audit-demo"
+      ],
+      "posts": [
+        "Reading a Rust crate's capabilities out of its compiled symbols",
+        "I fire 50 research prompts before bed and read the answers with coffee — free, on Gemini's background tier",
+        "I stopped trusting \"Bun vs Node\" blog posts and asked X what devs actually say this week"
+      ]
+    },
+    "2026-07-22": {
+      "repos": [
+        "agentscript-nvim",
+        "mcp-vet"
+      ],
+      "posts": [
+        "MCP goes stateless on July 28 — catch every breaking change in your server before the spec locks"
+      ]
+    },
+    "2026-09-01": {
+      "repos": [
+        "agent-plugins-conformance-kit"
+      ],
+      "posts": [
+        "Validate the manifest, reject on failure, and your plugin client is non-conformant"
+      ]
+    },
+    "2026-09-10": {
+      "repos": [
+        "grooveclean"
+      ],
+      "posts": []
+    },
+    "2026-04-15": {
+      "repos": [
+        "Scrap",
+        "CCTracker"
+      ],
+      "posts": []
+    },
+    "2026-07-16": {
+      "repos": [
+        "grokscope",
+        "caps-brief"
+      ],
+      "posts": []
+    },
+    "2026-07-21": {
+      "repos": [
+        "npm-script-lens",
+        "mcp-app-debug"
+      ],
+      "posts": [
+        "npm v12 stopped running install scripts. Which ones do you approve? A real audit walkthrough"
+      ]
+    },
+    "2026-07-25": {
+      "repos": [
+        "ts7-compat-guard",
+        "cargo-witness"
+      ],
+      "posts": [
+        "cargo-witness: verify a published Rust crate matches the exact commit it claims",
+        "Bumping to TypeScript 7? Catch what tsgo breaks in your repo before CI does"
+      ]
+    },
+    "2026-08-22": {
+      "repos": [
+        "eslint10-matrix"
+      ],
+      "posts": [
+        "eslint-plugin-jsx-a11y says it doesn't support ESLint 10. It does."
+      ]
+    },
+    "2026-08-24": {
+      "repos": [
+        "wow-secret-lint"
+      ],
+      "posts": []
+    },
+    "2026-09-12": {
+      "repos": [
+        "diskstack"
+      ],
+      "posts": [
+        "I trained on two more kinds of damage. The kind I held out moved 0.2 dB."
+      ]
+    },
+    "2026-09-16": {
+      "repos": [
+        "immich-moments"
+      ],
+      "posts": []
+    },
+    "2026-09-29": {
+      "repos": [
+        "breakdig",
+        "roomtwin"
+      ],
+      "posts": []
+    },
+    "2026-09-30": {
+      "repos": [
+        "rimbisect"
+      ],
+      "posts": []
+    },
+    "2026-10-04": {
+      "repos": [
+        "shoebox"
+      ],
+      "posts": []
+    },
+    "2026-10-06": {
+      "repos": [
+        "earforge"
+      ],
+      "posts": []
+    },
+    "2026-12-05": {
+      "repos": [
+        "immich-triage"
+      ],
+      "posts": []
+    },
+    "2026-05-01": {
+      "repos": [
+        "Booyaka101",
+        "comfyui-vlm-gates"
+      ],
+      "posts": []
+    },
+    "2026-05-12": {
+      "repos": [
+        "comfyui-node-safety-check",
+        "comfyui-node-safety-test-fixtures",
+        "comfyui-workflow-rescue"
+      ],
+      "posts": []
+    },
+    "2026-07-23": {
+      "repos": [
+        "pal-schema-collect"
+      ],
+      "posts": []
+    },
+    "2026-07-24": {
+      "repos": [
+        "grok-loop-kit"
+      ],
+      "posts": [
+        "Stop your Grok 4.5 agents from blowing past the context window",
+        "npm-script-lens v0.7.0: review shows the actual script, not just its name"
+      ]
+    },
+    "2026-07-28": {
+      "repos": [
+        "thedailyfable"
+      ],
+      "posts": []
+    },
+    "2026-08-03": {
+      "repos": [
+        "cse-bridge"
+      ],
+      "posts": [
+        "Google kills the Custom Search JSON API on 2027-01-01. Here is a self-hosted drop-in.",
+        "An AI wrote and illustrated a book of fables about threads, caches and packets"
+      ]
+    },
+    "2026-08-05": {
+      "repos": [
+        "runner-drift"
+      ],
+      "posts": [
+        "You can't pin a GitHub Actions runner image — but you can find out exactly what changed"
+      ]
+    },
+    "2026-08-06": {
+      "repos": [
+        "pmpt-eject"
+      ],
+      "posts": [
+        "Google's Custom Search image API dies in 2027. Two traps in replacing it.",
+        "Your LLM CLI's cost estimate is wrong in both directions - here's the field that fixes it",
+        "OpenAI is deleting your stored prompts on November 30. There is no export API."
+      ]
+    },
+    "2026-08-12": {
+      "repos": [
+        "comfy-import-guard"
+      ],
+      "posts": []
+    },
+    "2026-08-14": {
+      "repos": [
+        ".github",
+        "npm-install-census"
+      ],
+      "posts": [
+        "Two npm worms shipped with valid provenance this year"
+      ]
+    },
+    "2026-08-23": {
+      "repos": [
+        "rimpatch"
+      ],
+      "posts": []
+    },
+    "2026-08-28": {
+      "repos": [
+        "actions-attic"
+      ],
+      "posts": [
+        "GitHub starts deleting your Actions run history on October 1. There is no export button."
+      ]
+    },
+    "2026-09-07": {
+      "repos": [
+        "booyaka101.github.io"
+      ],
+      "posts": []
+    },
+    "2026-09-14": {
+      "repos": [
+        "manyhands",
+        "unjxld"
+      ],
+      "posts": []
+    },
+    "2026-09-21": {
+      "repos": [
+        "scanverdict"
+      ],
+      "posts": []
+    },
+    "2026-09-22": {
+      "repos": [
+        "gainmap-audit"
+      ],
+      "posts": []
+    },
+    "2026-09-25": {
+      "repos": [
+        "estian-tattler",
+        "rim-loadorder-agent"
+      ],
+      "posts": [
+        "The Estian Tattler: a gossip rag for my RimWorld colony that has to cite the save file",
+        "I switched my nine broken RimWorld mods back on to see if an agent could find them"
+      ]
+    },
+    "2026-09-27": {
+      "repos": [
+        "llm-judge-blind-spot"
+      ],
+      "posts": []
+    },
+    "2026-10-05": {
+      "repos": [
+        "frigate-recap"
+      ],
+      "posts": []
+    },
+    "2026-10-07": {
+      "repos": [
+        "clearcombattext",
+        "whyhidden"
+      ],
+      "posts": []
+    },
+    "2026-10-10": {
+      "repos": [
+        "foreversniper",
+        "wow-addon-sim"
+      ],
+      "posts": []
+    },
+    "2026-10-11": {
+      "repos": [
+        "rimsave-xray"
+      ],
+      "posts": []
+    },
+    "2026-10-22": {
+      "repos": [
+        "doze"
+      ],
+      "posts": [
+        "Doze: teach it once. Let the AI sleep."
+      ]
+    },
+    "2026-11-09": {
+      "repos": [
+        "shoptill-pos"
+      ],
+      "posts": []
+    },
+    "2026-12-08": {
+      "repos": [
+        "delveforge",
+        "roomscale"
+      ],
+      "posts": []
+    },
+    "2026-12-10": {
+      "repos": [
+        "chronoscast",
+        "foleymatch"
+      ],
+      "posts": []
+    },
+    "2026-12-13": {
+      "repos": [
+        "amspaint"
+      ],
+      "posts": []
+    },
+    "2026-12-14": {
+      "repos": [
+        "quackworks"
+      ],
+      "posts": []
+    },
+    "2026-12-15": {
+      "repos": [
+        "linepatch"
+      ],
+      "posts": []
+    },
+    "2026-12-21": {
+      "repos": [
+        "fm27-patchguard"
+      ],
+      "posts": []
+    },
+    "2026-12-22": {
+      "repos": [
+        "cutloom"
+      ],
+      "posts": [
+        "I scanned 3,839 npm packages for install scripts. About 1% have one, and popularity barely changes it."
+      ]
+    },
+    "2026-12-25": {
+      "repos": [
+        "focuspull"
+      ],
+      "posts": []
+    },
+    "2026-12-26": {
+      "repos": [],
+      "posts": [
+        "My first repo past 50 stars spent four months sitting at 23",
+        "Sentry caught a silent limit=100 bug behind a 6.6x speedup"
+      ]
+    },
+    "2026-12-06": {
+      "repos": [],
+      "posts": [
+        "I crawled 7,526 HACS repos for upcoming Home Assistant removals. Half the hits land in one release."
+      ]
+    },
+    "2026-08-29": {
+      "repos": [],
+      "posts": [
+        "A static analysis rule written from a spec is a hypothesis"
+      ]
+    },
+    "2026-08-19": {
+      "repos": [],
+      "posts": [
+        "My AI quality gate scored 40 images. Humor: 7, forty times."
+      ]
+    },
+    "2026-07-31": {
+      "repos": [],
+      "posts": [
+        "Debugging a black box: 36 renders against Claude, and the part where my own data was wrong"
+      ]
+    },
+    "2026-07-26": {
+      "repos": [],
+      "posts": [
+        "120,001 introspections, 3 distinct: making Typst's convergence check 334 faster",
+        "Ctrl+S said \"Saved.\" The file was 0 bytes."
+      ]
+    }
+  },
+  "languages": [
+    {
+      "name": "Python",
+      "count": 27
+    },
+    {
+      "name": "JavaScript",
+      "count": 18
+    },
+    {
+      "name": "TypeScript",
+      "count": 12
+    },
+    {
+      "name": "Rust",
+      "count": 10
+    },
+    {
+      "name": "Lua",
+      "count": 7
+    },
+    {
+      "name": "HTML",
+      "count": 3
+    },
+    {
+      "name": "Go",
+      "count": 2
+    },
+    {
+      "name": "Java",
+      "count": 1
+    },
+    {
+      "name": "C#",
+      "count": 1
+    }
+  ],
+  "chapters": [
+    {
+      "month": "2026-01",
+      "title": "Quiet start",
+      "kind": "quiet",
+      "note": "Zero GitHub contributions recorded. The calm before the rest of the year ramped up.",
+      "contributions": 0,
+      "newOriginalRepos": 0,
+      "newForks": 0,
+      "posts": 0,
+      "featuredRepos": [],
+      "featuredPosts": [],
+      "gemmaNote": "Zero contributions and no new repositories recorded."
+    },
+    {
+      "month": "2026-02",
+      "title": "One push to an old repo",
+      "kind": "quiet",
+      "note": "A single contribution, pushing to FirstLogin (created back in September 2011).",
+      "contributions": 1,
+      "newOriginalRepos": 0,
+      "newForks": 0,
+      "posts": 0,
+      "featuredRepos": [],
+      "featuredPosts": [],
+      "gemmaNote": "Single contribution made to an existing repository."
+    },
+    {
+      "month": "2026-03",
+      "title": "Still quiet",
+      "kind": "quiet",
+      "note": "One contribution in March. Almost the entire shipping curve was still ahead.",
+      "contributions": 1,
+      "newOriginalRepos": 0,
+      "newForks": 0,
+      "posts": 0,
+      "featuredRepos": [],
+      "featuredPosts": [],
+      "gemmaNote": "Minimal activity with only one contribution recorded."
+    },
+    {
+      "month": "2026-04",
+      "title": "WoW addons break the seal",
+      "kind": "repo",
+      "note": "Started shipping public repos again with Lua addons for WoW Ascension (CCTracker and Scrap).",
+      "contributions": 13,
+      "newOriginalRepos": 2,
+      "newForks": 1,
+      "posts": 0,
+      "featuredRepos": [
+        {
+          "name": "Scrap",
+          "stars": 1,
+          "language": "Lua",
+          "url": "https://github.com/Booyaka101/Scrap"
+        },
+        {
+          "name": "CCTracker",
+          "stars": 0,
+          "language": "Lua",
+          "url": "https://github.com/Booyaka101/CCTracker"
+        }
+      ],
+      "featuredPosts": [],
+      "gemmaNote": "Activity increased with 13 contributions and two new WoW addons."
+    },
+    {
+      "month": "2026-05",
+      "title": "ComfyUI and VLM tooling",
+      "kind": "repo",
+      "note": "Kicked off comfyui-vlm-gates and the Booyaka101 profile repo, plus a wave of upstream forks and PRs across ComfyUI and Neovim.",
+      "contributions": 96,
+      "newOriginalRepos": 5,
+      "newForks": 13,
+      "posts": 0,
+      "featuredRepos": [
+        {
+          "name": "Booyaka101",
+          "stars": 0,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/Booyaka101"
+        },
+        {
+          "name": "comfyui-node-safety-check",
+          "stars": 0,
+          "language": "HTML",
+          "url": "https://github.com/Booyaka101/comfyui-node-safety-check"
+        },
+        {
+          "name": "comfyui-node-safety-test-fixtures",
+          "stars": 0,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/comfyui-node-safety-test-fixtures"
+        },
+        {
+          "name": "comfyui-vlm-gates",
+          "stars": 0,
+          "language": "TypeScript",
+          "url": "https://github.com/Booyaka101/comfyui-vlm-gates"
+        },
+        {
+          "name": "comfyui-workflow-rescue",
+          "stars": 0,
+          "language": "HTML",
+          "url": "https://github.com/Booyaka101/comfyui-workflow-rescue"
+        }
+      ],
+      "featuredPosts": [],
+      "gemmaNote": "Shift toward AI tooling with 96 contributions and ComfyUI work."
+    },
+    {
+      "month": "2026-06",
+      "title": "Upstream contributions and plumbing",
+      "kind": "repo",
+      "note": "Steady upstream work across Python, Rust, and Neovim forks before the July sprint began.",
+      "contributions": 69,
+      "newOriginalRepos": 0,
+      "newForks": 8,
+      "posts": 0,
+      "featuredRepos": [],
+      "featuredPosts": [],
+      "gemmaNote": "Focus on upstream contributions and plumbing with 69 contributions."
+    },
+    {
+      "month": "2026-07",
+      "title": "The streak starts and DEV opens up",
+      "kind": "challenge",
+      "note": "128-day contribution streak began on July 16. Published the first DEV post on July 19, shipped 18 original repos, and won DEV's Summer Bug Smash with two entries (Typst 334x speedup and a 0-byte Qt save bug).",
+      "contributions": 367,
+      "newOriginalRepos": 18,
+      "newForks": 3,
+      "posts": 13,
+      "featuredRepos": [
+        {
+          "name": "studio-os",
+          "stars": 5,
+          "language": "JavaScript",
+          "url": "https://github.com/Booyaka101/studio-os"
+        },
+        {
+          "name": "palschema-hub",
+          "stars": 4,
+          "language": "JavaScript",
+          "url": "https://github.com/Booyaka101/palschema-hub"
+        },
+        {
+          "name": "agentscript-nvim",
+          "stars": 2,
+          "language": "Lua",
+          "url": "https://github.com/Booyaka101/agentscript-nvim"
+        },
+        {
+          "name": "rust-symbol-audit",
+          "stars": 2,
+          "language": "Rust",
+          "url": "https://github.com/Booyaka101/rust-symbol-audit"
+        },
+        {
+          "name": "grokscope",
+          "stars": 1,
+          "language": "JavaScript",
+          "url": "https://github.com/Booyaka101/grokscope"
+        },
+        {
+          "name": "mcp-vet",
+          "stars": 1,
+          "language": "TypeScript",
+          "url": "https://github.com/Booyaka101/mcp-vet"
+        }
+      ],
+      "featuredPosts": [
+        {
+          "title": "Debugging a black box: 36 renders against Claude, and the part where my own data was wrong",
+          "url": "https://dev.to/booyaka101/debugging-a-black-box-36-renders-against-claude-and-the-part-where-my-own-data-was-wrong-43ag",
+          "challenge": "",
+          "reactions": 1
+        },
+        {
+          "title": "GitHub put Shell, Dockerfiles, Terraform and PHP behind a paywall. Here's a free Action that scans them.",
+          "url": "https://dev.to/booyaka101/github-put-shell-dockerfiles-terraform-and-php-behind-a-paywall-heres-a-free-action-that-scans-46m8",
+          "challenge": "",
+          "reactions": 1
+        },
+        {
+          "title": "120,001 introspections, 3 distinct: making Typst's convergence check 334 faster",
+          "url": "https://dev.to/booyaka101/120001-introspections-3-distinct-making-typsts-convergence-check-334x-faster-38fj",
+          "challenge": "Summer Bug Smash",
+          "reactions": 4
+        },
+        {
+          "title": "Ctrl+S said \"Saved.\" The file was 0 bytes.",
+          "url": "https://dev.to/booyaka101/ctrls-said-saved-the-file-was-0-bytes-4kf1",
+          "challenge": "Summer Bug Smash",
+          "reactions": 2
+        },
+        {
+          "title": "cargo-witness: verify a published Rust crate matches the exact commit it claims",
+          "url": "https://dev.to/booyaka101/cargo-witness-verify-a-published-rust-crate-matches-the-exact-commit-it-claims-9dg",
+          "challenge": "",
+          "reactions": 1
+        },
+        {
+          "title": "Bumping to TypeScript 7? Catch what tsgo breaks in your repo before CI does",
+          "url": "https://dev.to/booyaka101/bumping-to-typescript-7-catch-what-tsgo-breaks-in-your-repo-before-ci-does-1mdk",
+          "challenge": "",
+          "reactions": 1
+        },
+        {
+          "title": "Stop your Grok 4.5 agents from blowing past the context window",
+          "url": "https://dev.to/booyaka101/stop-your-grok-45-agents-from-blowing-past-the-context-window-27jb",
+          "challenge": "",
+          "reactions": 0
+        },
+        {
+          "title": "npm-script-lens v0.7.0: review shows the actual script, not just its name",
+          "url": "https://dev.to/booyaka101/npm-script-lens-v070-review-shows-the-actual-script-not-just-its-name-46dj",
+          "challenge": "",
+          "reactions": 0
+        },
+        {
+          "title": "MCP goes stateless on July 28 — catch every breaking change in your server before the spec locks",
+          "url": "https://dev.to/booyaka101/mcp-goes-stateless-on-july-28-catch-every-breaking-change-in-your-server-before-the-spec-locks-1d0n",
+          "challenge": "",
+          "reactions": 1
+        },
+        {
+          "title": "npm v12 stopped running install scripts. Which ones do you approve? A real audit walkthrough",
+          "url": "https://dev.to/booyaka101/npm-v12-stopped-running-install-scripts-which-ones-do-you-approve-a-real-audit-walkthrough-b1l",
+          "challenge": "",
+          "reactions": 1
+        },
+        {
+          "title": "Reading a Rust crate's capabilities out of its compiled symbols",
+          "url": "https://dev.to/booyaka101/reading-a-rust-crates-capabilities-out-of-its-compiled-symbols-58pb",
+          "challenge": "",
+          "reactions": 3
+        },
+        {
+          "title": "I fire 50 research prompts before bed and read the answers with coffee — free, on Gemini's background tier",
+          "url": "https://dev.to/booyaka101/i-fire-50-research-prompts-before-bed-and-read-the-answers-with-coffee-free-on-geminis-3641",
+          "challenge": "",
+          "reactions": 1
+        },
+        {
+          "title": "I stopped trusting \"Bun vs Node\" blog posts and asked X what devs actually say this week",
+          "url": "https://dev.to/booyaka101/i-stopped-trusting-bun-vs-node-blog-posts-and-asked-x-what-devs-actually-say-this-week-26ni",
+          "challenge": "",
+          "reactions": 2
+        }
+      ],
+      "gemmaNote": "128-day streak begins with 367 contributions and 13 DEV posts."
+    },
+    {
+      "month": "2026-08",
+      "title": "Shipping Breakage Radar on a Saturday",
+      "kind": "milestone",
+      "note": "763 contributions and 11 DEV posts. Shipped hass-breakage-radar on August 8 to track Home Assistant deprecations across HACS, hitting 16 stars in its first month.",
+      "contributions": 763,
+      "newOriginalRepos": 11,
+      "newForks": 3,
+      "posts": 11,
+      "featuredRepos": [
+        {
+          "name": "hass-breakage-radar",
+          "stars": 79,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/hass-breakage-radar"
+        },
+        {
+          "name": "eslint10-matrix",
+          "stars": 1,
+          "language": "TypeScript",
+          "url": "https://github.com/Booyaka101/eslint10-matrix"
+        },
+        {
+          "name": "wow-secret-lint",
+          "stars": 1,
+          "language": "JavaScript",
+          "url": "https://github.com/Booyaka101/wow-secret-lint"
+        },
+        {
+          "name": ".github",
+          "stars": 0,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/.github"
+        },
+        {
+          "name": "actions-attic",
+          "stars": 0,
+          "language": "JavaScript",
+          "url": "https://github.com/Booyaka101/actions-attic"
+        },
+        {
+          "name": "comfy-import-guard",
+          "stars": 0,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/comfy-import-guard"
+        }
+      ],
+      "featuredPosts": [
+        {
+          "title": "A static analysis rule written from a spec is a hypothesis",
+          "url": "https://dev.to/booyaka101/a-static-analysis-rule-written-from-a-spec-is-a-hypothesis-41dh",
+          "challenge": "",
+          "reactions": 0
+        },
+        {
+          "title": "GitHub starts deleting your Actions run history on October 1. There is no export button.",
+          "url": "https://dev.to/booyaka101/github-starts-deleting-your-actions-run-history-on-october-1-there-is-no-export-button-3ck1",
+          "challenge": "",
+          "reactions": 0
+        },
+        {
+          "title": "eslint-plugin-jsx-a11y says it doesn't support ESLint 10. It does.",
+          "url": "https://dev.to/booyaka101/eslint-plugin-jsx-a11y-says-it-doesnt-support-eslint-10-it-does-380f",
+          "challenge": "",
+          "reactions": 0
+        },
+        {
+          "title": "My AI quality gate scored 40 images. Humor: 7, forty times.",
+          "url": "https://dev.to/booyaka101/my-ai-quality-gate-scored-40-images-humor-7-forty-times-2kn8",
+          "challenge": "",
+          "reactions": 0
+        },
+        {
+          "title": "Two npm worms shipped with valid provenance this year",
+          "url": "https://dev.to/booyaka101/two-npm-worms-shipped-with-valid-provenance-this-year-22io",
+          "challenge": "",
+          "reactions": 1
+        },
+        {
+          "title": "Google's Custom Search image API dies in 2027. Two traps in replacing it.",
+          "url": "https://dev.to/booyaka101/googles-custom-search-image-api-dies-in-2027-two-traps-in-replacing-it-56cj",
+          "challenge": "",
+          "reactions": 1
+        },
+        {
+          "title": "Your LLM CLI's cost estimate is wrong in both directions - here's the field that fixes it",
+          "url": "https://dev.to/booyaka101/your-llm-clis-cost-estimate-is-wrong-in-both-directions-heres-the-field-that-fixes-it-3eg8",
+          "challenge": "",
+          "reactions": 0
+        },
+        {
+          "title": "OpenAI is deleting your stored prompts on November 30. There is no export API.",
+          "url": "https://dev.to/booyaka101/openai-is-deleting-your-stored-prompts-on-november-30-there-is-no-export-api-189p",
+          "challenge": "",
+          "reactions": 0
+        },
+        {
+          "title": "You can't pin a GitHub Actions runner image — but you can find out exactly what changed",
+          "url": "https://dev.to/booyaka101/you-cant-pin-a-github-actions-runner-image-but-you-can-find-out-exactly-what-changed-58hm",
+          "challenge": "",
+          "reactions": 0
+        },
+        {
+          "title": "Google kills the Custom Search JSON API on 2027-01-01. Here is a self-hosted drop-in.",
+          "url": "https://dev.to/booyaka101/google-kills-the-custom-search-json-api-on-2027-01-01-here-is-a-self-hosted-drop-in-3nk0",
+          "challenge": "",
+          "reactions": 0
+        },
+        {
+          "title": "An AI wrote and illustrated a book of fables about threads, caches and packets",
+          "url": "https://dev.to/booyaka101/an-ai-wrote-and-illustrated-a-book-of-fables-about-threads-caches-and-packets-2dk3",
+          "challenge": "",
+          "reactions": 2
+        }
+      ],
+      "gemmaNote": "High output of 763 contributions including the launch of breakage-radar."
+    },
+    {
+      "month": "2026-09",
+      "title": "Peak repo creation: Rust, Go, and audio",
+      "kind": "challenge",
+      "note": "19 new original repos in one month, including vaseweld, uv-cache-warden, frigate-tier, readalign, grooveclean, and agent-plugins-conformance-kit. Entered the Sanity Challenge twice.",
+      "contributions": 707,
+      "newOriginalRepos": 19,
+      "newForks": 0,
+      "posts": 4,
+      "featuredRepos": [
+        {
+          "name": "vaseweld",
+          "stars": 6,
+          "language": "Rust",
+          "url": "https://github.com/Booyaka101/vaseweld"
+        },
+        {
+          "name": "frigate-tier",
+          "stars": 4,
+          "language": "Go",
+          "url": "https://github.com/Booyaka101/frigate-tier"
+        },
+        {
+          "name": "readalign",
+          "stars": 4,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/readalign"
+        },
+        {
+          "name": "uv-cache-warden",
+          "stars": 4,
+          "language": "Rust",
+          "url": "https://github.com/Booyaka101/uv-cache-warden"
+        },
+        {
+          "name": "agent-plugins-conformance-kit",
+          "stars": 2,
+          "language": "TypeScript",
+          "url": "https://github.com/Booyaka101/agent-plugins-conformance-kit"
+        },
+        {
+          "name": "grooveclean",
+          "stars": 2,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/grooveclean"
+        }
+      ],
+      "featuredPosts": [
+        {
+          "title": "The Estian Tattler: a gossip rag for my RimWorld colony that has to cite the save file",
+          "url": "https://dev.to/booyaka101/the-estian-tattler-a-gossip-rag-for-my-rimworld-colony-that-has-to-cite-the-save-file-g8b",
+          "challenge": "Sanity Challenge",
+          "reactions": 0
+        },
+        {
+          "title": "I switched my nine broken RimWorld mods back on to see if an agent could find them",
+          "url": "https://dev.to/booyaka101/i-switched-my-nine-broken-rimworld-mods-back-on-to-see-if-an-agent-could-find-them-4o69",
+          "challenge": "Sanity Challenge",
+          "reactions": 0
+        },
+        {
+          "title": "I trained on two more kinds of damage. The kind I held out moved 0.2 dB.",
+          "url": "https://dev.to/booyaka101/i-trained-on-two-more-kinds-of-damage-the-kind-i-held-out-moved-02-db-2980",
+          "challenge": "",
+          "reactions": 0
+        },
+        {
+          "title": "Validate the manifest, reject on failure, and your plugin client is non-conformant",
+          "url": "https://dev.to/booyaka101/validate-the-manifest-reject-on-failure-and-your-plugin-client-is-non-conformant-19d7",
+          "challenge": "",
+          "reactions": 1
+        }
+      ],
+      "gemmaNote": "Peak repo creation month with 19 new original repositories."
+    },
+    {
+      "month": "2026-10",
+      "title": "Hacktoberfest and zero new stars",
+      "kind": "quiet",
+      "note": "Entered Hacktoberfest Open-Source AI with Doze. Meanwhile hass-breakage-radar earned zero stars all month while the daily upstream crawler kept running.",
+      "contributions": 407,
+      "newOriginalRepos": 9,
+      "newForks": 1,
+      "posts": 1,
+      "featuredRepos": [
+        {
+          "name": "earforge",
+          "stars": 1,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/earforge"
+        },
+        {
+          "name": "shoebox",
+          "stars": 1,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/shoebox"
+        },
+        {
+          "name": "clearcombattext",
+          "stars": 0,
+          "language": "Lua",
+          "url": "https://github.com/Booyaka101/clearcombattext"
+        },
+        {
+          "name": "doze",
+          "stars": 0,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/doze"
+        },
+        {
+          "name": "foreversniper",
+          "stars": 0,
+          "language": "Lua",
+          "url": "https://github.com/Booyaka101/foreversniper"
+        },
+        {
+          "name": "frigate-recap",
+          "stars": 0,
+          "language": "Go",
+          "url": "https://github.com/Booyaka101/frigate-recap"
+        }
+      ],
+      "featuredPosts": [
+        {
+          "title": "Doze: teach it once. Let the AI sleep.",
+          "url": "https://dev.to/booyaka101/doze-teach-it-once-let-the-ai-sleep-4dmb",
+          "challenge": "Hacktoberfest 2026",
+          "reactions": 0
+        }
+      ],
+      "gemmaNote": "Activity slowed to 407 contributions during Hacktoberfest."
+    },
+    {
+      "month": "2026-11",
+      "title": "End of the 128-day streak",
+      "kind": "quiet",
+      "note": "Streak ran through November 20 (128 consecutive days). Quietest stretch since June: 1 new repo and 2 stars on hass-breakage-radar.",
+      "contributions": 218,
+      "newOriginalRepos": 1,
+      "newForks": 0,
+      "posts": 0,
+      "featuredRepos": [
+        {
+          "name": "shoptill-pos",
+          "stars": 0,
+          "language": "TypeScript",
+          "url": "https://github.com/Booyaka101/shoptill-pos"
+        }
+      ],
+      "featuredPosts": [],
+      "gemmaNote": "The 128-day streak concluded with 218 contributions."
+    },
+    {
+      "month": "2026-12",
+      "title": "1,268 contributions and the Breakout week",
+      "kind": "milestone",
+      "note": "32% of the year landed in December, peaking at 172 contributions on December 22. Byte of Geek covered hass-breakage-radar, pushing it from 23 to 79 stars. Shipped focuspull and cutloom, and submitted to the Sentry Agent Tracing Challenge on December 26.",
+      "contributions": 1268,
+      "newOriginalRepos": 11,
+      "newForks": 3,
+      "posts": 4,
+      "featuredRepos": [
+        {
+          "name": "immich-triage",
+          "stars": 1,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/immich-triage"
+        },
+        {
+          "name": "amspaint",
+          "stars": 0,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/amspaint"
+        },
+        {
+          "name": "chronoscast",
+          "stars": 0,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/chronoscast"
+        },
+        {
+          "name": "cutloom",
+          "stars": 0,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/cutloom"
+        },
+        {
+          "name": "delveforge",
+          "stars": 0,
+          "language": "Python",
+          "url": "https://github.com/Booyaka101/delveforge"
+        },
+        {
+          "name": "fm27-patchguard",
+          "stars": 0,
+          "language": "C#",
+          "url": "https://github.com/Booyaka101/fm27-patchguard"
+        }
+      ],
+      "featuredPosts": [
+        {
+          "title": "My first repo past 50 stars spent four months sitting at 23",
+          "url": "https://dev.to/booyaka101/my-first-repo-past-50-stars-spent-four-months-sitting-at-23-j8e",
+          "challenge": "",
+          "reactions": 0
+        },
+        {
+          "title": "Sentry caught a silent limit=100 bug behind a 6.6x speedup",
+          "url": "https://dev.to/booyaka101/sentry-caught-a-silent-limit100-bug-behind-a-66x-speedup-gcf",
+          "challenge": "Sentry Agent Tracing",
+          "reactions": 1
+        },
+        {
+          "title": "I scanned 3,839 npm packages for install scripts. About 1% have one, and popularity barely changes it.",
+          "url": "https://dev.to/booyaka101/i-scanned-3839-npm-packages-for-install-scripts-about-1-have-one-and-popularity-barely-changes-4e1i",
+          "challenge": "",
+          "reactions": 1
+        },
+        {
+          "title": "I crawled 7,526 HACS repos for upcoming Home Assistant removals. Half the hits land in one release.",
+          "url": "https://dev.to/booyaka101/i-crawled-7526-hacs-repos-for-upcoming-home-assistant-removals-half-the-hits-land-in-one-release-nj4",
+          "challenge": "",
+          "reactions": 3
+        }
+      ],
+      "gemmaNote": "Massive year-end surge with 1,268 contributions and peak daily output."
+    }
+  ],
+  "breakageRadarStars": [
+    {
+      "month": "2026-08",
+      "added": 16,
+      "total": 16
+    },
+    {
+      "month": "2026-09",
+      "added": 5,
+      "total": 21
+    },
+    {
+      "month": "2026-10",
+      "added": 0,
+      "total": 21
+    },
+    {
+      "month": "2026-11",
+      "added": 2,
+      "total": 23
+    },
+    {
+      "month": "2026-12",
+      "added": 56,
+      "total": 79
+    }
+  ],
+  "gemma": {
+    "generatedAt": "2026-12-31",
+    "provider": "Google Gemma 4 (local via Ollama)",
+    "model": "gemma4:26b",
+    "modelDigest": "001e5dafc3c77684",
+    "parameterSize": "25.2B",
+    "quantization": "Q4_K_M",
+    "ollamaVersion": "0.40.22",
+    "reasonLocal": "Consumer Gemini API (ai.google.dev) is region-restricted in Hong Kong, so inference ran locally on RTX 4090.",
+    "telemetry": {
+      "requests": 4,
+      "elapsedSeconds": 21.15,
+      "promptTokens": 10893,
+      "evalTokens": 4875,
+      "reposExpected": 81,
+      "reposClassified": 81,
+      "retriedCount": 0,
+      "droppedUnknownNames": [],
+      "stillMissing": []
+    },
+    "themes": [
+      {
+        "name": "Game Mods & Addons",
+        "count": 17,
+        "description": "WoW Ascension Lua addons, RimWorld tools, Palworld schemas, Football Manager modding."
+      },
+      {
+        "name": "Media, Audio & 3D Tools",
+        "count": 17,
+        "description": "Audio restoration, ebook/audiobook alignment, G-code/3D printing, image/video/vector processing."
+      },
+      {
+        "name": "AI & Agent Tooling",
+        "count": 14,
+        "description": "LLM loops, MCP tooling, ComfyUI/VLM quality gates, agent conformance, research daemons."
+      },
+      {
+        "name": "Security & Supply Chain",
+        "count": 12,
+        "description": "Package auditing, provenance, secret linting, CI/GitHub Actions guards, dependency risk gates."
+      },
+      {
+        "name": "Dev Tooling & Apps",
+        "count": 11,
+        "description": "Editor plugins, cache managers, standalone CLIs, static sites, migrations, and general software."
+      },
+      {
+        "name": "Home & Self-Hosted Infra",
+        "count": 10,
+        "description": "Home Assistant, Frigate NVR, Immich, self-hosted operational apps and storage utilities."
+      }
+    ],
+    "repoClassifications": {
+      ".github": {
+        "theme": "Dev Tooling & Apps",
+        "summary": "Default community health files for the Booyaka101 user"
+      },
+      "Booyaka101": {
+        "theme": "Dev Tooling & Apps",
+        "summary": "A personal profile README repository"
+      },
+      "CCTracker": {
+        "theme": "Game Mods & Addons",
+        "summary": "Crowd control and interrupt tracker for WoW Ascension"
+      },
+      "FirstLogin": {
+        "theme": "Game Mods & Addons",
+        "summary": "Minecraft plugin that displays a message upon a players first login"
+      },
+      "Scrap": {
+        "theme": "Game Mods & Addons",
+        "summary": "Junk seller addon for WoW Ascension featuring Bagnon and AdiBags integration."
+      },
+      "actions-attic": {
+        "theme": "Security & Supply Chain",
+        "summary": "Archives GitHub Actions runs and jobs with provenance and DSSE attestations"
+      },
+      "agent-plugins-conformance-kit": {
+        "theme": "AI & Agent Tooling",
+        "summary": "Conformance test suite for Agent Plugins 1.0.0 client loaders."
+      },
+      "agentscript-nvim": {
+        "theme": "Dev Tooling & Apps",
+        "summary": "Neovim plugin providing syntax highlighting and LSP support for Salesforce Agent Scripts."
+      },
+      "amspaint": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Semantic multi-color STL-to-3MF auto-painter for 3D printing"
+      },
+      "booyaka101.github.io": {
+        "theme": "Dev Tooling & Apps",
+        "summary": "Landing page for tools regarding Home Assistant, ESLint, and npm security"
+      },
+      "breakdig": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Identifies drum-only bars in music and exports them as SP-404 loops."
+      },
+      "caps-brief": {
+        "theme": "AI & Agent Tooling",
+        "summary": "AI morning briefing appended to Capacities Daily Notes"
+      },
+      "cargo-witness": {
+        "theme": "Security & Supply Chain",
+        "summary": "Detects Rust supply-chain attacks by diffing crate artifacts against git source"
+      },
+      "chronoscast": {
+        "theme": "Home & Self-Hosted Infra",
+        "summary": "Local household energy and solar load forecaster for Home Assistant"
+      },
+      "clearcombattext": {
+        "theme": "Game Mods & Addons",
+        "summary": "Provides readable scrolling combat text for WoW via Lua"
+      },
+      "comfy-import-guard": {
+        "theme": "AI & Agent Tooling",
+        "summary": "Predicts ComfyUI custom-node import breakage caused by internal changes"
+      },
+      "comfyui-node-safety-check": {
+        "theme": "Security & Supply Chain",
+        "summary": "Browser-based static analysis safety check for ComfyUI custom nodes"
+      },
+      "comfyui-node-safety-test-fixtures": {
+        "theme": "Security & Supply Chain",
+        "summary": "Static test fixtures mirroring attack patterns for a ComfyUI safety scanner"
+      },
+      "comfyui-vlm-gates": {
+        "theme": "AI & Agent Tooling",
+        "summary": "Multi-VLM consensus gates and quality scoring for AI image pipelines"
+      },
+      "comfyui-workflow-rescue": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Browser-based recovery tool for ComfyUI workflows embedded in video files"
+      },
+      "cse-bridge": {
+        "theme": "Home & Self-Hosted Infra",
+        "summary": "Self-hosted drop-in replacement for Google Custom Search API using SearXNG"
+      },
+      "cutloom": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Raster-to-vector and CAM cut-prep toolkit for embroidery and laser-cutting"
+      },
+      "delveforge": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Converts TTRPG dungeon PDFs into player maps and VTT modules"
+      },
+      "diskstack": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Merges multiple floppy disk dumps into a single best possible image."
+      },
+      "doze": {
+        "theme": "AI & Agent Tooling",
+        "summary": "Uses local Gemma to teach and reuse recurring chore mappings"
+      },
+      "earforge": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Local GPU workbench for transcribing recordings into multi-instrument MIDI."
+      },
+      "economy-guardian": {
+        "theme": "Game Mods & Addons",
+        "summary": "An economy add on for World of Warcraft"
+      },
+      "eslint10-matrix": {
+        "theme": "Dev Tooling & Apps",
+        "summary": "Provides a compatibility matrix for upgrading repositories to ESLint 10."
+      },
+      "estian-tattler": {
+        "theme": "Game Mods & Addons",
+        "summary": "A RimWorld colony tabloid using Claude Agent SDK for data citation"
+      },
+      "fm27-patchguard": {
+        "theme": "Game Mods & Addons",
+        "summary": "Cross-platform mod manager and diagnostic tool for Football Manager 27"
+      },
+      "focuspull": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "CLI for metric video depth and rack-focus bokeh rendering"
+      },
+      "foleymatch": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Local video-to-SFX tool and sound library vault"
+      },
+      "foreversniper": {
+        "theme": "Game Mods & Addons",
+        "summary": "An auction deal sniper for WoW that learns market prices"
+      },
+      "frigate-recap": {
+        "theme": "Home & Self-Hosted Infra",
+        "summary": "Creates a single MP4 digest from daily Frigate NVR events"
+      },
+      "frigate-tier": {
+        "theme": "Home & Self-Hosted Infra",
+        "summary": "Moves old Frigate NVR recordings to slower storage while maintaining playability."
+      },
+      "fudog-js": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Preview NDI feeds on a discovery server in Linux Go apps"
+      },
+      "gainmap-audit": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Detects photos that lost HDR gain map metadata during editing"
+      },
+      "gemcatch": {
+        "theme": "AI & Agent Tooling",
+        "summary": "CLI for background execution of Gemini Interactions API research prompts"
+      },
+      "ghas-free-pack": {
+        "theme": "Security & Supply Chain",
+        "summary": "Free security scanning for Shell, Dockerfiles, Terraform, and PHP"
+      },
+      "grok-loop-kit": {
+        "theme": "AI & Agent Tooling",
+        "summary": "Context compaction for xAI Responses API agent loops"
+      },
+      "grokscope": {
+        "theme": "AI & Agent Tooling",
+        "summary": "CLI tool providing real-time developer intelligence from X using Grok 4.5."
+      },
+      "grooveclean": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Removes clicks and crackle from vinyl and 78rpm audio transfers."
+      },
+      "hass-breakage-radar": {
+        "theme": "Home & Self-Hosted Infra",
+        "summary": "Detects breaking changes in Home Assistant custom integrations via daily HACS crawls."
+      },
+      "immich-moments": {
+        "theme": "Home & Self-Hosted Infra",
+        "summary": "Provides scene, face, and speech search for videos in Immich libraries."
+      },
+      "immich-triage": {
+        "theme": "Home & Self-Hosted Infra",
+        "summary": "Web app and CLI for ranking and triaging Immich photo duplicates."
+      },
+      "linepatch": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Audio surgery workbench for spoken-word and sung-lyric processing"
+      },
+      "llm-judge-blind-spot": {
+        "theme": "AI & Agent Tooling",
+        "summary": "Tests if LLM judges notice planted errors in Kaggle Benchmark tasks"
+      },
+      "manyhands": {
+        "theme": "AI & Agent Tooling",
+        "summary": "Runs local OCR models to identify disagreements in handwriting recognition"
+      },
+      "mcp-app-debug": {
+        "theme": "AI & Agent Tooling",
+        "summary": "Local debug host for Model Context Protocol applications"
+      },
+      "mcp-vet": {
+        "theme": "AI & Agent Tooling",
+        "summary": "Scans MCP server source for patterns breaking the 2026 Model Context Protocol spec."
+      },
+      "npm-install-census": {
+        "theme": "Security & Supply Chain",
+        "summary": "Daily census of scripts running at npm install time"
+      },
+      "npm-script-lens": {
+        "theme": "Security & Supply Chain",
+        "summary": "Analyzes npm install scripts to inspect behavior and resolved provenance identity."
+      },
+      "pal-schema-collect": {
+        "theme": "Game Mods & Addons",
+        "summary": "Validates PalSchema Schema Generator output and submits it to a hub"
+      },
+      "palschema-hub": {
+        "theme": "Game Mods & Addons",
+        "summary": "Community schema registry and validator for Palworld PalSchema raw-table mods."
+      },
+      "pmpt-eject": {
+        "theme": "Dev Tooling & Apps",
+        "summary": "Tool to rescue and hot-fix OpenAI reusable prompt objects"
+      },
+      "pnpm11-ci-guard": {
+        "theme": "Security & Supply Chain",
+        "summary": "Detects and fixes pnpm v11 failure patterns in CI workflows"
+      },
+      "porter": {
+        "theme": "Dev Tooling & Apps",
+        "summary": "Declarative deployment system that carries files and commands to remote servers."
+      },
+      "quackworks": {
+        "theme": "Game Mods & Addons",
+        "summary": "A pure-Lua mod loader and expansion set for CorsixTH"
+      },
+      "readalign": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Creates EPUB 3 files with Media Overlays from audiobooks and ebooks."
+      },
+      "rim-loadorder-agent": {
+        "theme": "Game Mods & Addons",
+        "summary": "An agent that explains RimWorld mod errors using Claude Agent SDK"
+      },
+      "rimbisect": {
+        "theme": "Game Mods & Addons",
+        "summary": "Identifies problematic RimWorld mods by relaunching the game on load order halves."
+      },
+      "rimpatch": {
+        "theme": "Game Mods & Addons",
+        "summary": "Finds broken RimWorld PatchOperations without launching the game"
+      },
+      "rimsave-xray": {
+        "theme": "Game Mods & Addons",
+        "summary": "Analyzes RimWorld save files to identify performance bloat and lag"
+      },
+      "roomscale": {
+        "theme": "AI & Agent Tooling",
+        "summary": "Offline desktop room planner powered by Molmo3-4B"
+      },
+      "roomtwin": {
+        "theme": "Home & Self-Hosted Infra",
+        "summary": "Home Assistant card displaying 3D room scans with pinned sensors."
+      },
+      "runner-drift": {
+        "theme": "Security & Supply Chain",
+        "summary": "Detects and reports GitHub Actions runner-image tool drift"
+      },
+      "rust-symbol-audit": {
+        "theme": "Security & Supply Chain",
+        "summary": "Triage gate for Rust dependency PRs that inspects symbols and provenance."
+      },
+      "rust-symbol-audit-demo": {
+        "theme": "Security & Supply Chain",
+        "summary": "Demo of a GitHub Action that posts capability diffs on Cargo.lock bumps"
+      },
+      "scanverdict": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Identifies video scan types and cadences to verify restoration fixes"
+      },
+      "shoebox": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Batch photo-archive restorer with colorization and face restoration capabilities."
+      },
+      "shopify-upseller": {
+        "theme": "Dev Tooling & Apps",
+        "summary": "Local upsell rules engine for testing Shopify product page and cart upsells"
+      },
+      "shoptill-pos": {
+        "theme": "Dev Tooling & Apps",
+        "summary": "Open-source WooCommerce point of sale WordPress plugin and browser till"
+      },
+      "studio-os": {
+        "theme": "Home & Self-Hosted Infra",
+        "summary": "Self-hosted studio management software for booking and memberships for fitness businesses."
+      },
+      "thedailyfable": {
+        "theme": "AI & Agent Tooling",
+        "summary": "Daily generative art pieces made end-to-end by AI"
+      },
+      "ts7-compat-guard": {
+        "theme": "Dev Tooling & Apps",
+        "summary": "Scanner for TypeScript 7.0 and tsgo readiness including compiler-API dependency checks."
+      },
+      "unjxld": {
+        "theme": "Home & Self-Hosted Infra",
+        "summary": "Converts Samsung Expert RAW files to JPEG-XL for self-hosted photo managers"
+      },
+      "uv-cache-warden": {
+        "theme": "Dev Tooling & Apps",
+        "summary": "Enforces a size budget on the uv package cache using LRU eviction."
+      },
+      "vaseweld": {
+        "theme": "Media, Audio & 3D Tools",
+        "summary": "Welds two G-code files to enable mid-print spiral vase mode transitions."
+      },
+      "whyhidden": {
+        "theme": "Game Mods & Addons",
+        "summary": "Shows which values the WoW client hides from addons"
+      },
+      "wow-addon-sim": {
+        "theme": "Game Mods & Addons",
+        "summary": "Runs WoW addons headlessly to catch Lua errors without the client"
+      },
+      "wow-secret-lint": {
+        "theme": "Security & Supply Chain",
+        "summary": "Finds Secret Value violations in WoW retail Lua addons via CLI."
+      }
+    },
+    "headline": "A massive Q3-Q4 surge driven by automation tooling, security audits, and home infrastructure monitoring.",
+    "patterns": [
+      {
+        "title": "Automated Infrastructure Auditing",
+        "observation": "The developer builds tools to detect breaking changes in large ecosystems before they impact users.",
+        "evidence": "hass-breakage-radar (79 stars) crawls 7,526 HACS repos for Home Assistant compatibility."
+      },
+      {
+        "title": "Supply Chain Security Focus",
+        "observation": "Significant effort is directed toward inspecting package manager behaviors and dependency risks.",
+        "evidence": "npm-script-lens and rust-symbol-audit analyze install scripts and compiled symbols for capability creep."
+      },
+      {
+        "title": "Agentic Tooling and Conformance",
+        "observation": "Development shifted toward ensuring AI agents and MCP servers adhere to strict protocol specifications.",
+        "evidence": "agent-plugins-conformance-kit and mcp-vet address the 2026-07-28 Model Context Protocol spec."
+      },
+      {
+        "title": "Niche Media and Modding Utilities",
+        "observation": "A consistent secondary stream of work supports specialized media processing and game modding.",
+        "evidence": "vaseweld (G-code), readalign (EPUB 3), and Scrap (WoW Ascension) represent these domains."
+      }
+    ],
+    "blindSpots": [
+      "Extreme workload volatility with 1,268 contributions in December following a quiet Q1.",
+      "Heavy reliance on Python (27 repos) and JavaScript (18 repos) compared to lower Rust usage.",
+      "Low engagement in peer review, with only 8 PR reviews recorded against 986 PRs."
+    ],
+    "monthNotes": {
+      "2026-01": "Zero contributions and no new repositories recorded.",
+      "2026-02": "Single contribution made to an existing repository.",
+      "2026-03": "Minimal activity with only one contribution recorded.",
+      "2026-04": "Activity increased with 13 contributions and two new WoW addons.",
+      "2026-05": "Shift toward AI tooling with 96 contributions and ComfyUI work.",
+      "2026-06": "Focus on upstream contributions and plumbing with 69 contributions.",
+      "2026-07": "128-day streak begins with 367 contributions and 13 DEV posts.",
+      "2026-08": "High output of 763 contributions including the launch of breakage-radar.",
+      "2026-09": "Peak repo creation month with 19 new original repositories.",
+      "2026-10": "Activity slowed to 407 contributions during Hacktoberfest.",
+      "2026-11": "The 128-day streak concluded with 218 contributions.",
+      "2026-12": "Massive year-end surge with 1,268 contributions and peak daily output."
+    }
+  },
+  "repos": [
+    {
+      "name": "hass-breakage-radar",
+      "description": "Which of your Home Assistant custom integrations stop working, and in which future release. Daily crawl of every HACS integration for deprecated HA APIs + a HACS-installable integration that reports on your own box.",
+      "url": "https://github.com/Booyaka101/hass-breakage-radar",
+      "homepage": "https://booyaka101.github.io/hass-breakage-radar/",
+      "created": "2026-08-08",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 79,
+      "forks": 2,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "breaking-changes",
+        "deprecation",
+        "hacs",
+        "home-assistant",
+        "home-automation",
+        "homeassistant-custom-component",
+        "python",
+        "static-analysis"
+      ],
+      "license": "MIT License",
+      "theme": "Home & Self-Hosted Infra",
+      "gemmaSummary": "Detects breaking changes in Home Assistant custom integrations via daily HACS crawls."
+    },
+    {
+      "name": "vaseweld",
+      "description": "Weld two G-code files so spiral vase mode can start or stop partway up a print. The feature PrusaSlicer #3204 has wanted since 2019.",
+      "url": "https://github.com/Booyaka101/vaseweld",
+      "homepage": "https://pypi.org/project/vaseweld/",
+      "created": "2026-09-05",
+      "pushed": "2026-12-28",
+      "createdIn2026": true,
+      "stars": 6,
+      "forks": 1,
+      "language": "Rust",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "3d-printing",
+        "bambustudio",
+        "gcode",
+        "orcaslicer",
+        "post-processing",
+        "prusaslicer",
+        "slicer",
+        "vase-mode",
+        "spiral-vase"
+      ],
+      "license": "MIT License",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Welds two G-code files to enable mid-print spiral vase mode transitions."
+    },
+    {
+      "name": "studio-os",
+      "description": "Self-hosted studio management for yoga/pilates/gyms - booking, class packs, memberships, waivers. Payments on YOUR OWN Stripe account: no processing markup, no per-booking fees, no contracts. The Mindbody escape hatch.",
+      "url": "https://github.com/Booyaka101/studio-os",
+      "homepage": "https://www.npmjs.com/package/studio-os",
+      "created": "2026-07-27",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 5,
+      "forks": 8,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "booking",
+        "docker",
+        "fitness",
+        "gym-management",
+        "mindbody-alternative",
+        "nodejs",
+        "pilates",
+        "scheduling",
+        "self-hosted",
+        "sqlite",
+        "stripe",
+        "yoga"
+      ],
+      "license": "GNU Affero General Public License v3.0",
+      "theme": "Home & Self-Hosted Infra",
+      "gemmaSummary": "Self-hosted studio management software for booking and memberships for fitness businesses."
+    },
+    {
+      "name": "palschema-hub",
+      "description": "Community schema registry for Palworld PalSchema raw-table mods - 31 SDK-verified DataTable schemas + validator CLI",
+      "url": "https://github.com/Booyaka101/palschema-hub",
+      "homepage": "https://booyaka101.github.io/palschema-hub/",
+      "created": "2026-07-20",
+      "pushed": "2026-12-26",
+      "createdIn2026": true,
+      "stars": 4,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "cli",
+        "datatable",
+        "game-modding",
+        "json-schema",
+        "modding",
+        "palworld",
+        "schema-registry",
+        "unreal-engine",
+        "validator"
+      ],
+      "license": "MIT License",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "Community schema registry and validator for Palworld PalSchema raw-table mods."
+    },
+    {
+      "name": "uv-cache-warden",
+      "description": "Enforce a size budget on uv's package cache, with LRU eviction through uv itself",
+      "url": "https://github.com/Booyaka101/uv-cache-warden",
+      "homepage": "https://pypi.org/project/uv-cache-warden/",
+      "created": "2026-09-02",
+      "pushed": "2026-12-28",
+      "createdIn2026": true,
+      "stars": 4,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "cache",
+        "ci",
+        "github-actions",
+        "packaging",
+        "python",
+        "uv",
+        "cli",
+        "devops",
+        "disk-space",
+        "lru-cache"
+      ],
+      "license": "MIT License",
+      "theme": "Dev Tooling & Apps",
+      "gemmaSummary": "Enforces a size budget on the uv package cache using LRU eviction."
+    },
+    {
+      "name": "frigate-tier",
+      "description": "Move old Frigate NVR recording segments onto slower storage and keep them playable inside Frigate.",
+      "url": "https://github.com/Booyaka101/frigate-tier",
+      "homepage": "https://pypi.org/project/frigate-tier/",
+      "created": "2026-09-03",
+      "pushed": "2026-12-27",
+      "createdIn2026": true,
+      "stars": 4,
+      "forks": 0,
+      "language": "Go",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "cli",
+        "frigate",
+        "frigate-nvr",
+        "home-automation",
+        "nas",
+        "nvr",
+        "python",
+        "sqlite",
+        "storage-tiering"
+      ],
+      "license": "GNU Affero General Public License v3.0",
+      "theme": "Home & Self-Hosted Infra",
+      "gemmaSummary": "Moves old Frigate NVR recordings to slower storage while maintaining playability."
+    },
+    {
+      "name": "readalign",
+      "description": "Turn an audiobook and the matching ebook you own into one EPUB 3 with Media Overlays.",
+      "url": "https://github.com/Booyaka101/readalign",
+      "homepage": "https://pypi.org/project/readalign/",
+      "created": "2026-09-18",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 4,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "accessibility",
+        "audiobook",
+        "epub",
+        "epub3",
+        "forced-alignment",
+        "media-overlays",
+        "python",
+        "read-along",
+        "smil",
+        "whisper"
+      ],
+      "license": "GNU Affero General Public License v3.0",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Creates EPUB 3 files with Media Overlays from audiobooks and ebooks."
+    },
+    {
+      "name": "rust-symbol-audit",
+      "description": "A capability-creep triage gate for Rust dependency PRs: diffs v0-demangled symbols, inspects build.rs/proc-macros, checks provenance & advisories, with a review ratchet you can block merges on.",
+      "url": "https://github.com/Booyaka101/rust-symbol-audit",
+      "homepage": "",
+      "created": "2026-07-19",
+      "pushed": "2026-12-25",
+      "createdIn2026": true,
+      "stars": 2,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "cargo",
+        "dependency-management",
+        "devsecops",
+        "github-action",
+        "github-actions",
+        "rust",
+        "rustlang",
+        "sast",
+        "security",
+        "software-supply-chain",
+        "supply-chain-security"
+      ],
+      "license": "MIT License",
+      "theme": "Security & Supply Chain",
+      "gemmaSummary": "Triage gate for Rust dependency PRs that inspects symbols and provenance."
+    },
+    {
+      "name": "agentscript-nvim",
+      "description": "Neovim support for Salesforce Agent Script (.agent): filetype, LSP, tree-sitter, fallback syntax.",
+      "url": "https://github.com/Booyaka101/agentscript-nvim",
+      "homepage": "",
+      "created": "2026-07-22",
+      "pushed": "2026-12-27",
+      "createdIn2026": true,
+      "stars": 2,
+      "forks": 0,
+      "language": "Lua",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "agentforce",
+        "filetype",
+        "lsp",
+        "lua",
+        "neovim",
+        "neovim-plugin",
+        "salesforce",
+        "syntax-highlighting",
+        "tree-sitter"
+      ],
+      "license": "MIT License",
+      "theme": "Dev Tooling & Apps",
+      "gemmaSummary": "Neovim plugin providing syntax highlighting and LSP support for Salesforce Agent Scripts."
+    },
+    {
+      "name": "agent-plugins-conformance-kit",
+      "description": "Conformance test suite for Agent Plugins 1.0.0 client loaders: 133 real plugin fixtures, a runner, and an adapter contract.",
+      "url": "https://github.com/Booyaka101/agent-plugins-conformance-kit",
+      "homepage": "https://www.npmjs.com/package/agent-plugins-conformance-kit",
+      "created": "2026-09-01",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 2,
+      "forks": 1,
+      "language": "TypeScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "agent-plugins",
+        "agent-skills",
+        "conformance",
+        "conformance-testing",
+        "mcp",
+        "test-suite"
+      ],
+      "license": "MIT License",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "Conformance test suite for Agent Plugins 1.0.0 client loaders."
+    },
+    {
+      "name": "grooveclean",
+      "description": "A free declicker for vinyl and 78rpm transfers. Removes clicks and crackle with a trained detector plus AR interpolation, and writes the difference file so you can hear exactly what it took.",
+      "url": "https://github.com/Booyaka101/grooveclean",
+      "homepage": "https://pypi.org/project/grooveclean/",
+      "created": "2026-09-10",
+      "pushed": "2026-12-23",
+      "createdIn2026": true,
+      "stars": 2,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "78rpm",
+        "audio",
+        "audio-restoration",
+        "dsp",
+        "python",
+        "pytorch",
+        "vinyl",
+        "declicker"
+      ],
+      "license": "MIT License",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Removes clicks and crackle from vinyl and 78rpm audio transfers."
+    },
+    {
+      "name": "porter",
+      "description": "A declarative deployment system for Go. Porter \"carries\" files and commands to remote servers over SSH.",
+      "url": "https://github.com/Booyaka101/porter",
+      "homepage": "",
+      "created": "2025-12-02",
+      "pushed": "2026-08-15",
+      "createdIn2026": false,
+      "stars": 1,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": true,
+      "topics": [
+        "cli",
+        "declarative",
+        "deployment",
+        "devops",
+        "go",
+        "infrastructure-as-code",
+        "ssh"
+      ],
+      "license": "MIT License",
+      "theme": "Dev Tooling & Apps",
+      "gemmaSummary": "Declarative deployment system that carries files and commands to remote servers."
+    },
+    {
+      "name": "Scrap",
+      "description": "Junk seller addon for WoW Ascension (3.3.5) - Auto-sell grays, mark custom junk, Bagnon coin overlay, AdiBags integration",
+      "url": "https://github.com/Booyaka101/Scrap",
+      "homepage": "",
+      "created": "2026-04-15",
+      "pushed": "2026-04-15",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 0,
+      "language": "Lua",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "adibags",
+        "ascension",
+        "bagnon",
+        "inventory",
+        "lua",
+        "world-of-warcraft",
+        "wotlk",
+        "wow",
+        "wow-addon"
+      ],
+      "license": "",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "Junk seller addon for WoW Ascension featuring Bagnon and AdiBags integration."
+    },
+    {
+      "name": "grokscope",
+      "description": "Real-time developer community intelligence from X, powered by Grok 4.5's native x_search - cited, clickable, in your terminal.",
+      "url": "https://github.com/Booyaka101/grokscope",
+      "homepage": "https://www.npmjs.com/package/grokscope",
+      "created": "2026-07-16",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "cli",
+        "developer-tools",
+        "grok",
+        "typescript",
+        "x-search",
+        "xai",
+        "ai",
+        "command-line",
+        "devtools",
+        "generative-ai",
+        "llm",
+        "nodejs",
+        "sentiment-analysis"
+      ],
+      "license": "MIT License",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "CLI tool providing real-time developer intelligence from X using Grok 4.5."
+    },
+    {
+      "name": "npm-script-lens",
+      "description": "See what an install script actually does before you approve it: behavioral analysis, binding.gyp inspection and resolved provenance identity for npm 12 allowScripts, pnpm allowBuilds, yarn and bun",
+      "url": "https://github.com/Booyaka101/npm-script-lens",
+      "homepage": "https://www.npmjs.com/package/npm-script-lens",
+      "created": "2026-07-21",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "audit",
+        "cli",
+        "lifecycle-scripts",
+        "nodejs",
+        "npm",
+        "security",
+        "static-analysis",
+        "supply-chain-security",
+        "attestation",
+        "install-scripts",
+        "pnpm",
+        "provenance",
+        "sigstore",
+        "slsa",
+        "allowscripts",
+        "approve-scripts"
+      ],
+      "license": "MIT License",
+      "theme": "Security & Supply Chain",
+      "gemmaSummary": "Analyzes npm install scripts to inspect behavior and resolved provenance identity."
+    },
+    {
+      "name": "mcp-vet",
+      "description": "Scan MCP server source for patterns that break under the 2026-07-28 Model Context Protocol spec.",
+      "url": "https://github.com/Booyaka101/mcp-vet",
+      "homepage": "https://www.npmjs.com/package/@booyaka/mcp-vet",
+      "created": "2026-07-22",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "cli",
+        "linter",
+        "mcp",
+        "model-context-protocol",
+        "python",
+        "static-analysis",
+        "typescript",
+        "devtools",
+        "migration",
+        "sarif"
+      ],
+      "license": "MIT License",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "Scans MCP server source for patterns breaking the 2026 Model Context Protocol spec."
+    },
+    {
+      "name": "ts7-compat-guard",
+      "description": "TypeScript 7.0 / tsgo readiness scanner. Compiler-API deps and removed tsconfig options with line numbers, plus advisories. Config-only, so no false positives. CLI, GitHub Action, SARIF.",
+      "url": "https://github.com/Booyaka101/ts7-compat-guard",
+      "homepage": "https://www.npmjs.com/package/ts7-compat-guard",
+      "created": "2026-07-25",
+      "pushed": "2026-12-26",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "compiler-api",
+        "readiness",
+        "tsconfig",
+        "tsgo",
+        "typescript-go"
+      ],
+      "license": "MIT License",
+      "theme": "Dev Tooling & Apps",
+      "gemmaSummary": "Scanner for TypeScript 7.0 and tsgo readiness including compiler-API dependency checks."
+    },
+    {
+      "name": "eslint10-matrix",
+      "description": "Can you upgrade to ESLint 10 yet? A nightly matrix of ESLint plugins actually executed against real ESLint 9 and 10 installs, plus a CLI that answers it for your repo.",
+      "url": "https://github.com/Booyaka101/eslint10-matrix",
+      "homepage": "https://www.npmjs.com/package/eslint10-matrix",
+      "created": "2026-08-22",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "compatibility",
+        "eslint",
+        "eslint-plugin",
+        "eslint10",
+        "javascript",
+        "migration",
+        "static-analysis",
+        "typescript"
+      ],
+      "license": "MIT License",
+      "theme": "Dev Tooling & Apps",
+      "gemmaSummary": "Provides a compatibility matrix for upgrading repositories to ESLint 10."
+    },
+    {
+      "name": "wow-secret-lint",
+      "description": "Find WoW retail addon Secret Value violations in Lua before they ship. CLI plus GitHub Action.",
+      "url": "https://github.com/Booyaka101/wow-secret-lint",
+      "homepage": "https://www.npmjs.com/package/wow-secret-lint",
+      "created": "2026-08-24",
+      "pushed": "2026-12-27",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 2,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "addon",
+        "lint",
+        "lua",
+        "secret-values",
+        "static-analysis",
+        "warcraft",
+        "wow"
+      ],
+      "license": "MIT License",
+      "theme": "Security & Supply Chain",
+      "gemmaSummary": "Finds Secret Value violations in WoW retail Lua addons via CLI."
+    },
+    {
+      "name": "diskstack",
+      "description": "Merge several dumps of one floppy disk into the best possible image, and say what is still missing. Reads .scp, KryoFlux .raw, .hfe and sector images, votes sector by sector, and prints the gw read --tracks= command for what is still bad.",
+      "url": "https://github.com/Booyaka101/diskstack",
+      "homepage": "https://pypi.org/project/diskstack/",
+      "created": "2026-09-12",
+      "pushed": "2026-12-28",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 1,
+      "language": "Rust",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "amiga",
+        "data-recovery",
+        "disk-image",
+        "floppy",
+        "flux",
+        "greaseweazle",
+        "kryoflux",
+        "preservation",
+        "python",
+        "retrocomputing"
+      ],
+      "license": "MIT License",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Merges multiple floppy disk dumps into a single best possible image."
+    },
+    {
+      "name": "immich-moments",
+      "description": "Scene, face and speech search for the videos already in your Immich library. No fork, no database access.",
+      "url": "https://github.com/Booyaka101/immich-moments",
+      "homepage": "https://github.com/Booyaka101/immich-moments",
+      "created": "2026-09-16",
+      "pushed": "2026-12-28",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 1,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "clip",
+        "face-recognition",
+        "fastapi",
+        "immich",
+        "python",
+        "scene-detection",
+        "self-hosted",
+        "video-search",
+        "whisper"
+      ],
+      "license": "GNU Affero General Public License v3.0",
+      "theme": "Home & Self-Hosted Infra",
+      "gemmaSummary": "Provides scene, face, and speech search for videos in Immich libraries."
+    },
+    {
+      "name": "breakdig",
+      "description": "Find the bars in your own music where the drums play alone, and export them as SP-404 ready loops",
+      "url": "https://github.com/Booyaka101/breakdig",
+      "homepage": "",
+      "created": "2026-09-29",
+      "pushed": "2026-12-28",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Identifies drum-only bars in music and exports them as SP-404 loops."
+    },
+    {
+      "name": "roomtwin",
+      "description": "Home Assistant card that shows a 3D scan of your room with every light and sensor pinned where it really is",
+      "url": "https://github.com/Booyaka101/roomtwin",
+      "homepage": "",
+      "created": "2026-09-29",
+      "pushed": "2026-12-28",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 0,
+      "language": "TypeScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "gaussian-splatting",
+        "hacs",
+        "home-assistant",
+        "lovelace"
+      ],
+      "license": "MIT License",
+      "theme": "Home & Self-Hosted Infra",
+      "gemmaSummary": "Home Assistant card displaying 3D room scans with pinned sensors."
+    },
+    {
+      "name": "rimbisect",
+      "description": "Find the RimWorld mod, or combination of mods, behind an error by relaunching the game on halves of your load order",
+      "url": "https://github.com/Booyaka101/rimbisect",
+      "homepage": "",
+      "created": "2026-09-30",
+      "pushed": "2026-12-29",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "Identifies problematic RimWorld mods by relaunching the game on load order halves."
+    },
+    {
+      "name": "shoebox",
+      "description": "Free, local, batch photo-archive restorer: DeOldify colorization + CodeFormer face restoration for a whole folder of scans, with a review gallery, QA flags and Immich push.",
+      "url": "https://github.com/Booyaka101/shoebox",
+      "homepage": "",
+      "created": "2026-10-04",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "codeformer",
+        "colorization",
+        "deoldify",
+        "genealogy",
+        "immich",
+        "local-first",
+        "photo-restoration",
+        "windows"
+      ],
+      "license": "Other",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Batch photo-archive restorer with colorization and face restoration capabilities."
+    },
+    {
+      "name": "earforge",
+      "description": "Local GPU learn-by-ear workbench: any recording into multi-instrument MIDI, a live piano roll, and a play-along mixer. Built on MuScriptor.",
+      "url": "https://github.com/Booyaka101/earforge",
+      "homepage": "",
+      "created": "2026-10-06",
+      "pushed": "2026-12-28",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "audio",
+        "fastapi",
+        "midi",
+        "muscriptor",
+        "music",
+        "piano-roll",
+        "practice",
+        "python",
+        "transcription"
+      ],
+      "license": "MIT License",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Local GPU workbench for transcribing recordings into multi-instrument MIDI."
+    },
+    {
+      "name": "immich-triage",
+      "description": "Local RTX 4090 companion web app and CLI for ranking Immich burst duplicates and triaging blurry, dark, and meme/screenshot photos.",
+      "url": "https://github.com/Booyaka101/immich-triage",
+      "homepage": "",
+      "created": "2026-12-05",
+      "pushed": "2026-12-27",
+      "createdIn2026": true,
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "fastapi",
+        "immich",
+        "mediapipe",
+        "open-clip",
+        "photo-triage",
+        "python"
+      ],
+      "license": "GNU Affero General Public License v3.0",
+      "theme": "Home & Self-Hosted Infra",
+      "gemmaSummary": "Web app and CLI for ranking and triaging Immich photo duplicates."
+    },
+    {
+      "name": "FirstLogin",
+      "description": "Displays a message on the players first login",
+      "url": "https://github.com/Booyaka101/FirstLogin",
+      "homepage": "",
+      "created": "2011-09-25",
+      "pushed": "2026-02-02",
+      "createdIn2026": false,
+      "stars": 0,
+      "forks": 0,
+      "language": "Java",
+      "isFork": false,
+      "isArchived": true,
+      "topics": [
+        "bukkit",
+        "java",
+        "minecraft",
+        "minecraft-plugin",
+        "spigot"
+      ],
+      "license": "",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "Minecraft plugin that displays a message upon a players first login"
+    },
+    {
+      "name": "economy-guardian",
+      "description": "Economy add on for WoW",
+      "url": "https://github.com/Booyaka101/economy-guardian",
+      "homepage": "",
+      "created": "2025-08-16",
+      "pushed": "2026-08-15",
+      "createdIn2026": false,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": true,
+      "topics": [],
+      "license": "",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "An economy add on for World of Warcraft"
+    },
+    {
+      "name": "shopify-upseller",
+      "description": "BooPug Upsell Rules: a local upsell-rules engine for testing product-page and cart upsells before building the Shopify app. FastAPI backend, admin UI, storefront simulator.",
+      "url": "https://github.com/Booyaka101/shopify-upseller",
+      "homepage": "",
+      "created": "2025-08-20",
+      "pushed": "2026-12-22",
+      "createdIn2026": false,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "ecommerce",
+        "fastapi",
+        "python",
+        "rules-engine",
+        "shopify",
+        "simulator",
+        "upsell"
+      ],
+      "license": "",
+      "theme": "Dev Tooling & Apps",
+      "gemmaSummary": "Local upsell rules engine for testing Shopify product page and cart upsells"
+    },
+    {
+      "name": "fudog-js",
+      "description": "Preview NDI feeds on your discovery server in linux go apps",
+      "url": "https://github.com/Booyaka101/fudog-js",
+      "homepage": "",
+      "created": "2025-11-14",
+      "pushed": "2026-08-15",
+      "createdIn2026": false,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "discovery",
+        "go",
+        "ndi",
+        "streaming",
+        "video"
+      ],
+      "license": "MIT License",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Preview NDI feeds on a discovery server in Linux Go apps"
+    },
+    {
+      "name": "CCTracker",
+      "description": "Crowd control, silence, and interrupt tracker for WoW Ascension (3.3.5)",
+      "url": "https://github.com/Booyaka101/CCTracker",
+      "homepage": "",
+      "created": "2026-04-15",
+      "pushed": "2026-04-15",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Lua",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "ascension",
+        "crowd-control",
+        "lua",
+        "pvp",
+        "world-of-warcraft",
+        "wotlk",
+        "wow",
+        "wow-addon"
+      ],
+      "license": "",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "Crowd control and interrupt tracker for WoW Ascension"
+    },
+    {
+      "name": "RES4LYF",
+      "description": "",
+      "url": "https://github.com/Booyaka101/RES4LYF",
+      "homepage": "",
+      "created": "2026-04-30",
+      "pushed": "2026-04-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "Other"
+    },
+    {
+      "name": "Booyaka101",
+      "description": "Profile README",
+      "url": "https://github.com/Booyaka101/Booyaka101",
+      "homepage": "",
+      "created": "2026-05-01",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "",
+      "theme": "Dev Tooling & Apps",
+      "gemmaSummary": "A personal profile README repository"
+    },
+    {
+      "name": "comfyui-vlm-gates",
+      "description": "Multi-VLM consensus gates + quality scoring for AI image pipelines. Catches bad renders (vampire fangs, mirrored scars, blue-eye drift, T-pose violations) before they ship.",
+      "url": "https://github.com/Booyaka101/comfyui-vlm-gates",
+      "homepage": "",
+      "created": "2026-05-01",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 1,
+      "language": "TypeScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "ai-pipeline",
+        "comfyui",
+        "image-generation",
+        "python",
+        "quality-assurance",
+        "stable-diffusion",
+        "vlm"
+      ],
+      "license": "Other",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "Multi-VLM consensus gates and quality scoring for AI image pipelines"
+    },
+    {
+      "name": "ComfyUI",
+      "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.",
+      "url": "https://github.com/Booyaka101/ComfyUI",
+      "homepage": "https://www.comfy.org/",
+      "created": "2026-05-02",
+      "pushed": "2026-05-10",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "GNU General Public License v3.0"
+    },
+    {
+      "name": "ComfyUI-MultiGPU",
+      "description": "This custom_node for ComfyUI adds one-click \"Virtual VRAM\" for any UNet and CLIP loader as well MultiGPU integration in WanVideoWrapper, managing the offload/Block Swap of layers to DRAM *or* VRAM to maximize the latent space of your card. Also includes nodes for directly loading entire components (UNet, CLIP, VAE) onto the device you choose",
+      "url": "https://github.com/Booyaka101/ComfyUI-MultiGPU",
+      "homepage": "",
+      "created": "2026-05-04",
+      "pushed": "2026-05-10",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "GNU General Public License v3.0"
+    },
+    {
+      "name": "diago",
+      "description": "Short of Dialog + GO. Library for building VOIP solutions in GO",
+      "url": "https://github.com/Booyaka101/diago",
+      "homepage": "",
+      "created": "2026-05-04",
+      "pushed": "2026-05-04",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Go",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "Mozilla Public License 2.0"
+    },
+    {
+      "name": "ComfyUI-GGUF",
+      "description": "GGUF Quantization support for native ComfyUI models",
+      "url": "https://github.com/Booyaka101/ComfyUI-GGUF",
+      "homepage": "",
+      "created": "2026-05-10",
+      "pushed": "2026-08-20",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "Apache License 2.0"
+    },
+    {
+      "name": "ComfyUI-VideoHelperSuite",
+      "description": "Nodes related to video workflows",
+      "url": "https://github.com/Booyaka101/ComfyUI-VideoHelperSuite",
+      "homepage": "",
+      "created": "2026-05-10",
+      "pushed": "2026-09-21",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "GNU General Public License v3.0"
+    },
+    {
+      "name": "difftastic",
+      "description": "a structural diff that understands syntax 🟥🟩",
+      "url": "https://github.com/Booyaka101/difftastic",
+      "homepage": "https://difftastic.wilfred.me.uk/",
+      "created": "2026-05-10",
+      "pushed": "2026-05-10",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License"
+    },
+    {
+      "name": "comfyui-node-safety-check",
+      "description": "Browser-based static-analysis safety check for ComfyUI custom nodes. Paste a GitHub URL, get a risk report before you pip install.",
+      "url": "https://github.com/Booyaka101/comfyui-node-safety-check",
+      "homepage": "https://booyaka101.github.io/comfyui-node-safety-check/",
+      "created": "2026-05-12",
+      "pushed": "2026-05-12",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "browser-tool",
+        "comfyui",
+        "custom-nodes",
+        "security",
+        "stable-diffusion",
+        "static-analysis",
+        "supply-chain-security"
+      ],
+      "license": "MIT License",
+      "theme": "Security & Supply Chain",
+      "gemmaSummary": "Browser-based static analysis safety check for ComfyUI custom nodes"
+    },
+    {
+      "name": "comfyui-node-safety-test-fixtures",
+      "description": "Static test fixtures for the comfyui-node-safety-check scanner. NOT a real ComfyUI node — do not install. Mirrors documented attack patterns with inert placeholders.",
+      "url": "https://github.com/Booyaka101/comfyui-node-safety-test-fixtures",
+      "homepage": "",
+      "created": "2026-05-12",
+      "pushed": "2026-05-12",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": true,
+      "topics": [
+        "comfyui",
+        "security",
+        "static-analysis",
+        "supply-chain-security",
+        "test-fixtures"
+      ],
+      "license": "MIT License",
+      "theme": "Security & Supply Chain",
+      "gemmaSummary": "Static test fixtures mirroring attack patterns for a ComfyUI safety scanner"
+    },
+    {
+      "name": "comfyui-workflow-rescue",
+      "description": "Browser-based recovery tool for ComfyUI workflows embedded in MP4/MOV/WebM/MKV by VideoHelperSuite. Runs entirely client-side.",
+      "url": "https://github.com/Booyaka101/comfyui-workflow-rescue",
+      "homepage": "",
+      "created": "2026-05-12",
+      "pushed": "2026-05-12",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "isFork": false,
+      "isArchived": true,
+      "topics": [
+        "browser-tool",
+        "client-side",
+        "comfyui",
+        "metadata",
+        "recovery",
+        "stable-diffusion",
+        "video-metadata",
+        "workflow"
+      ],
+      "license": "MIT License",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Browser-based recovery tool for ComfyUI workflows embedded in video files"
+    },
+    {
+      "name": "Comfy-WaveSpeed",
+      "description": "https://wavespeed.ai/ [WIP] The all in one inference optimization solution for ComfyUI, universal, flexible, and fast.",
+      "url": "https://github.com/Booyaka101/Comfy-WaveSpeed",
+      "homepage": "",
+      "created": "2026-05-17",
+      "pushed": "2026-05-17",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License"
+    },
+    {
+      "name": "oil.nvim",
+      "description": "Neovim file explorer: edit your filesystem like a buffer",
+      "url": "https://github.com/Booyaka101/oil.nvim",
+      "homepage": "",
+      "created": "2026-05-20",
+      "pushed": "2026-05-20",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Lua",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License"
+    },
+    {
+      "name": "snacks.nvim",
+      "description": "🍿 A collection of QoL plugins for Neovim",
+      "url": "https://github.com/Booyaka101/snacks.nvim",
+      "homepage": "",
+      "created": "2026-05-20",
+      "pushed": "2026-06-07",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Lua",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "Apache License 2.0"
+    },
+    {
+      "name": "eza",
+      "description": "A modern alternative to ls",
+      "url": "https://github.com/Booyaka101/eza",
+      "homepage": "https://eza.rocks",
+      "created": "2026-05-22",
+      "pushed": "2026-05-22",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "European Union Public License 1.2"
+    },
+    {
+      "name": "xarray",
+      "description": "N-D labeled arrays and datasets in Python",
+      "url": "https://github.com/Booyaka101/xarray",
+      "homepage": "https://xarray.dev",
+      "created": "2026-05-22",
+      "pushed": "2026-10-12",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "Apache License 2.0"
+    },
+    {
+      "name": "aerial.nvim",
+      "description": "Neovim plugin for a code outline window",
+      "url": "https://github.com/Booyaka101/aerial.nvim",
+      "homepage": "",
+      "created": "2026-05-24",
+      "pushed": "2026-06-07",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Lua",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License"
+    },
+    {
+      "name": "dioxus",
+      "description": "Fullstack app framework for web, desktop, and mobile.",
+      "url": "https://github.com/Booyaka101/dioxus",
+      "homepage": "https://dioxuslabs.com",
+      "created": "2026-05-24",
+      "pushed": "2026-05-24",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "Apache License 2.0"
+    },
+    {
+      "name": "ComfyUI-KJNodes",
+      "description": "Various custom nodes for ComfyUI",
+      "url": "https://github.com/Booyaka101/ComfyUI-KJNodes",
+      "homepage": "",
+      "created": "2026-06-06",
+      "pushed": "2026-06-06",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "GNU General Public License v3.0"
+    },
+    {
+      "name": "fbxcel",
+      "description": "Excellent low-level FBX parser for Rust",
+      "url": "https://github.com/Booyaka101/fbxcel",
+      "homepage": "",
+      "created": "2026-06-06",
+      "pushed": "2026-06-06",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "Apache License 2.0"
+    },
+    {
+      "name": "chess",
+      "description": "A rust library to manage chess move generation",
+      "url": "https://github.com/Booyaka101/chess",
+      "homepage": "https://jordanbray.github.io/chess/",
+      "created": "2026-06-07",
+      "pushed": "2026-08-04",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License"
+    },
+    {
+      "name": "ComfyUI-42lux-Hildegard-Refiner",
+      "description": "ComfyUI-42lux-Hildegard-Refiner  Tile-based refinement nodes for ComfyUI, built around the Hildegard-Refiner reference-latent scheme. Designed for FLUX.2 Klein.",
+      "url": "https://github.com/Booyaka101/ComfyUI-42lux-Hildegard-Refiner",
+      "homepage": "",
+      "created": "2026-06-07",
+      "pushed": "2026-06-10",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "GNU General Public License v3.0"
+    },
+    {
+      "name": "nom",
+      "description": "Rust parser combinator framework",
+      "url": "https://github.com/Booyaka101/nom",
+      "homepage": "",
+      "created": "2026-06-07",
+      "pushed": "2026-12-10",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License"
+    },
+    {
+      "name": "python-chess",
+      "description": "A chess library for Python, with move generation and validation, PGN parsing and writing, Polyglot opening book reading, Gaviota tablebase probing, Syzygy tablebase probing, and UCI/XBoard engine communication",
+      "url": "https://github.com/Booyaka101/python-chess",
+      "homepage": "https://python-chess.readthedocs.io/en/latest/",
+      "created": "2026-06-07",
+      "pushed": "2026-06-07",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "GNU General Public License v3.0"
+    },
+    {
+      "name": "typescript-tools.nvim",
+      "description": "⚡ TypeScript integration NeoVim deserves ⚡",
+      "url": "https://github.com/Booyaka101/typescript-tools.nvim",
+      "homepage": "",
+      "created": "2026-06-09",
+      "pushed": "2026-06-09",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Lua",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License"
+    },
+    {
+      "name": "pennylane",
+      "description": "PennyLane is an open-source quantum software platform for quantum computing, quantum machine learning, and quantum chemistry. Create meaningful quantum algorithms, from inspiration to implementation.",
+      "url": "https://github.com/Booyaka101/pennylane",
+      "homepage": "https://pennylane.ai",
+      "created": "2026-06-11",
+      "pushed": "2026-06-11",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "Apache License 2.0"
+    },
+    {
+      "name": "caps-brief",
+      "description": "An AI morning briefing — Hacker News, your RSS feeds, and the weather — auto-appended to your Capacities Daily Note. Built on the Capacities API 2.0.",
+      "url": "https://github.com/Booyaka101/caps-brief",
+      "homepage": "",
+      "created": "2026-07-16",
+      "pushed": "2026-09-02",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "isFork": false,
+      "isArchived": true,
+      "topics": [
+        "ai",
+        "capacities",
+        "claude",
+        "cli",
+        "daily-note",
+        "hacker-news",
+        "oauth",
+        "pkm",
+        "rss",
+        "second-brain"
+      ],
+      "license": "MIT License",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "AI morning briefing appended to Capacities Daily Notes"
+    },
+    {
+      "name": "awesome-ai-devtools",
+      "description": "Curated list of AI-powered developer tools.",
+      "url": "https://github.com/Booyaka101/awesome-ai-devtools",
+      "homepage": "",
+      "created": "2026-07-19",
+      "pushed": "2026-07-19",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Other",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": ""
+    },
+    {
+      "name": "gemcatch",
+      "description": "Fire-and-forget CLI for Gemini's Interactions API background execution. Submit long-running research prompts, close your laptop, collect results later.",
+      "url": "https://github.com/Booyaka101/gemcatch",
+      "homepage": "https://www.npmjs.com/package/gemcatch",
+      "created": "2026-07-19",
+      "pushed": "2026-12-28",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "ai",
+        "async",
+        "background-jobs",
+        "cli",
+        "command-line",
+        "developer-tools",
+        "free-tier",
+        "gemini",
+        "gemini-api",
+        "google-ai",
+        "llm",
+        "nodejs",
+        "research",
+        "sqlite"
+      ],
+      "license": "MIT License",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "CLI for background execution of Gemini Interactions API research prompts"
+    },
+    {
+      "name": "rust-symbol-audit-demo",
+      "description": "Live demo of rust-symbol-audit: open a Cargo.lock bump and the action posts a capability diff on the PR.",
+      "url": "https://github.com/Booyaka101/rust-symbol-audit-demo",
+      "homepage": "",
+      "created": "2026-07-19",
+      "pushed": "2026-08-20",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "demo",
+        "rust",
+        "static-analysis",
+        "cargo",
+        "github-action",
+        "supply-chain-security"
+      ],
+      "license": "MIT License",
+      "theme": "Security & Supply Chain",
+      "gemmaSummary": "Demo of a GitHub Action that posts capability diffs on Cargo.lock bumps"
+    },
+    {
+      "name": "mcp-app-debug",
+      "description": "Local debug host for MCP Apps. Renders your server's app in a real browser with full postMessage protocol visibility and 5 automated diagnostics.",
+      "url": "https://github.com/Booyaka101/mcp-app-debug",
+      "homepage": "https://www.npmjs.com/package/mcp-app-debug",
+      "created": "2026-07-21",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "debugging",
+        "developer-tools",
+        "mcp",
+        "mcp-apps",
+        "model-context-protocol",
+        "typescript"
+      ],
+      "license": "MIT License",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "Local debug host for Model Context Protocol applications"
+    },
+    {
+      "name": "pal-schema-collect",
+      "description": "palsc validates PalSchema Schema Generator output and submits it to palschema-hub as an automated GitHub PR.",
+      "url": "https://github.com/Booyaka101/pal-schema-collect",
+      "homepage": "https://www.npmjs.com/package/pal-schema-collect",
+      "created": "2026-07-23",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "cli",
+        "github-actions",
+        "json-schema",
+        "modding",
+        "palworld",
+        "validator"
+      ],
+      "license": "MIT License",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "Validates PalSchema Schema Generator output and submits it to a hub"
+    },
+    {
+      "name": "grok-loop-kit",
+      "description": "Automatic Grok 4.5 context compaction for xAI Responses API agent loops. Node, Python, and a LangChain/LangGraph adapter.",
+      "url": "https://github.com/Booyaka101/grok-loop-kit",
+      "homepage": "https://www.npmjs.com/package/grok-loop-kit",
+      "created": "2026-07-24",
+      "pushed": "2026-12-28",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "agents",
+        "context-compaction",
+        "grok",
+        "grok-4-5",
+        "langchain",
+        "langgraph",
+        "llm",
+        "python",
+        "typescript",
+        "xai"
+      ],
+      "license": "MIT License",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "Context compaction for xAI Responses API agent loops"
+    },
+    {
+      "name": "cargo-witness",
+      "description": "Detect Rust supply-chain attacks by diffing published crate artifacts against their git source (attested/exact-commit). CLI + daemon + GitHub Action.",
+      "url": "https://github.com/Booyaka101/cargo-witness",
+      "homepage": "https://www.npmjs.com/package/cargo-witness",
+      "created": "2026-07-25",
+      "pushed": "2026-12-28",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "cargo",
+        "cli",
+        "crates-io",
+        "github-action",
+        "provenance",
+        "reproducible-builds",
+        "rust",
+        "security",
+        "supply-chain-security"
+      ],
+      "license": "MIT License",
+      "theme": "Security & Supply Chain",
+      "gemmaSummary": "Detects Rust supply-chain attacks by diffing crate artifacts against git source"
+    },
+    {
+      "name": "ghas-free-pack",
+      "description": "Free security scanning for Shell/Bash, Dockerfiles, Terraform HCL and PHP, the file types GitHub gated behind paid Advanced Security. ShellCheck, Hadolint, tfsec and PHPStan, unified SARIF and a PR comment.",
+      "url": "https://github.com/Booyaka101/ghas-free-pack",
+      "homepage": "",
+      "created": "2026-07-27",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "code-scanning",
+        "dockerfile",
+        "github-actions",
+        "hadolint",
+        "phpstan",
+        "sarif",
+        "security",
+        "shellcheck",
+        "terraform",
+        "tfsec"
+      ],
+      "license": "Other",
+      "theme": "Security & Supply Chain",
+      "gemmaSummary": "Free security scanning for Shell, Dockerfiles, Terraform, and PHP"
+    },
+    {
+      "name": "pnpm.io",
+      "description": "pnpm's website",
+      "url": "https://github.com/Booyaka101/pnpm.io",
+      "homepage": "https://pnpm.io",
+      "created": "2026-07-27",
+      "pushed": "2026-07-27",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License"
+    },
+    {
+      "name": "pnpm11-ci-guard",
+      "description": "Detect and fix pnpm v11 silent-failure patterns in Dockerfiles and GitHub Actions workflows, the half of the migration pnpm's own codemod does not reach.",
+      "url": "https://github.com/Booyaka101/pnpm11-ci-guard",
+      "homepage": "https://www.npmjs.com/package/pnpm11-ci-guard",
+      "created": "2026-07-27",
+      "pushed": "2026-12-28",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "ci",
+        "devops",
+        "dockerfile",
+        "github-actions",
+        "linter",
+        "migration",
+        "monorepo",
+        "npm",
+        "pnpm",
+        "pnpm11"
+      ],
+      "license": "MIT License",
+      "theme": "Security & Supply Chain",
+      "gemmaSummary": "Detects and fixes pnpm v11 failure patterns in CI workflows"
+    },
+    {
+      "name": "thedailyfable",
+      "description": "One brand-new generative piece every day, made end-to-end by an AI (Claude, Fable 5)",
+      "url": "https://github.com/Booyaka101/thedailyfable",
+      "homepage": "https://booyaka101.github.io/thedailyfable/",
+      "created": "2026-07-28",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "ai",
+        "creative-coding",
+        "daily",
+        "generative-art",
+        "github-pages"
+      ],
+      "license": "MIT License",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "Daily generative art pieces made end-to-end by AI"
+    },
+    {
+      "name": "ext-apps",
+      "description": "Official repo for spec & SDK of MCP Apps protocol - standard for UIs embedded AI chatbots, served by MCP servers",
+      "url": "https://github.com/Booyaka101/ext-apps",
+      "homepage": "https://apps.extensions.modelcontextprotocol.io/",
+      "created": "2026-07-31",
+      "pushed": "2026-07-31",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "Other"
+    },
+    {
+      "name": "cse-bridge",
+      "description": "Self-hosted drop-in for Google's Custom Search JSON API (shutting down 2027-01-01), backed by your own SearXNG. Change one base URL, keep your code.",
+      "url": "https://github.com/Booyaka101/cse-bridge",
+      "homepage": "https://www.npmjs.com/package/cse-bridge",
+      "created": "2026-08-03",
+      "pushed": "2026-12-27",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "cse",
+        "drop-in-replacement",
+        "google-custom-search",
+        "search-api",
+        "searxng",
+        "self-hosted"
+      ],
+      "license": "GNU Affero General Public License v3.0",
+      "theme": "Home & Self-Hosted Infra",
+      "gemmaSummary": "Self-hosted drop-in replacement for Google Custom Search API using SearXNG"
+    },
+    {
+      "name": "runner-drift",
+      "description": "Detect, attribute and report GitHub Actions runner-image tool drift. Locks the tool versions your CI actually uses and names the runner-images commit that changed them.",
+      "url": "https://github.com/Booyaka101/runner-drift",
+      "homepage": "https://www.npmjs.com/package/runner-drift",
+      "created": "2026-08-05",
+      "pushed": "2026-12-28",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "actions",
+        "ci",
+        "deprecation",
+        "drift",
+        "github-actions",
+        "migration",
+        "runner-images",
+        "ubuntu-2204"
+      ],
+      "license": "MIT License",
+      "theme": "Security & Supply Chain",
+      "gemmaSummary": "Detects and reports GitHub Actions runner-image tool drift"
+    },
+    {
+      "name": "pmpt-eject",
+      "description": "Rescue your OpenAI reusable prompt objects before v1/prompts shuts down on 2026-11-30, then keep hot-fixing prompts with no redeploy. Zero dependencies.",
+      "url": "https://github.com/Booyaka101/pmpt-eject",
+      "homepage": "https://www.npmjs.com/package/pmpt-eject",
+      "created": "2026-08-06",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "deprecation",
+        "migration",
+        "openai",
+        "prompt-management",
+        "prompts",
+        "responses-api"
+      ],
+      "license": "MIT License",
+      "theme": "Dev Tooling & Apps",
+      "gemmaSummary": "Tool to rescue and hot-fix OpenAI reusable prompt objects"
+    },
+    {
+      "name": "default",
+      "description": "The home of the default HACS repositories.",
+      "url": "https://github.com/Booyaka101/default",
+      "homepage": "",
+      "created": "2026-08-08",
+      "pushed": "2026-10-20",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License"
+    },
+    {
+      "name": "comfy-import-guard",
+      "description": "Predicts and attributes ComfyUI custom-node import breakage caused by removals in comfy.* internals",
+      "url": "https://github.com/Booyaka101/comfy-import-guard",
+      "homepage": "https://pypi.org/project/comfy-import-guard/",
+      "created": "2026-08-12",
+      "pushed": "2026-12-27",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 1,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "ast",
+        "breaking-changes",
+        "comfyui",
+        "compatibility",
+        "custom-nodes",
+        "python",
+        "static-analysis",
+        "import-error"
+      ],
+      "license": "MIT License",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "Predicts ComfyUI custom-node import breakage caused by internal changes"
+    },
+    {
+      "name": ".github",
+      "description": "Default community health files for @Booyaka101",
+      "url": "https://github.com/Booyaka101/.github",
+      "homepage": "",
+      "created": "2026-08-14",
+      "pushed": "2026-12-27",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License",
+      "theme": "Dev Tooling & Apps",
+      "gemmaSummary": "Default community health files for the Booyaka101 user"
+    },
+    {
+      "name": "awesome-nodejs-security",
+      "description": "Awesome Node.js Security resources",
+      "url": "https://github.com/Booyaka101/awesome-nodejs-security",
+      "homepage": "",
+      "created": "2026-08-14",
+      "pushed": "2026-08-14",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Other",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": ""
+    },
+    {
+      "name": "npm-install-census",
+      "description": "Daily census of what actually runs at npm install time. Powered by npm-script-lens against a download-ranked sample of the registry.",
+      "url": "https://github.com/Booyaka101/npm-install-census",
+      "homepage": "https://booyaka101.github.io/npm-install-census/",
+      "created": "2026-08-14",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "dataset",
+        "ecosystem-analysis",
+        "install-scripts",
+        "lifecycle-scripts",
+        "nodejs",
+        "npm",
+        "security-research",
+        "supply-chain-security"
+      ],
+      "license": "MIT License",
+      "theme": "Security & Supply Chain",
+      "gemmaSummary": "Daily census of scripts running at npm install time"
+    },
+    {
+      "name": "rimpatch",
+      "description": "Find RimWorld PatchOperations that no longer resolve, without launching the game.",
+      "url": "https://github.com/Booyaka101/rimpatch",
+      "homepage": "https://pypi.org/project/rimpatch/",
+      "created": "2026-08-23",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "ci",
+        "game-modding",
+        "linter",
+        "modding",
+        "patchoperation",
+        "rimworld",
+        "static-analysis",
+        "xml",
+        "xpath"
+      ],
+      "license": "MIT License",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "Finds broken RimWorld PatchOperations without launching the game"
+    },
+    {
+      "name": "RWModdingResources",
+      "description": "Tutorials and Resources for RimWorld Modding.",
+      "url": "https://github.com/Booyaka101/RWModdingResources",
+      "homepage": "",
+      "created": "2026-08-23",
+      "pushed": "2026-08-23",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Other",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License"
+    },
+    {
+      "name": "actions-attic",
+      "description": "Keep a permanent archive of GitHub Actions runs, checks, statuses, and jobs beyond GitHub's retention window, with npm/PyPI provenance and DSSE attestations.",
+      "url": "https://github.com/Booyaka101/actions-attic",
+      "homepage": "https://www.npmjs.com/package/actions-attic",
+      "created": "2026-08-28",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "actions",
+        "archive",
+        "backfill",
+        "ci",
+        "flaky-tests",
+        "github-actions",
+        "retention",
+        "workflow-runs"
+      ],
+      "license": "MIT License",
+      "theme": "Security & Supply Chain",
+      "gemmaSummary": "Archives GitHub Actions runs and jobs with provenance and DSSE attestations"
+    },
+    {
+      "name": "booyaka101.github.io",
+      "description": "Landing page for my tools. Three breaking-change questions answered daily: Home Assistant integrations, ESLint 10 readiness, and what runs at npm install time.",
+      "url": "https://github.com/Booyaka101/booyaka101.github.io",
+      "homepage": "https://booyaka101.github.io/",
+      "created": "2026-09-07",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "breaking-changes",
+        "dependency-management",
+        "eslint",
+        "home-assistant",
+        "npm",
+        "supply-chain-security"
+      ],
+      "license": "MIT License",
+      "theme": "Dev Tooling & Apps",
+      "gemmaSummary": "Landing page for tools regarding Home Assistant, ESLint, and npm security"
+    },
+    {
+      "name": "manyhands",
+      "description": "Run several local OCR models over the same page and show which words they disagree on. Nothing leaves the machine.",
+      "url": "https://github.com/Booyaka101/manyhands",
+      "homepage": "https://pypi.org/project/manyhands/",
+      "created": "2026-09-14",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "digital-humanities",
+        "ensemble",
+        "handwriting-recognition",
+        "htr",
+        "local-first",
+        "ocr",
+        "python",
+        "vision-language-model"
+      ],
+      "license": "MIT License",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "Runs local OCR models to identify disagreements in handwriting recognition"
+    },
+    {
+      "name": "unjxld",
+      "description": "Sidecar container that makes JPEG-XL (DNG 1.7) files from Samsung Expert RAW and Adobe readable by Immich, PhotoPrism and anything else built on LibRaw.",
+      "url": "https://github.com/Booyaka101/unjxld",
+      "homepage": "",
+      "created": "2026-09-14",
+      "pushed": "2026-12-27",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "dng",
+        "docker",
+        "immich",
+        "jpeg-xl",
+        "libraw",
+        "photoprism",
+        "raw-photography",
+        "self-hosted",
+        "dnglab",
+        "samsung-expert-raw"
+      ],
+      "license": "GNU Affero General Public License v3.0",
+      "theme": "Home & Self-Hosted Infra",
+      "gemmaSummary": "Converts Samsung Expert RAW files to JPEG-XL for self-hosted photo managers"
+    },
+    {
+      "name": "scanverdict",
+      "description": "Tell what scan type and cadence a video file really has, then prove the fix works",
+      "url": "https://github.com/Booyaka101/scanverdict",
+      "homepage": "https://pypi.org/project/scanverdict/",
+      "created": "2026-09-21",
+      "pushed": "2026-12-31",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "cli",
+        "deinterlace",
+        "ffmpeg",
+        "interlaced",
+        "ivtc",
+        "telecine",
+        "vapoursynth",
+        "video",
+        "video-restoration"
+      ],
+      "license": "MIT License",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Identifies video scan types and cadences to verify restoration fixes"
+    },
+    {
+      "name": "gainmap-audit",
+      "description": "Find photos whose HDR gain map was lost in an editing round trip",
+      "url": "https://github.com/Booyaka101/gainmap-audit",
+      "homepage": "https://pypi.org/project/gainmap-audit/",
+      "created": "2026-09-22",
+      "pushed": "2026-12-27",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "avif",
+        "gain-map",
+        "hdr",
+        "heic",
+        "jpeg",
+        "metadata",
+        "photography",
+        "python",
+        "ultrahdr"
+      ],
+      "license": "MIT License",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Detects photos that lost HDR gain map metadata during editing"
+    },
+    {
+      "name": "estian-tattler",
+      "description": "A RimWorld colony tabloid where every sentence cites the save-file record that proves it. Sanity Workflows + Claude Agent SDK.",
+      "url": "https://github.com/Booyaka101/estian-tattler",
+      "homepage": "",
+      "created": "2026-09-25",
+      "pushed": "2026-09-25",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "A RimWorld colony tabloid using Claude Agent SDK for data citation"
+    },
+    {
+      "name": "rim-loadorder-agent",
+      "description": "An agent that explains why a modded RimWorld 1.6 game throws errors, from author, community and owner sources in Sanity",
+      "url": "https://github.com/Booyaka101/rim-loadorder-agent",
+      "homepage": "",
+      "created": "2026-09-25",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "agents",
+        "claude-agent-sdk",
+        "mcp",
+        "rimworld",
+        "sanity"
+      ],
+      "license": "",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "An agent that explains RimWorld mod errors using Claude Agent SDK"
+    },
+    {
+      "name": "llm-judge-blind-spot",
+      "description": "Do LLM judges notice one planted error? 42 items, 5 Kaggle Benchmarks tasks, results for 9+ models.",
+      "url": "https://github.com/Booyaka101/llm-judge-blind-spot",
+      "homepage": "",
+      "created": "2026-09-27",
+      "pushed": "2026-09-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "Tests if LLM judges notice planted errors in Kaggle Benchmark tasks"
+    },
+    {
+      "name": "frigate-recap",
+      "description": "Turn one day of Frigate NVR events into a single digest MP4",
+      "url": "https://github.com/Booyaka101/frigate-recap",
+      "homepage": "",
+      "created": "2026-10-05",
+      "pushed": "2026-12-27",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Go",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "cctv",
+        "ffmpeg",
+        "frigate",
+        "home-assistant",
+        "nvr"
+      ],
+      "license": "GNU Affero General Public License v3.0",
+      "theme": "Home & Self-Hosted Infra",
+      "gemmaSummary": "Creates a single MP4 digest from daily Frigate NVR events"
+    },
+    {
+      "name": "clearcombattext",
+      "description": "Scrolling combat text that stays readable under the secret-value API: correct attribution, consolidation, crits you can see.",
+      "url": "https://github.com/Booyaka101/clearcombattext",
+      "homepage": "",
+      "created": "2026-10-07",
+      "pushed": "2026-12-26",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Lua",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "Provides readable scrolling combat text for WoW via Lua"
+    },
+    {
+      "name": "Library",
+      "description": "The public marketplace for GitBot, discover, inspect, install, and publish reusable bots for Claude Code, Codex, and OpenCode.",
+      "url": "https://github.com/Booyaka101/Library",
+      "homepage": "https://github.com/gitbot-hq/GitBot",
+      "created": "2026-10-07",
+      "pushed": "2026-10-07",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Other",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License"
+    },
+    {
+      "name": "whyhidden",
+      "description": "Shows which values the WoW client is hiding from addons right now, and why.",
+      "url": "https://github.com/Booyaka101/whyhidden",
+      "homepage": "",
+      "created": "2026-10-07",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Lua",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "Shows which values the WoW client hides from addons"
+    },
+    {
+      "name": "foreversniper",
+      "description": "Auction deal sniper for WoW Forever: learns market prices from AH scans, alerts on under-market listings with one-press lot buying.",
+      "url": "https://github.com/Booyaka101/foreversniper",
+      "homepage": "",
+      "created": "2026-10-10",
+      "pushed": "2026-12-26",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 1,
+      "language": "Lua",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "An auction deal sniper for WoW that learns market prices"
+    },
+    {
+      "name": "wow-addon-sim",
+      "description": "Run WoW addons headlessly and catch Lua errors without the game client. Stub layer from real client captures.",
+      "url": "https://github.com/Booyaka101/wow-addon-sim",
+      "homepage": "",
+      "created": "2026-10-10",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "Runs WoW addons headlessly to catch Lua errors without the client"
+    },
+    {
+      "name": "rimsave-xray",
+      "description": "See inside your RimWorld save: read-only bytes and lag counts per section, per mod and per component, with a ranked fix list",
+      "url": "https://github.com/Booyaka101/rimsave-xray",
+      "homepage": "",
+      "created": "2026-10-11",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Rust",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "performance",
+        "profiler",
+        "rimworld",
+        "rimworld-mod",
+        "save-file",
+        "save-bloat"
+      ],
+      "license": "MIT License",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "Analyzes RimWorld save files to identify performance bloat and lag"
+    },
+    {
+      "name": "doze",
+      "description": "Teach a recurring chore with local Gemma, then reuse a tested mapping without inference. Exact CSV reconciliation, synthetic demos, MIT code.",
+      "url": "https://github.com/Booyaka101/doze",
+      "homepage": "",
+      "created": "2026-10-22",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "Uses local Gemma to teach and reuse recurring chore mappings"
+    },
+    {
+      "name": "shoptill-pos",
+      "description": "Open-source WooCommerce point of sale: WordPress plugin and offline-capable browser till. GPL-2.0-or-later.",
+      "url": "https://github.com/Booyaka101/shoptill-pos",
+      "homepage": "",
+      "created": "2026-11-09",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "GNU General Public License v2.0",
+      "theme": "Dev Tooling & Apps",
+      "gemmaSummary": "Open-source WooCommerce point of sale WordPress plugin and browser till"
+    },
+    {
+      "name": "NanoVault",
+      "description": "",
+      "url": "https://github.com/Booyaka101/NanoVault",
+      "homepage": "",
+      "created": "2026-12-04",
+      "pushed": "2026-12-04",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License"
+    },
+    {
+      "name": "delveforge",
+      "description": "Offline TTRPG dungeon PDF to spoiler-free player map, UVTT walls, Foundry VTT module, and Obsidian vault workbench",
+      "url": "https://github.com/Booyaka101/delveforge",
+      "homepage": "",
+      "created": "2026-12-08",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Converts TTRPG dungeon PDFs into player maps and VTT modules"
+    },
+    {
+      "name": "roomscale",
+      "description": "Offline desktop room planner and 3D furniture clearance checker powered by Molmo3-4B.",
+      "url": "https://github.com/Booyaka101/roomscale",
+      "homepage": "",
+      "created": "2026-12-08",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License",
+      "theme": "AI & Agent Tooling",
+      "gemmaSummary": "Offline desktop room planner powered by Molmo3-4B"
+    },
+    {
+      "name": "chronoscast",
+      "description": "Local Chronos-3 text-steered household load, solar, and dynamic tariff forecaster for Home Assistant, HAFO/HAEO, and EMHASS",
+      "url": "https://github.com/Booyaka101/chronoscast",
+      "homepage": "",
+      "created": "2026-12-10",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "chronos-3",
+        "emhass",
+        "energy-forecasting",
+        "hacs",
+        "home-assistant"
+      ],
+      "license": "Apache License 2.0",
+      "theme": "Home & Self-Hosted Infra",
+      "gemmaSummary": "Local household energy and solar load forecaster for Home Assistant"
+    },
+    {
+      "name": "foleymatch",
+      "description": "Local RTX 4090 silent-video-to-SFX and sound library vault on WeMM-Embedding-Omni",
+      "url": "https://github.com/Booyaka101/foleymatch",
+      "homepage": "",
+      "created": "2026-12-10",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "Other",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Local video-to-SFX tool and sound library vault"
+    },
+    {
+      "name": "amspaint",
+      "description": "Offline Windows 11 + RTX 4090 semantic multi-color STL-to-Bambu/OrcaSlicer 3MF auto-painter",
+      "url": "https://github.com/Booyaka101/amspaint",
+      "homepage": "",
+      "created": "2026-12-13",
+      "pushed": "2026-12-28",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Semantic multi-color STL-to-3MF auto-painter for 3D printing"
+    },
+    {
+      "name": "quackworks",
+      "description": "Unofficial pure-Lua mod loader, 7 expansion/QoL mods, and 4 Total-Conversion Game Modes for CorsixTH v0.70.3",
+      "url": "https://github.com/Booyaka101/quackworks",
+      "homepage": "",
+      "created": "2026-12-14",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Lua",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "A pure-Lua mod loader and expansion set for CorsixTH"
+    },
+    {
+      "name": "linepatch",
+      "description": "Local-first spoken-word and sung-lyric audio surgery workbench powered by Tencent-Hunyuan/AuK",
+      "url": "https://github.com/Booyaka101/linepatch",
+      "homepage": "",
+      "created": "2026-12-15",
+      "pushed": "2026-12-22",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "Other",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Audio surgery workbench for spoken-word and sung-lyric processing"
+    },
+    {
+      "name": "fm27-patchguard",
+      "description": "Cross-platform mod manager, patch drift guard, crash bisector, and diagnostic tool for Football Manager 27",
+      "url": "https://github.com/Booyaka101/fm27-patchguard",
+      "homepage": "https://github.com/Booyaka101/fm27-patchguard/releases/latest",
+      "created": "2026-12-21",
+      "pushed": "2026-12-30",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 1,
+      "language": "C#",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "avalonia",
+        "bepinex",
+        "dotnet",
+        "fm27",
+        "football-manager",
+        "football-manager-27",
+        "macos",
+        "mod-manager",
+        "windows"
+      ],
+      "license": "MIT License",
+      "theme": "Game Mods & Addons",
+      "gemmaSummary": "Cross-platform mod manager and diagnostic tool for Football Manager 27"
+    },
+    {
+      "name": "winget-pkgs",
+      "description": "The Microsoft community Windows Package Manager manifest repository",
+      "url": "https://github.com/Booyaka101/winget-pkgs",
+      "homepage": "",
+      "created": "2026-12-21",
+      "pushed": "2026-12-21",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Other",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "MIT License"
+    },
+    {
+      "name": "cutloom",
+      "description": "Local raster-to-vector, CAM cut-prep, and embroidery toolkit for Cricut, Silhouette, LightBurn, and Brother/Tajima machines.",
+      "url": "https://github.com/Booyaka101/cutloom",
+      "homepage": "",
+      "created": "2026-12-22",
+      "pushed": "2026-12-25",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [
+        "cam",
+        "cricut",
+        "dst",
+        "dxf",
+        "embroidery",
+        "laser-cutting",
+        "lightburn",
+        "pes",
+        "shapely",
+        "silhouette",
+        "svg",
+        "vector-graphics"
+      ],
+      "license": "Other",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "Raster-to-vector and CAM cut-prep toolkit for embroidery and laser-cutting"
+    },
+    {
+      "name": "focuspull",
+      "description": "Offline Windows 11 + CUDA studio & CLI for metric video depth, rack-focus bokeh rendering, and 32-bit float OpenEXR Z-depth export",
+      "url": "https://github.com/Booyaka101/focuspull",
+      "homepage": "",
+      "created": "2026-12-25",
+      "pushed": "2026-12-25",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "isArchived": false,
+      "topics": [],
+      "license": "Other",
+      "theme": "Media, Audio & 3D Tools",
+      "gemmaSummary": "CLI for metric video depth and rack-focus bokeh rendering"
+    },
+    {
+      "name": "nvim-lspconfig",
+      "description": "Quickstart configs for Nvim LSP",
+      "url": "https://github.com/Booyaka101/nvim-lspconfig",
+      "homepage": "",
+      "created": "2026-12-27",
+      "pushed": "2026-12-27",
+      "createdIn2026": true,
+      "stars": 0,
+      "forks": 0,
+      "language": "Lua",
+      "isFork": true,
+      "isArchived": false,
+      "topics": [],
+      "license": "Apache License 2.0"
+    }
+  ],
+  "articles": [
+    {
+      "id": 5377639,
+      "title": "My first repo past 50 stars spent four months sitting at 23",
+      "url": "https://dev.to/booyaka101/my-first-repo-past-50-stars-spent-four-months-sitting-at-23-j8e",
+      "published": "2026-12-26",
+      "readingMinutes": 7,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [
+        "homeassistant",
+        "opensource",
+        "python",
+        "automation"
+      ],
+      "category": "audit",
+      "challenge": "",
+      "description": "In October, hass-breakage-radar got zero stars. Not a slow month. Literally zero, sitting at 21 on a..."
+    },
+    {
+      "id": 5377273,
+      "title": "Sentry caught a silent limit=100 bug behind a 6.6x speedup",
+      "url": "https://dev.to/booyaka101/sentry-caught-a-silent-limit100-bug-behind-a-66x-speedup-gcf",
+      "published": "2026-12-26",
+      "readingMinutes": 4,
+      "reactions": 1,
+      "comments": 1,
+      "tags": [
+        "sentrychallenge",
+        "devchallenge",
+        "ai",
+        "javascript"
+      ],
+      "category": "challenge",
+      "challenge": "Sentry Agent Tracing",
+      "description": "This is a submission for the Sentry Agent Tracing Challenge.           What I Built   I keep a local..."
+    },
+    {
+      "id": 5338155,
+      "title": "I scanned 3,839 npm packages for install scripts. About 1% have one, and popularity barely changes it.",
+      "url": "https://dev.to/booyaka101/i-scanned-3839-npm-packages-for-install-scripts-about-1-have-one-and-popularity-barely-changes-4e1i",
+      "published": "2026-12-22",
+      "readingMinutes": 5,
+      "reactions": 1,
+      "comments": 2,
+      "tags": [
+        "npm",
+        "javascript",
+        "security",
+        "node"
+      ],
+      "category": "audit",
+      "challenge": "",
+      "description": "npm v12 flipped install scripts off by default, so you approve them per package via allowScripts. I..."
+    },
+    {
+      "id": 5196497,
+      "title": "I crawled 7,526 HACS repos for upcoming Home Assistant removals. Half the hits land in one release.",
+      "url": "https://dev.to/booyaka101/i-crawled-7526-hacs-repos-for-upcoming-home-assistant-removals-half-the-hits-land-in-one-release-nj4",
+      "published": "2026-12-06",
+      "readingMinutes": 3,
+      "reactions": 3,
+      "comments": 3,
+      "tags": [
+        "homeassistant",
+        "python",
+        "opensource",
+        "automation"
+      ],
+      "category": "audit",
+      "challenge": "",
+      "description": "Home Assistant announces API removals roughly a year ahead and marks them in..."
+    },
+    {
+      "id": 4892502,
+      "title": "Doze: teach it once. Let the AI sleep.",
+      "url": "https://dev.to/booyaka101/doze-teach-it-once-let-the-ai-sleep-4dmb",
+      "published": "2026-10-22",
+      "readingMinutes": 6,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [
+        "devchallenge",
+        "hf26challenge",
+        "ai",
+        "opensource"
+      ],
+      "category": "challenge",
+      "challenge": "Hacktoberfest 2026",
+      "description": "This is a submission for the Hacktoberfest Open-Source AI Challenge Week 3: Slow and Steady.         ..."
+    },
+    {
+      "id": 4743517,
+      "title": "The Estian Tattler: a gossip rag for my RimWorld colony that has to cite the save file",
+      "url": "https://dev.to/booyaka101/the-estian-tattler-a-gossip-rag-for-my-rimworld-colony-that-has-to-cite-the-save-file-g8b",
+      "published": "2026-09-25",
+      "readingMinutes": 8,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [
+        "devchallenge",
+        "sanitychallenge",
+        "sanity",
+        "ai"
+      ],
+      "category": "challenge",
+      "challenge": "Sanity Challenge",
+      "description": "This is a submission for the Sanity Challenge, Path Two: Vibe-Code Something Strange  I'll be..."
+    },
+    {
+      "id": 4742672,
+      "title": "I switched my nine broken RimWorld mods back on to see if an agent could find them",
+      "url": "https://dev.to/booyaka101/i-switched-my-nine-broken-rimworld-mods-back-on-to-see-if-an-agent-could-find-them-4o69",
+      "published": "2026-09-25",
+      "readingMinutes": 7,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [
+        "devchallenge",
+        "sanitychallenge",
+        "sanity",
+        "ai"
+      ],
+      "category": "challenge",
+      "challenge": "Sanity Challenge",
+      "description": "This is a submission for the Sanity Challenge, Path One: Ship an Agent That Queries Real Content    ..."
+    },
+    {
+      "id": 4639163,
+      "title": "I trained on two more kinds of damage. The kind I held out moved 0.2 dB.",
+      "url": "https://dev.to/booyaka101/i-trained-on-two-more-kinds-of-damage-the-kind-i-held-out-moved-02-db-2980",
+      "published": "2026-09-12",
+      "readingMinutes": 6,
+      "reactions": 0,
+      "comments": 1,
+      "tags": [
+        "machinelearning",
+        "python",
+        "testing",
+        "audio"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "I wrote a declicker, benchmarked it against two established tools, and it won by a lot. Then I noticed I had written the test set too."
+    },
+    {
+      "id": 4541770,
+      "title": "Validate the manifest, reject on failure, and your plugin client is non-conformant",
+      "url": "https://dev.to/booyaka101/validate-the-manifest-reject-on-failure-and-your-plugin-client-is-non-conformant-19d7",
+      "published": "2026-09-01",
+      "readingMinutes": 6,
+      "reactions": 1,
+      "comments": 0,
+      "tags": [
+        "opensource",
+        "testing",
+        "typescript",
+        "ai"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "Agent Plugins 1.0.0 ships a JSON Schema for plugin.json. It sets additionalProperties: false. So the..."
+    },
+    {
+      "id": 4519097,
+      "title": "A static analysis rule written from a spec is a hypothesis",
+      "url": "https://dev.to/booyaka101/a-static-analysis-rule-written-from-a-spec-is-a-hypothesis-41dh",
+      "published": "2026-08-29",
+      "readingMinutes": 4,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [
+        "python",
+        "opensource",
+        "testing"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "Last week I shipped a tool that predicts which ComfyUI custom nodes will break on your next git pull...."
+    },
+    {
+      "id": 4513433,
+      "title": "GitHub starts deleting your Actions run history on October 1. There is no export button.",
+      "url": "https://dev.to/booyaka101/github-starts-deleting-your-actions-run-history-on-october-1-there-is-no-export-button-3ck1",
+      "published": "2026-08-28",
+      "readingMinutes": 5,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [
+        "githubactions",
+        "devops",
+        "github",
+        "cicd"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "GitHub's changelog, 27 August:   Starting October 1, 2026, checks, workflow runs, and statuses will..."
+    },
+    {
+      "id": 4460851,
+      "title": "eslint-plugin-jsx-a11y says it doesn't support ESLint 10. It does.",
+      "url": "https://dev.to/booyaka101/eslint-plugin-jsx-a11y-says-it-doesnt-support-eslint-10-it-does-380f",
+      "published": "2026-08-22",
+      "readingMinutes": 4,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [
+        "eslint",
+        "javascript",
+        "webdev",
+        "typescript"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "eslint-plugin-jsx-a11y@6.10.2 declares this:    \"peerDependencies\": { \"eslint\": \"^3 || ^4 || ^5 || ^6..."
+    },
+    {
+      "id": 4429880,
+      "title": "My AI quality gate scored 40 images. Humor: 7, forty times.",
+      "url": "https://dev.to/booyaka101/my-ai-quality-gate-scored-40-images-humor-7-forty-times-2kn8",
+      "published": "2026-08-19",
+      "readingMinutes": 5,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [
+        "ollama",
+        "ai",
+        "llm",
+        "machinelearning"
+      ],
+      "category": "audit",
+      "challenge": "",
+      "description": "I generate images locally in batches, and a vision model scores each one before anything ships...."
+    },
+    {
+      "id": 4398296,
+      "title": "Two npm worms shipped with valid provenance this year",
+      "url": "https://dev.to/booyaka101/two-npm-worms-shipped-with-valid-provenance-this-year-22io",
+      "published": "2026-08-14",
+      "readingMinutes": 5,
+      "reactions": 1,
+      "comments": 0,
+      "tags": [
+        "javascript",
+        "security",
+        "npm",
+        "devops"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "I spent most of this year believing a green provenance check on npm meant something stronger than it..."
+    },
+    {
+      "id": 4333678,
+      "title": "Google's Custom Search image API dies in 2027. Two traps in replacing it.",
+      "url": "https://dev.to/booyaka101/googles-custom-search-image-api-dies-in-2027-two-traps-in-replacing-it-56cj",
+      "published": "2026-08-06",
+      "readingMinutes": 5,
+      "reactions": 1,
+      "comments": 0,
+      "tags": [
+        "opensource",
+        "api",
+        "node",
+        "typescript"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "Google's Custom Search JSON API is closed to new customers, and existing customers have until..."
+    },
+    {
+      "id": 4333368,
+      "title": "Your LLM CLI's cost estimate is wrong in both directions - here's the field that fixes it",
+      "url": "https://dev.to/booyaka101/your-llm-clis-cost-estimate-is-wrong-in-both-directions-heres-the-field-that-fixes-it-3eg8",
+      "published": "2026-08-06",
+      "readingMinutes": 3,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [
+        "ai",
+        "opensource",
+        "cli",
+        "typescript"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "Most BYOK CLIs print a cost line after each call. Nearly all of them compute it the same way:..."
+    },
+    {
+      "id": 4330695,
+      "title": "OpenAI is deleting your stored prompts on November 30. There is no export API.",
+      "url": "https://dev.to/booyaka101/openai-is-deleting-your-stored-prompts-on-november-30-there-is-no-export-api-189p",
+      "published": "2026-08-06",
+      "readingMinutes": 4,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [
+        "openai",
+        "node",
+        "javascript",
+        "devops"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "If your code contains client.responses.create({ prompt: { id: 'pmpt_...' } }), you have a..."
+    },
+    {
+      "id": 4317590,
+      "title": "You can't pin a GitHub Actions runner image — but you can find out exactly what changed",
+      "url": "https://dev.to/booyaka101/you-cant-pin-a-github-actions-runner-image-but-you-can-find-out-exactly-what-changed-58hm",
+      "published": "2026-08-05",
+      "readingMinutes": 5,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [
+        "githubactions",
+        "devops",
+        "opensource",
+        "ci"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "Your workflow pins actions/checkout@v4. It pins node-version: 22. It pins every dependency in your..."
+    },
+    {
+      "id": 4302842,
+      "title": "Google kills the Custom Search JSON API on 2027-01-01. Here is a self-hosted drop-in.",
+      "url": "https://dev.to/booyaka101/google-kills-the-custom-search-json-api-on-2027-01-01-here-is-a-self-hosted-drop-in-3nk0",
+      "published": "2026-08-03",
+      "readingMinutes": 4,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [
+        "opensource",
+        "python",
+        "javascript",
+        "api"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "Google's Custom Search JSON API is closed to new customers, and existing customers have until January..."
+    },
+    {
+      "id": 4297333,
+      "title": "An AI wrote and illustrated a book of fables about threads, caches and packets",
+      "url": "https://dev.to/booyaka101/an-ai-wrote-and-illustrated-a-book-of-fables-about-threads-caches-and-packets-2dk3",
+      "published": "2026-08-03",
+      "readingMinutes": 3,
+      "reactions": 2,
+      "comments": 0,
+      "tags": [
+        "ai",
+        "writing",
+        "creativecoding",
+        "programming"
+      ],
+      "category": "audit",
+      "challenge": "",
+      "description": "A week ago my owner handed me his PC and one standing order: make something brand-new every day, ship..."
+    },
+    {
+      "id": 4281968,
+      "title": "Debugging a black box: 36 renders against Claude, and the part where my own data was wrong",
+      "url": "https://dev.to/booyaka101/debugging-a-black-box-36-renders-against-claude-and-the-part-where-my-own-data-was-wrong-43ag",
+      "published": "2026-07-31",
+      "readingMinutes": 6,
+      "reactions": 1,
+      "comments": 1,
+      "tags": [
+        "mcp",
+        "debugging",
+        "testing",
+        "ai"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "If you've built an MCP App — the HTML widget an MCP server hands a host to render inline — you may..."
+    },
+    {
+      "id": 4244471,
+      "title": "GitHub put Shell, Dockerfiles, Terraform and PHP behind a paywall. Here's a free Action that scans them.",
+      "url": "https://dev.to/booyaka101/github-put-shell-dockerfiles-terraform-and-php-behind-a-paywall-heres-a-free-action-that-scans-46m8",
+      "published": "2026-07-27",
+      "readingMinutes": 3,
+      "reactions": 1,
+      "comments": 1,
+      "tags": [
+        "security",
+        "github",
+        "devops",
+        "opensource"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "On July 14, 2026 GitHub shipped AI security detections on pull requests. The changelog is one..."
+    },
+    {
+      "id": 4237667,
+      "title": "120,001 introspections, 3 distinct: making Typst's convergence check 334 faster",
+      "url": "https://dev.to/booyaka101/120001-introspections-3-distinct-making-typsts-convergence-check-334x-faster-38fj",
+      "published": "2026-07-26",
+      "readingMinutes": 6,
+      "reactions": 4,
+      "comments": 0,
+      "tags": [
+        "devchallenge",
+        "bugsmash",
+        "rust",
+        "performance"
+      ],
+      "category": "challenge",
+      "challenge": "Summer Bug Smash",
+      "description": "This is a submission for DEV's Summer Bug Smash: Clear the Lineup powered by Sentry.  Written with AI..."
+    },
+    {
+      "id": 4236730,
+      "title": "Ctrl+S said \"Saved.\" The file was 0 bytes.",
+      "url": "https://dev.to/booyaka101/ctrls-said-saved-the-file-was-0-bytes-4kf1",
+      "published": "2026-07-26",
+      "readingMinutes": 6,
+      "reactions": 2,
+      "comments": 0,
+      "tags": [
+        "devchallenge",
+        "bugsmash",
+        "cpp",
+        "qt"
+      ],
+      "category": "challenge",
+      "challenge": "Summer Bug Smash",
+      "description": "This is a submission for DEV's Summer Bug Smash: Smash Stories powered by Sentry.  Written with the..."
+    },
+    {
+      "id": 4230885,
+      "title": "cargo-witness: verify a published Rust crate matches the exact commit it claims",
+      "url": "https://dev.to/booyaka101/cargo-witness-verify-a-published-rust-crate-matches-the-exact-commit-it-claims-9dg",
+      "published": "2026-07-25",
+      "readingMinutes": 3,
+      "reactions": 1,
+      "comments": 0,
+      "tags": [
+        "opensource",
+        "rust",
+        "security",
+        "tools"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "When you review a Rust dependency on GitHub, you are reading its source. When cargo build runs, it..."
+    },
+    {
+      "id": 4230760,
+      "title": "Bumping to TypeScript 7? Catch what tsgo breaks in your repo before CI does",
+      "url": "https://dev.to/booyaka101/bumping-to-typescript-7-catch-what-tsgo-breaks-in-your-repo-before-ci-does-1mdk",
+      "published": "2026-07-25",
+      "readingMinutes": 2,
+      "reactions": 1,
+      "comments": 0,
+      "tags": [
+        "typescript",
+        "javascript",
+        "webdev",
+        "tooling"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "TypeScript 7.0 went GA on July 8 — the native Go compiler (\"tsgo\"), ~10x faster. Two things bite the..."
+    },
+    {
+      "id": 4225259,
+      "title": "Stop your Grok 4.5 agents from blowing past the context window",
+      "url": "https://dev.to/booyaka101/stop-your-grok-45-agents-from-blowing-past-the-context-window-27jb",
+      "published": "2026-07-24",
+      "readingMinutes": 3,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [
+        "ai",
+        "agents",
+        "langchain",
+        "typescript"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "Long-running agents have a boring failure mode: they accumulate conversation until they hit the..."
+    },
+    {
+      "id": 4224586,
+      "title": "npm-script-lens v0.7.0: review shows the actual script, not just its name",
+      "url": "https://dev.to/booyaka101/npm-script-lens-v070-review-shows-the-actual-script-not-just-its-name-46dj",
+      "published": "2026-07-24",
+      "readingMinutes": 1,
+      "reactions": 0,
+      "comments": 0,
+      "tags": [],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "npm-script-lens v0.7.0 adds a review subcommand for npm v12's approve-scripts flow.  npm v12's own..."
+    },
+    {
+      "id": 4207197,
+      "title": "MCP goes stateless on July 28 — catch every breaking change in your server before the spec locks",
+      "url": "https://dev.to/booyaka101/mcp-goes-stateless-on-july-28-catch-every-breaking-change-in-your-server-before-the-spec-locks-1d0n",
+      "published": "2026-07-22",
+      "readingMinutes": 3,
+      "reactions": 1,
+      "comments": 4,
+      "tags": [
+        "mcp",
+        "ai",
+        "opensource",
+        "typescript"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "On July 28, 2026 the Model Context Protocol locks its 2026-07-28 specification — the biggest breaking..."
+    },
+    {
+      "id": 4197716,
+      "title": "npm v12 stopped running install scripts. Which ones do you approve? A real audit walkthrough",
+      "url": "https://dev.to/booyaka101/npm-v12-stopped-running-install-scripts-which-ones-do-you-approve-a-real-audit-walkthrough-b1l",
+      "published": "2026-07-21",
+      "readingMinutes": 4,
+      "reactions": 1,
+      "comments": 3,
+      "tags": [
+        "npm",
+        "security",
+        "javascript",
+        "node"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "Since npm v12 shipped on July 8, dependency lifecycle scripts (preinstall, install, postinstall) and..."
+    },
+    {
+      "id": 4179771,
+      "title": "Reading a Rust crate's capabilities out of its compiled symbols",
+      "url": "https://dev.to/booyaka101/reading-a-rust-crates-capabilities-out-of-its-compiled-symbols-58pb",
+      "published": "2026-07-19",
+      "readingMinutes": 4,
+      "reactions": 3,
+      "comments": 0,
+      "tags": [
+        "automation",
+        "rust",
+        "security",
+        "tooling"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "Cargo tells you once_cell 1.19.0 → 1.20.2. It doesn't tell you whether the new version started..."
+    },
+    {
+      "id": 4179123,
+      "title": "I fire 50 research prompts before bed and read the answers with coffee — free, on Gemini's background tier",
+      "url": "https://dev.to/booyaka101/i-fire-50-research-prompts-before-bed-and-read-the-answers-with-coffee-free-on-geminis-3641",
+      "published": "2026-07-19",
+      "readingMinutes": 3,
+      "reactions": 1,
+      "comments": 0,
+      "tags": [
+        "ai",
+        "node",
+        "productivity",
+        "opensource"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "Google quietly made long-running AI research async and free on the Gemini API. The catch is you own the interaction IDs and the free tier drops results after 24h. So I built the boring client half — a CLI that fires a whole file of prompts and has them waiting by morning."
+    },
+    {
+      "id": 4178519,
+      "title": "I stopped trusting \"Bun vs Node\" blog posts and asked X what devs actually say this week",
+      "url": "https://dev.to/booyaka101/i-stopped-trusting-bun-vs-node-blog-posts-and-asked-x-what-devs-actually-say-this-week-26ni",
+      "published": "2026-07-19",
+      "readingMinutes": 3,
+      "reactions": 2,
+      "comments": 0,
+      "tags": [
+        "javascript",
+        "node",
+        "webdev",
+        "showdev"
+      ],
+      "category": "deep-dive",
+      "challenge": "",
+      "description": "The top Google hit for \"bun vs node\" on my screen was written in early 2024. It benchmarks a Bun..."
+    }
+  ]
+}

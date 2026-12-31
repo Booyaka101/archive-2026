@@ -1,0 +1,4199 @@
+[
+  {
+    "createdAt": "2026-09-21T03:03:18Z",
+    "description": "Tell what scan type and cadence a video file really has, then prove the fix works",
+    "forkCount": 0,
+    "homepageUrl": "https://pypi.org/project/scanverdict/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "scanverdict",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-12-31T00:22:00Z",
+    "repositoryTopics": [
+      {
+        "name": "cli"
+      },
+      {
+        "name": "deinterlace"
+      },
+      {
+        "name": "ffmpeg"
+      },
+      {
+        "name": "interlaced"
+      },
+      {
+        "name": "ivtc"
+      },
+      {
+        "name": "telecine"
+      },
+      {
+        "name": "vapoursynth"
+      },
+      {
+        "name": "video"
+      },
+      {
+        "name": "video-restoration"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/scanverdict"
+  },
+  {
+    "createdAt": "2026-05-01T04:21:14Z",
+    "description": "Multi-VLM consensus gates + quality scoring for AI image pipelines. Catches bad renders (vampire fangs, mirrored scars, blue-eye drift, T-pose violations) before they ship.",
+    "forkCount": 1,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "other",
+      "name": "Other",
+      "nickname": ""
+    },
+    "name": "comfyui-vlm-gates",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-12-30T23:50:40Z",
+    "repositoryTopics": [
+      {
+        "name": "ai-pipeline"
+      },
+      {
+        "name": "comfyui"
+      },
+      {
+        "name": "image-generation"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "quality-assurance"
+      },
+      {
+        "name": "stable-diffusion"
+      },
+      {
+        "name": "vlm"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/comfyui-vlm-gates"
+  },
+  {
+    "createdAt": "2026-08-05T05:35:46Z",
+    "description": "Mobile UI for driving Claude Code, the daily build scout, and the CI guard ledger + PR self-heal.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": true,
+    "licenseInfo": null,
+    "name": "claude-phone",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-30T23:40:05Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/claude-phone"
+  },
+  {
+    "createdAt": "2026-11-09T02:26:59Z",
+    "description": "Open-source WooCommerce point of sale: WordPress plugin and offline-capable browser till. GPL-2.0-or-later.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "gpl-2.0",
+      "name": "GNU General Public License v2.0",
+      "nickname": "GNU GPLv2"
+    },
+    "name": "shoptill-pos",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-12-30T18:11:43Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/shoptill-pos"
+  },
+  {
+    "createdAt": "2026-07-16T11:30:08Z",
+    "description": "Real-time developer community intelligence from X, powered by Grok 4.5's native x_search - cited, clickable, in your terminal.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/grokscope",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "grokscope",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-30T17:24:54Z",
+    "repositoryTopics": [
+      {
+        "name": "cli"
+      },
+      {
+        "name": "developer-tools"
+      },
+      {
+        "name": "grok"
+      },
+      {
+        "name": "typescript"
+      },
+      {
+        "name": "x-search"
+      },
+      {
+        "name": "xai"
+      },
+      {
+        "name": "ai"
+      },
+      {
+        "name": "command-line"
+      },
+      {
+        "name": "devtools"
+      },
+      {
+        "name": "generative-ai"
+      },
+      {
+        "name": "llm"
+      },
+      {
+        "name": "nodejs"
+      },
+      {
+        "name": "sentiment-analysis"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/grokscope"
+  },
+  {
+    "createdAt": "2026-07-22T11:50:08Z",
+    "description": "Scan MCP server source for patterns that break under the 2026-07-28 Model Context Protocol spec.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/@booyaka/mcp-vet",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "mcp-vet",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-12-30T17:20:55Z",
+    "repositoryTopics": [
+      {
+        "name": "cli"
+      },
+      {
+        "name": "linter"
+      },
+      {
+        "name": "mcp"
+      },
+      {
+        "name": "model-context-protocol"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "static-analysis"
+      },
+      {
+        "name": "typescript"
+      },
+      {
+        "name": "devtools"
+      },
+      {
+        "name": "migration"
+      },
+      {
+        "name": "sarif"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/mcp-vet"
+  },
+  {
+    "createdAt": "2026-12-21T13:28:40Z",
+    "description": "Cross-platform mod manager, patch drift guard, crash bisector, and diagnostic tool for Football Manager 27",
+    "forkCount": 1,
+    "homepageUrl": "https://github.com/Booyaka101/fm27-patchguard/releases/latest",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "fm27-patchguard",
+    "primaryLanguage": {
+      "name": "C#"
+    },
+    "pushedAt": "2026-12-30T17:13:49Z",
+    "repositoryTopics": [
+      {
+        "name": "avalonia"
+      },
+      {
+        "name": "bepinex"
+      },
+      {
+        "name": "dotnet"
+      },
+      {
+        "name": "fm27"
+      },
+      {
+        "name": "football-manager"
+      },
+      {
+        "name": "football-manager-27"
+      },
+      {
+        "name": "macos"
+      },
+      {
+        "name": "mod-manager"
+      },
+      {
+        "name": "windows"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/fm27-patchguard"
+  },
+  {
+    "createdAt": "2026-12-07T16:17:07Z",
+    "description": "",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": true,
+    "licenseInfo": null,
+    "name": "scriptradar",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-30T17:07:14Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/scriptradar"
+  },
+  {
+    "createdAt": "2026-10-11T23:15:08Z",
+    "description": "See inside your RimWorld save: read-only bytes and lag counts per section, per mod and per component, with a ranked fix list",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "rimsave-xray",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-12-30T17:04:12Z",
+    "repositoryTopics": [
+      {
+        "name": "performance"
+      },
+      {
+        "name": "profiler"
+      },
+      {
+        "name": "rimworld"
+      },
+      {
+        "name": "rimworld-mod"
+      },
+      {
+        "name": "save-file"
+      },
+      {
+        "name": "save-bloat"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/rimsave-xray"
+  },
+  {
+    "createdAt": "2026-08-23T05:15:35Z",
+    "description": "Find RimWorld PatchOperations that no longer resolve, without launching the game.",
+    "forkCount": 0,
+    "homepageUrl": "https://pypi.org/project/rimpatch/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "rimpatch",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-12-30T17:03:13Z",
+    "repositoryTopics": [
+      {
+        "name": "ci"
+      },
+      {
+        "name": "game-modding"
+      },
+      {
+        "name": "linter"
+      },
+      {
+        "name": "modding"
+      },
+      {
+        "name": "patchoperation"
+      },
+      {
+        "name": "rimworld"
+      },
+      {
+        "name": "static-analysis"
+      },
+      {
+        "name": "xml"
+      },
+      {
+        "name": "xpath"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/rimpatch"
+  },
+  {
+    "createdAt": "2026-09-25T12:50:59Z",
+    "description": "An agent that explains why a modded RimWorld 1.6 game throws errors, from author, community and owner sources in Sanity",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": null,
+    "name": "rim-loadorder-agent",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-12-30T16:57:58Z",
+    "repositoryTopics": [
+      {
+        "name": "agents"
+      },
+      {
+        "name": "claude-agent-sdk"
+      },
+      {
+        "name": "mcp"
+      },
+      {
+        "name": "rimworld"
+      },
+      {
+        "name": "sanity"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/rim-loadorder-agent"
+  },
+  {
+    "createdAt": "2026-08-08T05:52:58Z",
+    "description": "Which of your Home Assistant custom integrations stop working, and in which future release. Daily crawl of every HACS integration for deprecated HA APIs + a HACS-installable integration that reports on your own box.",
+    "forkCount": 2,
+    "homepageUrl": "https://booyaka101.github.io/hass-breakage-radar/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "hass-breakage-radar",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-30T16:23:00Z",
+    "repositoryTopics": [
+      {
+        "name": "breaking-changes"
+      },
+      {
+        "name": "deprecation"
+      },
+      {
+        "name": "hacs"
+      },
+      {
+        "name": "home-assistant"
+      },
+      {
+        "name": "home-automation"
+      },
+      {
+        "name": "homeassistant-custom-component"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "static-analysis"
+      }
+    ],
+    "stargazerCount": 79,
+    "url": "https://github.com/Booyaka101/hass-breakage-radar"
+  },
+  {
+    "createdAt": "2026-08-28T02:26:28Z",
+    "description": "Keep a permanent archive of GitHub Actions runs, checks, statuses, and jobs beyond GitHub's retention window, with npm/PyPI provenance and DSSE attestations.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/actions-attic",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "actions-attic",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-30T15:28:41Z",
+    "repositoryTopics": [
+      {
+        "name": "actions"
+      },
+      {
+        "name": "archive"
+      },
+      {
+        "name": "backfill"
+      },
+      {
+        "name": "ci"
+      },
+      {
+        "name": "flaky-tests"
+      },
+      {
+        "name": "github-actions"
+      },
+      {
+        "name": "retention"
+      },
+      {
+        "name": "workflow-runs"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/actions-attic"
+  },
+  {
+    "createdAt": "2026-08-06T09:26:06Z",
+    "description": "Rescue your OpenAI reusable prompt objects before v1/prompts shuts down on 2026-11-30, then keep hot-fixing prompts with no redeploy. Zero dependencies.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/pmpt-eject",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "pmpt-eject",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-30T15:13:28Z",
+    "repositoryTopics": [
+      {
+        "name": "deprecation"
+      },
+      {
+        "name": "migration"
+      },
+      {
+        "name": "openai"
+      },
+      {
+        "name": "prompt-management"
+      },
+      {
+        "name": "prompts"
+      },
+      {
+        "name": "responses-api"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/pmpt-eject"
+  },
+  {
+    "createdAt": "2026-07-27T10:54:50Z",
+    "description": "Free security scanning for Shell/Bash, Dockerfiles, Terraform HCL and PHP, the file types GitHub gated behind paid Advanced Security. ShellCheck, Hadolint, tfsec and PHPStan, unified SARIF and a PR comment.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "other",
+      "name": "Other",
+      "nickname": ""
+    },
+    "name": "ghas-free-pack",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-30T15:10:35Z",
+    "repositoryTopics": [
+      {
+        "name": "code-scanning"
+      },
+      {
+        "name": "dockerfile"
+      },
+      {
+        "name": "github-actions"
+      },
+      {
+        "name": "hadolint"
+      },
+      {
+        "name": "phpstan"
+      },
+      {
+        "name": "sarif"
+      },
+      {
+        "name": "security"
+      },
+      {
+        "name": "shellcheck"
+      },
+      {
+        "name": "terraform"
+      },
+      {
+        "name": "tfsec"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/ghas-free-pack"
+  },
+  {
+    "createdAt": "2026-07-21T16:39:38Z",
+    "description": "Local debug host for MCP Apps. Renders your server's app in a real browser with full postMessage protocol visibility and 5 automated diagnostics.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/mcp-app-debug",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "mcp-app-debug",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-12-30T14:57:24Z",
+    "repositoryTopics": [
+      {
+        "name": "debugging"
+      },
+      {
+        "name": "developer-tools"
+      },
+      {
+        "name": "mcp"
+      },
+      {
+        "name": "mcp-apps"
+      },
+      {
+        "name": "model-context-protocol"
+      },
+      {
+        "name": "typescript"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/mcp-app-debug"
+  },
+  {
+    "createdAt": "2026-07-27T16:23:47Z",
+    "description": "Self-hosted studio management for yoga/pilates/gyms - booking, class packs, memberships, waivers. Payments on YOUR OWN Stripe account: no processing markup, no per-booking fees, no contracts. The Mindbody escape hatch.",
+    "forkCount": 8,
+    "homepageUrl": "https://www.npmjs.com/package/studio-os",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "nickname": "GNU AGPLv3"
+    },
+    "name": "studio-os",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-30T14:39:20Z",
+    "repositoryTopics": [
+      {
+        "name": "booking"
+      },
+      {
+        "name": "docker"
+      },
+      {
+        "name": "fitness"
+      },
+      {
+        "name": "gym-management"
+      },
+      {
+        "name": "mindbody-alternative"
+      },
+      {
+        "name": "nodejs"
+      },
+      {
+        "name": "pilates"
+      },
+      {
+        "name": "scheduling"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "stripe"
+      },
+      {
+        "name": "yoga"
+      }
+    ],
+    "stargazerCount": 5,
+    "url": "https://github.com/Booyaka101/studio-os"
+  },
+  {
+    "createdAt": "2026-07-21T12:14:43Z",
+    "description": "See what an install script actually does before you approve it: behavioral analysis, binding.gyp inspection and resolved provenance identity for npm 12 allowScripts, pnpm allowBuilds, yarn and bun",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/npm-script-lens",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "npm-script-lens",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-12-30T14:21:05Z",
+    "repositoryTopics": [
+      {
+        "name": "audit"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "lifecycle-scripts"
+      },
+      {
+        "name": "nodejs"
+      },
+      {
+        "name": "npm"
+      },
+      {
+        "name": "security"
+      },
+      {
+        "name": "static-analysis"
+      },
+      {
+        "name": "supply-chain-security"
+      },
+      {
+        "name": "attestation"
+      },
+      {
+        "name": "install-scripts"
+      },
+      {
+        "name": "pnpm"
+      },
+      {
+        "name": "provenance"
+      },
+      {
+        "name": "sigstore"
+      },
+      {
+        "name": "slsa"
+      },
+      {
+        "name": "allowscripts"
+      },
+      {
+        "name": "approve-scripts"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/npm-script-lens"
+  },
+  {
+    "createdAt": "2026-09-07T13:54:59Z",
+    "description": "Landing page for my tools. Three breaking-change questions answered daily: Home Assistant integrations, ESLint 10 readiness, and what runs at npm install time.",
+    "forkCount": 0,
+    "homepageUrl": "https://booyaka101.github.io/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "booyaka101.github.io",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-30T11:32:48Z",
+    "repositoryTopics": [
+      {
+        "name": "breaking-changes"
+      },
+      {
+        "name": "dependency-management"
+      },
+      {
+        "name": "eslint"
+      },
+      {
+        "name": "home-assistant"
+      },
+      {
+        "name": "npm"
+      },
+      {
+        "name": "supply-chain-security"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/booyaka101.github.io"
+  },
+  {
+    "createdAt": "2026-05-01T12:02:32Z",
+    "description": "Profile README",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": null,
+    "name": "Booyaka101",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-30T11:10:14Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/Booyaka101"
+  },
+  {
+    "createdAt": "2026-08-14T16:16:00Z",
+    "description": "Daily census of what actually runs at npm install time. Powered by npm-script-lens against a download-ranked sample of the registry.",
+    "forkCount": 0,
+    "homepageUrl": "https://booyaka101.github.io/npm-install-census/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "npm-install-census",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-30T05:02:53Z",
+    "repositoryTopics": [
+      {
+        "name": "dataset"
+      },
+      {
+        "name": "ecosystem-analysis"
+      },
+      {
+        "name": "install-scripts"
+      },
+      {
+        "name": "lifecycle-scripts"
+      },
+      {
+        "name": "nodejs"
+      },
+      {
+        "name": "npm"
+      },
+      {
+        "name": "security-research"
+      },
+      {
+        "name": "supply-chain-security"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/npm-install-census"
+  },
+  {
+    "createdAt": "2026-08-22T09:57:38Z",
+    "description": "Can you upgrade to ESLint 10 yet? A nightly matrix of ESLint plugins actually executed against real ESLint 9 and 10 installs, plus a CLI that answers it for your repo.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/eslint10-matrix",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "eslint10-matrix",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-12-30T03:24:36Z",
+    "repositoryTopics": [
+      {
+        "name": "compatibility"
+      },
+      {
+        "name": "eslint"
+      },
+      {
+        "name": "eslint-plugin"
+      },
+      {
+        "name": "eslint10"
+      },
+      {
+        "name": "javascript"
+      },
+      {
+        "name": "migration"
+      },
+      {
+        "name": "static-analysis"
+      },
+      {
+        "name": "typescript"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/eslint10-matrix"
+  },
+  {
+    "createdAt": "2026-09-30T05:03:26Z",
+    "description": "Find the RimWorld mod, or combination of mods, behind an error by relaunching the game on halves of your load order",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "rimbisect",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-12-29T07:17:12Z",
+    "repositoryTopics": null,
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/rimbisect"
+  },
+  {
+    "createdAt": "2026-07-25T11:43:13Z",
+    "description": "Detect Rust supply-chain attacks by diffing published crate artifacts against their git source (attested/exact-commit). CLI + daemon + GitHub Action.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/cargo-witness",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "cargo-witness",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-28T22:54:27Z",
+    "repositoryTopics": [
+      {
+        "name": "cargo"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "crates-io"
+      },
+      {
+        "name": "github-action"
+      },
+      {
+        "name": "provenance"
+      },
+      {
+        "name": "reproducible-builds"
+      },
+      {
+        "name": "rust"
+      },
+      {
+        "name": "security"
+      },
+      {
+        "name": "supply-chain-security"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/cargo-witness"
+  },
+  {
+    "createdAt": "2026-07-19T03:33:51Z",
+    "description": "Fire-and-forget CLI for Gemini's Interactions API background execution. Submit long-running research prompts, close your laptop, collect results later.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/gemcatch",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "gemcatch",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-28T15:24:19Z",
+    "repositoryTopics": [
+      {
+        "name": "ai"
+      },
+      {
+        "name": "async"
+      },
+      {
+        "name": "background-jobs"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "command-line"
+      },
+      {
+        "name": "developer-tools"
+      },
+      {
+        "name": "free-tier"
+      },
+      {
+        "name": "gemini"
+      },
+      {
+        "name": "gemini-api"
+      },
+      {
+        "name": "google-ai"
+      },
+      {
+        "name": "llm"
+      },
+      {
+        "name": "nodejs"
+      },
+      {
+        "name": "research"
+      },
+      {
+        "name": "sqlite"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/gemcatch"
+  },
+  {
+    "createdAt": "2026-07-24T16:03:46Z",
+    "description": "Automatic Grok 4.5 context compaction for xAI Responses API agent loops. Node, Python, and a LangChain/LangGraph adapter.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/grok-loop-kit",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "grok-loop-kit",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-28T07:19:10Z",
+    "repositoryTopics": [
+      {
+        "name": "agents"
+      },
+      {
+        "name": "context-compaction"
+      },
+      {
+        "name": "grok"
+      },
+      {
+        "name": "grok-4-5"
+      },
+      {
+        "name": "langchain"
+      },
+      {
+        "name": "langgraph"
+      },
+      {
+        "name": "llm"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "typescript"
+      },
+      {
+        "name": "xai"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/grok-loop-kit"
+  },
+  {
+    "createdAt": "2026-09-16T07:35:46Z",
+    "description": "Scene, face and speech search for the videos already in your Immich library. No fork, no database access.",
+    "forkCount": 1,
+    "homepageUrl": "https://github.com/Booyaka101/immich-moments",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "nickname": "GNU AGPLv3"
+    },
+    "name": "immich-moments",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-28T06:46:45Z",
+    "repositoryTopics": [
+      {
+        "name": "clip"
+      },
+      {
+        "name": "face-recognition"
+      },
+      {
+        "name": "fastapi"
+      },
+      {
+        "name": "immich"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "scene-detection"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "video-search"
+      },
+      {
+        "name": "whisper"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/immich-moments"
+  },
+  {
+    "createdAt": "2026-12-13T06:36:30Z",
+    "description": "Offline Windows 11 + RTX 4090 semantic multi-color STL-to-Bambu/OrcaSlicer 3MF auto-painter",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "amspaint",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-28T06:26:30Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/amspaint"
+  },
+  {
+    "createdAt": "2026-09-05T11:18:02Z",
+    "description": "Weld two G-code files so spiral vase mode can start or stop partway up a print. The feature PrusaSlicer #3204 has wanted since 2019.",
+    "forkCount": 1,
+    "homepageUrl": "https://pypi.org/project/vaseweld/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "vaseweld",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-12-28T05:46:00Z",
+    "repositoryTopics": [
+      {
+        "name": "3d-printing"
+      },
+      {
+        "name": "bambustudio"
+      },
+      {
+        "name": "gcode"
+      },
+      {
+        "name": "orcaslicer"
+      },
+      {
+        "name": "post-processing"
+      },
+      {
+        "name": "prusaslicer"
+      },
+      {
+        "name": "slicer"
+      },
+      {
+        "name": "vase-mode"
+      },
+      {
+        "name": "spiral-vase"
+      }
+    ],
+    "stargazerCount": 6,
+    "url": "https://github.com/Booyaka101/vaseweld"
+  },
+  {
+    "createdAt": "2026-08-05T03:03:36Z",
+    "description": "Detect, attribute and report GitHub Actions runner-image tool drift. Locks the tool versions your CI actually uses and names the runner-images commit that changed them.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/runner-drift",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "runner-drift",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-28T05:24:35Z",
+    "repositoryTopics": [
+      {
+        "name": "actions"
+      },
+      {
+        "name": "ci"
+      },
+      {
+        "name": "deprecation"
+      },
+      {
+        "name": "drift"
+      },
+      {
+        "name": "github-actions"
+      },
+      {
+        "name": "migration"
+      },
+      {
+        "name": "runner-images"
+      },
+      {
+        "name": "ubuntu-2204"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/runner-drift"
+  },
+  {
+    "createdAt": "2026-09-02T02:44:32Z",
+    "description": "Enforce a size budget on uv's package cache, with LRU eviction through uv itself",
+    "forkCount": 0,
+    "homepageUrl": "https://pypi.org/project/uv-cache-warden/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "uv-cache-warden",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-12-28T04:42:27Z",
+    "repositoryTopics": [
+      {
+        "name": "cache"
+      },
+      {
+        "name": "ci"
+      },
+      {
+        "name": "github-actions"
+      },
+      {
+        "name": "packaging"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "uv"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "devops"
+      },
+      {
+        "name": "disk-space"
+      },
+      {
+        "name": "lru-cache"
+      }
+    ],
+    "stargazerCount": 4,
+    "url": "https://github.com/Booyaka101/uv-cache-warden"
+  },
+  {
+    "createdAt": "2026-10-06T05:32:01Z",
+    "description": "Local GPU learn-by-ear workbench: any recording into multi-instrument MIDI, a live piano roll, and a play-along mixer. Built on MuScriptor.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "earforge",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-28T04:30:57Z",
+    "repositoryTopics": [
+      {
+        "name": "audio"
+      },
+      {
+        "name": "fastapi"
+      },
+      {
+        "name": "midi"
+      },
+      {
+        "name": "muscriptor"
+      },
+      {
+        "name": "music"
+      },
+      {
+        "name": "piano-roll"
+      },
+      {
+        "name": "practice"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "transcription"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/earforge"
+  },
+  {
+    "createdAt": "2026-07-27T09:06:42Z",
+    "description": "Detect and fix pnpm v11 silent-failure patterns in Dockerfiles and GitHub Actions workflows, the half of the migration pnpm's own codemod does not reach.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/pnpm11-ci-guard",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "pnpm11-ci-guard",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-28T04:29:37Z",
+    "repositoryTopics": [
+      {
+        "name": "ci"
+      },
+      {
+        "name": "devops"
+      },
+      {
+        "name": "dockerfile"
+      },
+      {
+        "name": "github-actions"
+      },
+      {
+        "name": "linter"
+      },
+      {
+        "name": "migration"
+      },
+      {
+        "name": "monorepo"
+      },
+      {
+        "name": "npm"
+      },
+      {
+        "name": "pnpm"
+      },
+      {
+        "name": "pnpm11"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/pnpm11-ci-guard"
+  },
+  {
+    "createdAt": "2026-09-29T02:34:47Z",
+    "description": "Home Assistant card that shows a 3D scan of your room with every light and sensor pinned where it really is",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "roomtwin",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-12-28T04:25:22Z",
+    "repositoryTopics": [
+      {
+        "name": "gaussian-splatting"
+      },
+      {
+        "name": "hacs"
+      },
+      {
+        "name": "home-assistant"
+      },
+      {
+        "name": "lovelace"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/roomtwin"
+  },
+  {
+    "createdAt": "2026-09-12T02:27:27Z",
+    "description": "Merge several dumps of one floppy disk into the best possible image, and say what is still missing. Reads .scp, KryoFlux .raw, .hfe and sector images, votes sector by sector, and prints the gw read --tracks= command for what is still bad.",
+    "forkCount": 1,
+    "homepageUrl": "https://pypi.org/project/diskstack/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "diskstack",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-12-28T04:20:22Z",
+    "repositoryTopics": [
+      {
+        "name": "amiga"
+      },
+      {
+        "name": "data-recovery"
+      },
+      {
+        "name": "disk-image"
+      },
+      {
+        "name": "floppy"
+      },
+      {
+        "name": "flux"
+      },
+      {
+        "name": "greaseweazle"
+      },
+      {
+        "name": "kryoflux"
+      },
+      {
+        "name": "preservation"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "retrocomputing"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/diskstack"
+  },
+  {
+    "createdAt": "2026-09-29T14:15:55Z",
+    "description": "Find the bars in your own music where the drums play alone, and export them as SP-404 ready loops",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "breakdig",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-28T02:00:28Z",
+    "repositoryTopics": null,
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/breakdig"
+  },
+  {
+    "createdAt": "2026-09-03T03:15:46Z",
+    "description": "Move old Frigate NVR recording segments onto slower storage and keep them playable inside Frigate.",
+    "forkCount": 0,
+    "homepageUrl": "https://pypi.org/project/frigate-tier/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "nickname": "GNU AGPLv3"
+    },
+    "name": "frigate-tier",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "pushedAt": "2026-12-27T15:15:36Z",
+    "repositoryTopics": [
+      {
+        "name": "cli"
+      },
+      {
+        "name": "frigate"
+      },
+      {
+        "name": "frigate-nvr"
+      },
+      {
+        "name": "home-automation"
+      },
+      {
+        "name": "nas"
+      },
+      {
+        "name": "nvr"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "sqlite"
+      },
+      {
+        "name": "storage-tiering"
+      }
+    ],
+    "stargazerCount": 4,
+    "url": "https://github.com/Booyaka101/frigate-tier"
+  },
+  {
+    "createdAt": "2026-10-05T02:54:40Z",
+    "description": "Turn one day of Frigate NVR events into a single digest MP4",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "nickname": "GNU AGPLv3"
+    },
+    "name": "frigate-recap",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "pushedAt": "2026-12-27T14:54:37Z",
+    "repositoryTopics": [
+      {
+        "name": "cctv"
+      },
+      {
+        "name": "ffmpeg"
+      },
+      {
+        "name": "frigate"
+      },
+      {
+        "name": "home-assistant"
+      },
+      {
+        "name": "nvr"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/frigate-recap"
+  },
+  {
+    "createdAt": "2026-12-05T07:45:12Z",
+    "description": "Local RTX 4090 companion web app and CLI for ranking Immich burst duplicates and triaging blurry, dark, and meme/screenshot photos.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "nickname": "GNU AGPLv3"
+    },
+    "name": "immich-triage",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-27T14:31:10Z",
+    "repositoryTopics": [
+      {
+        "name": "fastapi"
+      },
+      {
+        "name": "immich"
+      },
+      {
+        "name": "mediapipe"
+      },
+      {
+        "name": "open-clip"
+      },
+      {
+        "name": "photo-triage"
+      },
+      {
+        "name": "python"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/immich-triage"
+  },
+  {
+    "createdAt": "2026-07-22T00:32:30Z",
+    "description": "Neovim support for Salesforce Agent Script (.agent): filetype, LSP, tree-sitter, fallback syntax.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "agentscript-nvim",
+    "primaryLanguage": {
+      "name": "Lua"
+    },
+    "pushedAt": "2026-12-27T13:45:39Z",
+    "repositoryTopics": [
+      {
+        "name": "agentforce"
+      },
+      {
+        "name": "filetype"
+      },
+      {
+        "name": "lsp"
+      },
+      {
+        "name": "lua"
+      },
+      {
+        "name": "neovim"
+      },
+      {
+        "name": "neovim-plugin"
+      },
+      {
+        "name": "salesforce"
+      },
+      {
+        "name": "syntax-highlighting"
+      },
+      {
+        "name": "tree-sitter"
+      }
+    ],
+    "stargazerCount": 2,
+    "url": "https://github.com/Booyaka101/agentscript-nvim"
+  },
+  {
+    "createdAt": "2026-12-27T13:31:08Z",
+    "description": "Quickstart configs for Nvim LSP",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "nickname": ""
+    },
+    "name": "nvim-lspconfig",
+    "primaryLanguage": {
+      "name": "Lua"
+    },
+    "pushedAt": "2026-12-27T13:31:27Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/nvim-lspconfig"
+  },
+  {
+    "createdAt": "2026-09-22T01:37:09Z",
+    "description": "Find photos whose HDR gain map was lost in an editing round trip",
+    "forkCount": 0,
+    "homepageUrl": "https://pypi.org/project/gainmap-audit/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "gainmap-audit",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-12-27T08:14:52Z",
+    "repositoryTopics": [
+      {
+        "name": "avif"
+      },
+      {
+        "name": "gain-map"
+      },
+      {
+        "name": "hdr"
+      },
+      {
+        "name": "heic"
+      },
+      {
+        "name": "jpeg"
+      },
+      {
+        "name": "metadata"
+      },
+      {
+        "name": "photography"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "ultrahdr"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/gainmap-audit"
+  },
+  {
+    "createdAt": "2026-08-24T02:43:42Z",
+    "description": "Find WoW retail addon Secret Value violations in Lua before they ship. CLI plus GitHub Action.",
+    "forkCount": 2,
+    "homepageUrl": "https://www.npmjs.com/package/wow-secret-lint",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "wow-secret-lint",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-27T06:08:57Z",
+    "repositoryTopics": [
+      {
+        "name": "addon"
+      },
+      {
+        "name": "lint"
+      },
+      {
+        "name": "lua"
+      },
+      {
+        "name": "secret-values"
+      },
+      {
+        "name": "static-analysis"
+      },
+      {
+        "name": "warcraft"
+      },
+      {
+        "name": "wow"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/wow-secret-lint"
+  },
+  {
+    "createdAt": "2026-09-14T04:14:27Z",
+    "description": "Sidecar container that makes JPEG-XL (DNG 1.7) files from Samsung Expert RAW and Adobe readable by Immich, PhotoPrism and anything else built on LibRaw.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "nickname": "GNU AGPLv3"
+    },
+    "name": "unjxld",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-27T05:21:57Z",
+    "repositoryTopics": [
+      {
+        "name": "dng"
+      },
+      {
+        "name": "docker"
+      },
+      {
+        "name": "immich"
+      },
+      {
+        "name": "jpeg-xl"
+      },
+      {
+        "name": "libraw"
+      },
+      {
+        "name": "photoprism"
+      },
+      {
+        "name": "raw-photography"
+      },
+      {
+        "name": "self-hosted"
+      },
+      {
+        "name": "dnglab"
+      },
+      {
+        "name": "samsung-expert-raw"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/unjxld"
+  },
+  {
+    "createdAt": "2026-08-03T12:11:01Z",
+    "description": "Self-hosted drop-in for Google's Custom Search JSON API (shutting down 2027-01-01), backed by your own SearXNG. Change one base URL, keep your code.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/cse-bridge",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "nickname": "GNU AGPLv3"
+    },
+    "name": "cse-bridge",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-12-27T05:05:23Z",
+    "repositoryTopics": [
+      {
+        "name": "cse"
+      },
+      {
+        "name": "drop-in-replacement"
+      },
+      {
+        "name": "google-custom-search"
+      },
+      {
+        "name": "search-api"
+      },
+      {
+        "name": "searxng"
+      },
+      {
+        "name": "self-hosted"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/cse-bridge"
+  },
+  {
+    "createdAt": "2026-08-12T08:20:24Z",
+    "description": "Predicts and attributes ComfyUI custom-node import breakage caused by removals in comfy.* internals",
+    "forkCount": 1,
+    "homepageUrl": "https://pypi.org/project/comfy-import-guard/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "comfy-import-guard",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-27T05:05:21Z",
+    "repositoryTopics": [
+      {
+        "name": "ast"
+      },
+      {
+        "name": "breaking-changes"
+      },
+      {
+        "name": "comfyui"
+      },
+      {
+        "name": "compatibility"
+      },
+      {
+        "name": "custom-nodes"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "static-analysis"
+      },
+      {
+        "name": "import-error"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/comfy-import-guard"
+  },
+  {
+    "createdAt": "2026-08-14T18:23:37Z",
+    "description": "Default community health files for @Booyaka101",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": ".github",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-27T04:21:10Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/.github"
+  },
+  {
+    "createdAt": "2026-10-10T16:37:49Z",
+    "description": "Auction deal sniper for WoW Forever: learns market prices from AH scans, alerts on under-market listings with one-press lot buying.",
+    "forkCount": 1,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "foreversniper",
+    "primaryLanguage": {
+      "name": "Lua"
+    },
+    "pushedAt": "2026-12-26T15:21:19Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/foreversniper"
+  },
+  {
+    "createdAt": "2026-07-20T12:19:34Z",
+    "description": "Community schema registry for Palworld PalSchema raw-table mods - 31 SDK-verified DataTable schemas + validator CLI",
+    "forkCount": 0,
+    "homepageUrl": "https://booyaka101.github.io/palschema-hub/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "palschema-hub",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-26T15:20:41Z",
+    "repositoryTopics": [
+      {
+        "name": "cli"
+      },
+      {
+        "name": "datatable"
+      },
+      {
+        "name": "game-modding"
+      },
+      {
+        "name": "json-schema"
+      },
+      {
+        "name": "modding"
+      },
+      {
+        "name": "palworld"
+      },
+      {
+        "name": "schema-registry"
+      },
+      {
+        "name": "unreal-engine"
+      },
+      {
+        "name": "validator"
+      }
+    ],
+    "stargazerCount": 4,
+    "url": "https://github.com/Booyaka101/palschema-hub"
+  },
+  {
+    "createdAt": "2026-10-07T04:23:20Z",
+    "description": "Scrolling combat text that stays readable under the secret-value API: correct attribution, consolidation, crits you can see.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "clearcombattext",
+    "primaryLanguage": {
+      "name": "Lua"
+    },
+    "pushedAt": "2026-12-26T15:19:47Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/clearcombattext"
+  },
+  {
+    "createdAt": "2026-07-25T10:26:31Z",
+    "description": "TypeScript 7.0 / tsgo readiness scanner. Compiler-API deps and removed tsconfig options with line numbers, plus advisories. Config-only, so no false positives. CLI, GitHub Action, SARIF.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/ts7-compat-guard",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "ts7-compat-guard",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-26T08:06:39Z",
+    "repositoryTopics": [
+      {
+        "name": "compiler-api"
+      },
+      {
+        "name": "readiness"
+      },
+      {
+        "name": "tsconfig"
+      },
+      {
+        "name": "tsgo"
+      },
+      {
+        "name": "typescript-go"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/ts7-compat-guard"
+  },
+  {
+    "createdAt": "2026-07-19T11:41:00Z",
+    "description": "A capability-creep triage gate for Rust dependency PRs: diffs v0-demangled symbols, inspects build.rs/proc-macros, checks provenance & advisories, with a review ratchet you can block merges on.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "rust-symbol-audit",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-12-25T18:34:15Z",
+    "repositoryTopics": [
+      {
+        "name": "cargo"
+      },
+      {
+        "name": "dependency-management"
+      },
+      {
+        "name": "devsecops"
+      },
+      {
+        "name": "github-action"
+      },
+      {
+        "name": "github-actions"
+      },
+      {
+        "name": "rust"
+      },
+      {
+        "name": "rustlang"
+      },
+      {
+        "name": "sast"
+      },
+      {
+        "name": "security"
+      },
+      {
+        "name": "software-supply-chain"
+      },
+      {
+        "name": "supply-chain-security"
+      }
+    ],
+    "stargazerCount": 2,
+    "url": "https://github.com/Booyaka101/rust-symbol-audit"
+  },
+  {
+    "createdAt": "2026-12-25T15:38:43Z",
+    "description": "Offline Windows 11 + CUDA studio & CLI for metric video depth, rack-focus bokeh rendering, and 32-bit float OpenEXR Z-depth export",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "other",
+      "name": "Other",
+      "nickname": ""
+    },
+    "name": "focuspull",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-25T15:40:30Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/focuspull"
+  },
+  {
+    "createdAt": "2026-12-22T13:59:50Z",
+    "description": "Local raster-to-vector, CAM cut-prep, and embroidery toolkit for Cricut, Silhouette, LightBurn, and Brother/Tajima machines.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "other",
+      "name": "Other",
+      "nickname": ""
+    },
+    "name": "cutloom",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-25T12:23:12Z",
+    "repositoryTopics": [
+      {
+        "name": "cam"
+      },
+      {
+        "name": "cricut"
+      },
+      {
+        "name": "dst"
+      },
+      {
+        "name": "dxf"
+      },
+      {
+        "name": "embroidery"
+      },
+      {
+        "name": "laser-cutting"
+      },
+      {
+        "name": "lightburn"
+      },
+      {
+        "name": "pes"
+      },
+      {
+        "name": "shapely"
+      },
+      {
+        "name": "silhouette"
+      },
+      {
+        "name": "svg"
+      },
+      {
+        "name": "vector-graphics"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/cutloom"
+  },
+  {
+    "createdAt": "2026-09-10T05:58:34Z",
+    "description": "A free declicker for vinyl and 78rpm transfers. Removes clicks and crackle with a trained detector plus AR interpolation, and writes the difference file so you can hear exactly what it took.",
+    "forkCount": 0,
+    "homepageUrl": "https://pypi.org/project/grooveclean/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "grooveclean",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-23T07:30:40Z",
+    "repositoryTopics": [
+      {
+        "name": "78rpm"
+      },
+      {
+        "name": "audio"
+      },
+      {
+        "name": "audio-restoration"
+      },
+      {
+        "name": "dsp"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "pytorch"
+      },
+      {
+        "name": "vinyl"
+      },
+      {
+        "name": "declicker"
+      }
+    ],
+    "stargazerCount": 2,
+    "url": "https://github.com/Booyaka101/grooveclean"
+  },
+  {
+    "createdAt": "2026-09-18T03:25:07Z",
+    "description": "Turn an audiobook and the matching ebook you own into one EPUB 3 with Media Overlays.",
+    "forkCount": 0,
+    "homepageUrl": "https://pypi.org/project/readalign/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "agpl-3.0",
+      "name": "GNU Affero General Public License v3.0",
+      "nickname": "GNU AGPLv3"
+    },
+    "name": "readalign",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-22T17:30:04Z",
+    "repositoryTopics": [
+      {
+        "name": "accessibility"
+      },
+      {
+        "name": "audiobook"
+      },
+      {
+        "name": "epub"
+      },
+      {
+        "name": "epub3"
+      },
+      {
+        "name": "forced-alignment"
+      },
+      {
+        "name": "media-overlays"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "read-along"
+      },
+      {
+        "name": "smil"
+      },
+      {
+        "name": "whisper"
+      }
+    ],
+    "stargazerCount": 4,
+    "url": "https://github.com/Booyaka101/readalign"
+  },
+  {
+    "createdAt": "2026-10-04T05:04:25Z",
+    "description": "Free, local, batch photo-archive restorer: DeOldify colorization + CodeFormer face restoration for a whole folder of scans, with a review gallery, QA flags and Immich push.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "other",
+      "name": "Other",
+      "nickname": ""
+    },
+    "name": "shoebox",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-22T16:09:51Z",
+    "repositoryTopics": [
+      {
+        "name": "codeformer"
+      },
+      {
+        "name": "colorization"
+      },
+      {
+        "name": "deoldify"
+      },
+      {
+        "name": "genealogy"
+      },
+      {
+        "name": "immich"
+      },
+      {
+        "name": "local-first"
+      },
+      {
+        "name": "photo-restoration"
+      },
+      {
+        "name": "windows"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/shoebox"
+  },
+  {
+    "createdAt": "2026-09-01T02:00:09Z",
+    "description": "Conformance test suite for Agent Plugins 1.0.0 client loaders: 133 real plugin fixtures, a runner, and an adapter contract.",
+    "forkCount": 1,
+    "homepageUrl": "https://www.npmjs.com/package/agent-plugins-conformance-kit",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "agent-plugins-conformance-kit",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-12-22T16:07:25Z",
+    "repositoryTopics": [
+      {
+        "name": "agent-plugins"
+      },
+      {
+        "name": "agent-skills"
+      },
+      {
+        "name": "conformance"
+      },
+      {
+        "name": "conformance-testing"
+      },
+      {
+        "name": "mcp"
+      },
+      {
+        "name": "test-suite"
+      }
+    ],
+    "stargazerCount": 2,
+    "url": "https://github.com/Booyaka101/agent-plugins-conformance-kit"
+  },
+  {
+    "createdAt": "2026-07-28T15:19:30Z",
+    "description": "One brand-new generative piece every day, made end-to-end by an AI (Claude, Fable 5)",
+    "forkCount": 0,
+    "homepageUrl": "https://booyaka101.github.io/thedailyfable/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "thedailyfable",
+    "primaryLanguage": {
+      "name": "HTML"
+    },
+    "pushedAt": "2026-12-22T15:55:09Z",
+    "repositoryTopics": [
+      {
+        "name": "ai"
+      },
+      {
+        "name": "creative-coding"
+      },
+      {
+        "name": "daily"
+      },
+      {
+        "name": "generative-art"
+      },
+      {
+        "name": "github-pages"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/thedailyfable"
+  },
+  {
+    "createdAt": "2026-10-10T14:13:31Z",
+    "description": "Run WoW addons headlessly and catch Lua errors without the game client. Stub layer from real client captures.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "wow-addon-sim",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-22T15:55:00Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/wow-addon-sim"
+  },
+  {
+    "createdAt": "2026-10-07T01:49:49Z",
+    "description": "Shows which values the WoW client is hiding from addons right now, and why.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "whyhidden",
+    "primaryLanguage": {
+      "name": "Lua"
+    },
+    "pushedAt": "2026-12-22T15:54:42Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/whyhidden"
+  },
+  {
+    "createdAt": "2026-12-14T13:23:22Z",
+    "description": "Unofficial pure-Lua mod loader, 7 expansion/QoL mods, and 4 Total-Conversion Game Modes for CorsixTH v0.70.3",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "quackworks",
+    "primaryLanguage": {
+      "name": "Lua"
+    },
+    "pushedAt": "2026-12-22T15:53:08Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/quackworks"
+  },
+  {
+    "createdAt": "2026-12-08T12:59:35Z",
+    "description": "Offline desktop room planner and 3D furniture clearance checker powered by Molmo3-4B.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "roomscale",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-22T15:52:57Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/roomscale"
+  },
+  {
+    "createdAt": "2025-08-20T12:43:35Z",
+    "description": "BooPug Upsell Rules: a local upsell-rules engine for testing product-page and cart upsells before building the Shopify app. FastAPI backend, admin UI, storefront simulator.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": null,
+    "name": "shopify-upseller",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-22T15:52:41Z",
+    "repositoryTopics": [
+      {
+        "name": "ecommerce"
+      },
+      {
+        "name": "fastapi"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "rules-engine"
+      },
+      {
+        "name": "shopify"
+      },
+      {
+        "name": "simulator"
+      },
+      {
+        "name": "upsell"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/shopify-upseller"
+  },
+  {
+    "createdAt": "2026-07-23T16:55:11Z",
+    "description": "palsc validates PalSchema Schema Generator output and submits it to palschema-hub as an automated GitHub PR.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.npmjs.com/package/pal-schema-collect",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "pal-schema-collect",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-12-22T15:50:53Z",
+    "repositoryTopics": [
+      {
+        "name": "cli"
+      },
+      {
+        "name": "github-actions"
+      },
+      {
+        "name": "json-schema"
+      },
+      {
+        "name": "modding"
+      },
+      {
+        "name": "palworld"
+      },
+      {
+        "name": "validator"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/pal-schema-collect"
+  },
+  {
+    "createdAt": "2026-09-14T09:30:21Z",
+    "description": "Run several local OCR models over the same page and show which words they disagree on. Nothing leaves the machine.",
+    "forkCount": 0,
+    "homepageUrl": "https://pypi.org/project/manyhands/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "manyhands",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-22T15:50:37Z",
+    "repositoryTopics": [
+      {
+        "name": "digital-humanities"
+      },
+      {
+        "name": "ensemble"
+      },
+      {
+        "name": "handwriting-recognition"
+      },
+      {
+        "name": "htr"
+      },
+      {
+        "name": "local-first"
+      },
+      {
+        "name": "ocr"
+      },
+      {
+        "name": "python"
+      },
+      {
+        "name": "vision-language-model"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/manyhands"
+  },
+  {
+    "createdAt": "2026-12-15T13:19:36Z",
+    "description": "Local-first spoken-word and sung-lyric audio surgery workbench powered by Tencent-Hunyuan/AuK",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "other",
+      "name": "Other",
+      "nickname": ""
+    },
+    "name": "linepatch",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-22T15:50:13Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/linepatch"
+  },
+  {
+    "createdAt": "2026-10-22T00:26:50Z",
+    "description": "Teach a recurring chore with local Gemma, then reuse a tested mapping without inference. Exact CSV reconciliation, synthetic demos, MIT code.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "doze",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-22T15:48:03Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/doze"
+  },
+  {
+    "createdAt": "2026-12-10T22:08:54Z",
+    "description": "Local RTX 4090 silent-video-to-SFX and sound library vault on WeMM-Embedding-Omni",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "other",
+      "name": "Other",
+      "nickname": ""
+    },
+    "name": "foleymatch",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-22T15:47:22Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/foleymatch"
+  },
+  {
+    "createdAt": "2026-12-08T09:30:39Z",
+    "description": "Offline TTRPG dungeon PDF to spoiler-free player map, UVTT walls, Foundry VTT module, and Obsidian vault workbench",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "delveforge",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-22T15:44:40Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/delveforge"
+  },
+  {
+    "createdAt": "2026-12-10T05:17:42Z",
+    "description": "Local Chronos-3 text-steered household load, solar, and dynamic tariff forecaster for Home Assistant, HAFO/HAEO, and EMHASS",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "nickname": ""
+    },
+    "name": "chronoscast",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-22T15:44:37Z",
+    "repositoryTopics": [
+      {
+        "name": "chronos-3"
+      },
+      {
+        "name": "emhass"
+      },
+      {
+        "name": "energy-forecasting"
+      },
+      {
+        "name": "hacs"
+      },
+      {
+        "name": "home-assistant"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/chronoscast"
+  },
+  {
+    "createdAt": "2026-12-21T13:58:48Z",
+    "description": "The Microsoft community Windows Package Manager manifest repository",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "winget-pkgs",
+    "primaryLanguage": null,
+    "pushedAt": "2026-12-21T13:59:25Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/winget-pkgs"
+  },
+  {
+    "createdAt": "2026-06-07T15:12:42Z",
+    "description": "Rust parser combinator framework",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "nom",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-12-10T04:54:21Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/nom"
+  },
+  {
+    "createdAt": "2026-12-04T13:50:15Z",
+    "description": "",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "NanoVault",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-12-04T13:51:03Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/NanoVault"
+  },
+  {
+    "createdAt": "2026-10-06T23:53:59Z",
+    "description": "A point of sale for WooCommerce: till plugin + PWA that sells straight from the shop's own catalogue, online or off.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": true,
+    "licenseInfo": null,
+    "name": "shoptill",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-11-08T18:47:19Z",
+    "repositoryTopics": [
+      {
+        "name": "offline-first"
+      },
+      {
+        "name": "point-of-sale"
+      },
+      {
+        "name": "pos"
+      },
+      {
+        "name": "preact"
+      },
+      {
+        "name": "pwa"
+      },
+      {
+        "name": "woocommerce"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/shoptill"
+  },
+  {
+    "createdAt": "2026-08-08T05:59:24Z",
+    "description": "The home of the default HACS repositories.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "default",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-10-20T19:21:23Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/default"
+  },
+  {
+    "createdAt": "2026-05-22T14:20:40Z",
+    "description": "N-D labeled arrays and datasets in Python",
+    "forkCount": 0,
+    "homepageUrl": "https://xarray.dev",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "nickname": ""
+    },
+    "name": "xarray",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-10-12T23:00:26Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/xarray"
+  },
+  {
+    "createdAt": "2026-10-07T07:57:01Z",
+    "description": "The public marketplace for GitBot, discover, inspect, install, and publish reusable bots for Claude Code, Codex, and OpenCode.",
+    "forkCount": 0,
+    "homepageUrl": "https://github.com/gitbot-hq/GitBot",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "Library",
+    "primaryLanguage": null,
+    "pushedAt": "2026-10-07T07:57:06Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/Library"
+  },
+  {
+    "createdAt": "2026-09-27T22:31:42Z",
+    "description": "Do LLM judges notice one planted error? 42 items, 5 Kaggle Benchmarks tasks, results for 9+ models.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "llm-judge-blind-spot",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-09-30T11:57:43Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/llm-judge-blind-spot"
+  },
+  {
+    "createdAt": "2026-09-25T14:00:52Z",
+    "description": "A RimWorld colony tabloid where every sentence cites the save-file record that proves it. Sanity Workflows + Claude Agent SDK.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": null,
+    "name": "estian-tattler",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-09-25T14:54:18Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/estian-tattler"
+  },
+  {
+    "createdAt": "2026-05-10T03:37:53Z",
+    "description": "Nodes related to video workflows",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "nickname": "GNU GPLv3"
+    },
+    "name": "ComfyUI-VideoHelperSuite",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-09-21T00:57:51Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/ComfyUI-VideoHelperSuite"
+  },
+  {
+    "createdAt": "2026-07-16T14:46:28Z",
+    "description": "An AI morning briefing \u2014 Hacker News, your RSS feeds, and the weather \u2014 auto-appended to your Capacities Daily Note. Built on the Capacities API 2.0.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": true,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "caps-brief",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-09-02T05:34:20Z",
+    "repositoryTopics": [
+      {
+        "name": "ai"
+      },
+      {
+        "name": "capacities"
+      },
+      {
+        "name": "claude"
+      },
+      {
+        "name": "cli"
+      },
+      {
+        "name": "daily-note"
+      },
+      {
+        "name": "hacker-news"
+      },
+      {
+        "name": "oauth"
+      },
+      {
+        "name": "pkm"
+      },
+      {
+        "name": "rss"
+      },
+      {
+        "name": "second-brain"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/caps-brief"
+  },
+  {
+    "createdAt": "2026-08-23T06:06:07Z",
+    "description": "Tutorials and Resources for RimWorld Modding.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "RWModdingResources",
+    "primaryLanguage": null,
+    "pushedAt": "2026-08-23T06:06:42Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/RWModdingResources"
+  },
+  {
+    "createdAt": "2026-07-19T11:54:36Z",
+    "description": "Live demo of rust-symbol-audit: open a Cargo.lock bump and the action posts a capability diff on the PR.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "rust-symbol-audit-demo",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-08-20T15:42:14Z",
+    "repositoryTopics": [
+      {
+        "name": "demo"
+      },
+      {
+        "name": "rust"
+      },
+      {
+        "name": "static-analysis"
+      },
+      {
+        "name": "cargo"
+      },
+      {
+        "name": "github-action"
+      },
+      {
+        "name": "supply-chain-security"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/rust-symbol-audit-demo"
+  },
+  {
+    "createdAt": "2026-05-10T06:27:34Z",
+    "description": "GGUF Quantization support for native ComfyUI models",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "nickname": ""
+    },
+    "name": "ComfyUI-GGUF",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-08-20T05:26:02Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/ComfyUI-GGUF"
+  },
+  {
+    "createdAt": "2025-11-14T06:27:47Z",
+    "description": "Preview NDI feeds on your discovery server in linux go apps",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "fudog-js",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-08-15T01:08:05Z",
+    "repositoryTopics": [
+      {
+        "name": "discovery"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "ndi"
+      },
+      {
+        "name": "streaming"
+      },
+      {
+        "name": "video"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/fudog-js"
+  },
+  {
+    "createdAt": "2025-12-02T07:51:09Z",
+    "description": "A declarative deployment system for Go. Porter \"carries\" files and commands to remote servers over SSH.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": true,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "porter",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-08-15T01:07:56Z",
+    "repositoryTopics": [
+      {
+        "name": "cli"
+      },
+      {
+        "name": "declarative"
+      },
+      {
+        "name": "deployment"
+      },
+      {
+        "name": "devops"
+      },
+      {
+        "name": "go"
+      },
+      {
+        "name": "infrastructure-as-code"
+      },
+      {
+        "name": "ssh"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/porter"
+  },
+  {
+    "createdAt": "2025-08-16T07:59:48Z",
+    "description": "Economy add on for WoW",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": true,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": null,
+    "name": "economy-guardian",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-08-15T01:01:51Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/economy-guardian"
+  },
+  {
+    "createdAt": "2026-08-14T17:03:36Z",
+    "description": "Awesome Node.js Security resources",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": null,
+    "name": "awesome-nodejs-security",
+    "primaryLanguage": null,
+    "pushedAt": "2026-08-14T17:04:57Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/awesome-nodejs-security"
+  },
+  {
+    "createdAt": "2026-06-07T15:25:36Z",
+    "description": "A rust library to manage chess move generation",
+    "forkCount": 0,
+    "homepageUrl": "https://jordanbray.github.io/chess/",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "chess",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-08-04T03:58:29Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/chess"
+  },
+  {
+    "createdAt": "2026-07-31T11:35:04Z",
+    "description": "Official repo for spec & SDK of MCP Apps protocol - standard for UIs embedded AI chatbots, served by MCP servers",
+    "forkCount": 0,
+    "homepageUrl": "https://apps.extensions.modelcontextprotocol.io/",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "other",
+      "name": "Other",
+      "nickname": ""
+    },
+    "name": "ext-apps",
+    "primaryLanguage": {
+      "name": "TypeScript"
+    },
+    "pushedAt": "2026-07-31T11:35:58Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/ext-apps"
+  },
+  {
+    "createdAt": "2026-07-27T09:08:57Z",
+    "description": "pnpm's website",
+    "forkCount": 0,
+    "homepageUrl": "https://pnpm.io",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "pnpm.io",
+    "primaryLanguage": {
+      "name": "JavaScript"
+    },
+    "pushedAt": "2026-07-27T09:21:30Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/pnpm.io"
+  },
+  {
+    "createdAt": "2026-07-19T12:36:45Z",
+    "description": "Curated list of AI-powered developer tools.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": null,
+    "name": "awesome-ai-devtools",
+    "primaryLanguage": null,
+    "pushedAt": "2026-07-19T12:37:43Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/awesome-ai-devtools"
+  },
+  {
+    "createdAt": "2026-06-11T15:27:12Z",
+    "description": "PennyLane is an open-source quantum software platform for quantum computing, quantum machine learning, and quantum chemistry. Create meaningful quantum algorithms, from inspiration to implementation.",
+    "forkCount": 0,
+    "homepageUrl": "https://pennylane.ai",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "nickname": ""
+    },
+    "name": "pennylane",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-06-11T15:28:10Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/pennylane"
+  },
+  {
+    "createdAt": "2026-06-07T11:16:21Z",
+    "description": "ComfyUI-42lux-Hildegard-Refiner  Tile-based refinement nodes for ComfyUI, built around the Hildegard-Refiner reference-latent scheme. Designed for FLUX.2 Klein.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "nickname": "GNU GPLv3"
+    },
+    "name": "ComfyUI-42lux-Hildegard-Refiner",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-06-10T12:28:19Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/ComfyUI-42lux-Hildegard-Refiner"
+  },
+  {
+    "createdAt": "2026-06-09T12:47:22Z",
+    "description": "\u26a1 TypeScript integration NeoVim deserves \u26a1",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "typescript-tools.nvim",
+    "primaryLanguage": {
+      "name": "Lua"
+    },
+    "pushedAt": "2026-06-09T12:54:33Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/typescript-tools.nvim"
+  },
+  {
+    "createdAt": "2026-06-07T15:06:27Z",
+    "description": "A chess library for Python, with move generation and validation, PGN parsing and writing, Polyglot opening book reading, Gaviota tablebase probing, Syzygy tablebase probing, and UCI/XBoard engine communication",
+    "forkCount": 0,
+    "homepageUrl": "https://python-chess.readthedocs.io/en/latest/",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "nickname": "GNU GPLv3"
+    },
+    "name": "python-chess",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-06-07T15:06:30Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/python-chess"
+  },
+  {
+    "createdAt": "2026-05-20T13:32:49Z",
+    "description": "\ud83c\udf7f A collection of QoL plugins for Neovim",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "nickname": ""
+    },
+    "name": "snacks.nvim",
+    "primaryLanguage": {
+      "name": "Lua"
+    },
+    "pushedAt": "2026-06-07T03:31:04Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/snacks.nvim"
+  },
+  {
+    "createdAt": "2026-05-24T04:51:44Z",
+    "description": "Neovim plugin for a code outline window",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "aerial.nvim",
+    "primaryLanguage": {
+      "name": "Lua"
+    },
+    "pushedAt": "2026-06-07T02:57:26Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/aerial.nvim"
+  },
+  {
+    "createdAt": "2026-06-06T11:38:12Z",
+    "description": "Excellent low-level FBX parser for Rust",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "nickname": ""
+    },
+    "name": "fbxcel",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-06-06T11:38:15Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/fbxcel"
+  },
+  {
+    "createdAt": "2026-06-06T08:29:33Z",
+    "description": "Various custom nodes for ComfyUI",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "nickname": "GNU GPLv3"
+    },
+    "name": "ComfyUI-KJNodes",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-06-06T08:30:08Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/ComfyUI-KJNodes"
+  },
+  {
+    "createdAt": "2026-05-24T05:33:48Z",
+    "description": "Fullstack app framework for web, desktop, and mobile.",
+    "forkCount": 0,
+    "homepageUrl": "https://dioxuslabs.com",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "apache-2.0",
+      "name": "Apache License 2.0",
+      "nickname": ""
+    },
+    "name": "dioxus",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-05-24T05:33:55Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/dioxus"
+  },
+  {
+    "createdAt": "2026-05-22T13:06:39Z",
+    "description": "A modern alternative to ls",
+    "forkCount": 0,
+    "homepageUrl": "https://eza.rocks",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "eupl-1.2",
+      "name": "European Union Public License 1.2",
+      "nickname": ""
+    },
+    "name": "eza",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-05-22T13:16:20Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/eza"
+  },
+  {
+    "createdAt": "2026-05-20T16:24:38Z",
+    "description": "Neovim file explorer: edit your filesystem like a buffer",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "oil.nvim",
+    "primaryLanguage": {
+      "name": "Lua"
+    },
+    "pushedAt": "2026-05-20T16:24:50Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/oil.nvim"
+  },
+  {
+    "createdAt": "2026-05-17T01:20:47Z",
+    "description": "https://wavespeed.ai/ [WIP] The all in one inference optimization solution for ComfyUI, universal, flexible, and fast.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "Comfy-WaveSpeed",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-05-17T01:22:08Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/Comfy-WaveSpeed"
+  },
+  {
+    "createdAt": "2026-05-12T13:40:08Z",
+    "description": "Browser-based static-analysis safety check for ComfyUI custom nodes. Paste a GitHub URL, get a risk report before you pip install.",
+    "forkCount": 0,
+    "homepageUrl": "https://booyaka101.github.io/comfyui-node-safety-check/",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "comfyui-node-safety-check",
+    "primaryLanguage": {
+      "name": "HTML"
+    },
+    "pushedAt": "2026-05-12T14:25:52Z",
+    "repositoryTopics": [
+      {
+        "name": "browser-tool"
+      },
+      {
+        "name": "comfyui"
+      },
+      {
+        "name": "custom-nodes"
+      },
+      {
+        "name": "security"
+      },
+      {
+        "name": "stable-diffusion"
+      },
+      {
+        "name": "static-analysis"
+      },
+      {
+        "name": "supply-chain-security"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/comfyui-node-safety-check"
+  },
+  {
+    "createdAt": "2026-05-12T14:02:02Z",
+    "description": "Static test fixtures for the comfyui-node-safety-check scanner. NOT a real ComfyUI node \u2014 do not install. Mirrors documented attack patterns with inert placeholders.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": true,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "comfyui-node-safety-test-fixtures",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-05-12T14:02:06Z",
+    "repositoryTopics": [
+      {
+        "name": "comfyui"
+      },
+      {
+        "name": "security"
+      },
+      {
+        "name": "static-analysis"
+      },
+      {
+        "name": "supply-chain-security"
+      },
+      {
+        "name": "test-fixtures"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/comfyui-node-safety-test-fixtures"
+  },
+  {
+    "createdAt": "2026-05-12T11:45:08Z",
+    "description": "Browser-based recovery tool for ComfyUI workflows embedded in MP4/MOV/WebM/MKV by VideoHelperSuite. Runs entirely client-side.",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": true,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "comfyui-workflow-rescue",
+    "primaryLanguage": {
+      "name": "HTML"
+    },
+    "pushedAt": "2026-05-12T12:38:58Z",
+    "repositoryTopics": [
+      {
+        "name": "browser-tool"
+      },
+      {
+        "name": "client-side"
+      },
+      {
+        "name": "comfyui"
+      },
+      {
+        "name": "metadata"
+      },
+      {
+        "name": "recovery"
+      },
+      {
+        "name": "stable-diffusion"
+      },
+      {
+        "name": "video-metadata"
+      },
+      {
+        "name": "workflow"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/comfyui-workflow-rescue"
+  },
+  {
+    "createdAt": "2026-05-04T18:40:05Z",
+    "description": "This custom_node for ComfyUI adds one-click \"Virtual VRAM\" for any UNet and CLIP loader as well MultiGPU integration in WanVideoWrapper, managing the offload/Block Swap of layers to DRAM *or* VRAM to maximize the latent space of your card. Also includes nodes for directly loading entire components (UNet, CLIP, VAE) onto the device you choose",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "nickname": "GNU GPLv3"
+    },
+    "name": "ComfyUI-MultiGPU",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-05-10T05:57:29Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/ComfyUI-MultiGPU"
+  },
+  {
+    "createdAt": "2026-05-10T03:03:09Z",
+    "description": "a structural diff that understands syntax \ud83d\udfe5\ud83d\udfe9",
+    "forkCount": 0,
+    "homepageUrl": "https://difftastic.wilfred.me.uk/",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mit",
+      "name": "MIT License",
+      "nickname": ""
+    },
+    "name": "difftastic",
+    "primaryLanguage": {
+      "name": "Rust"
+    },
+    "pushedAt": "2026-05-10T03:03:46Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/difftastic"
+  },
+  {
+    "createdAt": "2026-05-02T08:17:41Z",
+    "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.",
+    "forkCount": 0,
+    "homepageUrl": "https://www.comfy.org/",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "gpl-3.0",
+      "name": "GNU General Public License v3.0",
+      "nickname": "GNU GPLv3"
+    },
+    "name": "ComfyUI",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-05-10T00:48:13Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/ComfyUI"
+  },
+  {
+    "createdAt": "2026-05-04T01:36:43Z",
+    "description": "Short of Dialog + GO. Library for building VOIP solutions in GO",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "mpl-2.0",
+      "name": "Mozilla Public License 2.0",
+      "nickname": ""
+    },
+    "name": "diago",
+    "primaryLanguage": {
+      "name": "Go"
+    },
+    "pushedAt": "2026-05-04T01:37:03Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/diago"
+  },
+  {
+    "createdAt": "2026-04-30T18:30:54Z",
+    "description": "",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": true,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "other",
+      "name": "Other",
+      "nickname": ""
+    },
+    "name": "RES4LYF",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2026-04-30T18:34:16Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/RES4LYF"
+  },
+  {
+    "createdAt": "2026-04-15T10:37:11Z",
+    "description": "Junk seller addon for WoW Ascension (3.3.5) - Auto-sell grays, mark custom junk, Bagnon coin overlay, AdiBags integration",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": null,
+    "name": "Scrap",
+    "primaryLanguage": {
+      "name": "Lua"
+    },
+    "pushedAt": "2026-04-15T13:49:32Z",
+    "repositoryTopics": [
+      {
+        "name": "adibags"
+      },
+      {
+        "name": "ascension"
+      },
+      {
+        "name": "bagnon"
+      },
+      {
+        "name": "inventory"
+      },
+      {
+        "name": "lua"
+      },
+      {
+        "name": "world-of-warcraft"
+      },
+      {
+        "name": "wotlk"
+      },
+      {
+        "name": "wow"
+      },
+      {
+        "name": "wow-addon"
+      }
+    ],
+    "stargazerCount": 1,
+    "url": "https://github.com/Booyaka101/Scrap"
+  },
+  {
+    "createdAt": "2026-04-15T10:36:54Z",
+    "description": "Crowd control, silence, and interrupt tracker for WoW Ascension (3.3.5)",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": null,
+    "name": "CCTracker",
+    "primaryLanguage": {
+      "name": "Lua"
+    },
+    "pushedAt": "2026-04-15T13:49:25Z",
+    "repositoryTopics": [
+      {
+        "name": "ascension"
+      },
+      {
+        "name": "crowd-control"
+      },
+      {
+        "name": "lua"
+      },
+      {
+        "name": "pvp"
+      },
+      {
+        "name": "world-of-warcraft"
+      },
+      {
+        "name": "wotlk"
+      },
+      {
+        "name": "wow"
+      },
+      {
+        "name": "wow-addon"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/CCTracker"
+  },
+  {
+    "createdAt": "2011-09-25T22:13:16Z",
+    "description": "Displays a message on the players first login",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": true,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": null,
+    "name": "FirstLogin",
+    "primaryLanguage": {
+      "name": "Java"
+    },
+    "pushedAt": "2026-02-02T16:37:59Z",
+    "repositoryTopics": [
+      {
+        "name": "bukkit"
+      },
+      {
+        "name": "java"
+      },
+      {
+        "name": "minecraft"
+      },
+      {
+        "name": "minecraft-plugin"
+      },
+      {
+        "name": "spigot"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/FirstLogin"
+  },
+  {
+    "createdAt": "2025-10-05T16:09:54Z",
+    "description": "",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": false,
+    "isFork": false,
+    "isPrivate": true,
+    "licenseInfo": null,
+    "name": "gamerhub-pro-bot",
+    "primaryLanguage": {
+      "name": "Python"
+    },
+    "pushedAt": "2025-10-05T16:10:10Z",
+    "repositoryTopics": null,
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/gamerhub-pro-bot"
+  },
+  {
+    "createdAt": "2025-08-11T12:41:56Z",
+    "description": "A comprehensive minecraft plugin for jobs and business related events",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": true,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": null,
+    "name": "dynamic-jobs-economy",
+    "primaryLanguage": {
+      "name": "Java"
+    },
+    "pushedAt": "2025-08-22T15:37:59Z",
+    "repositoryTopics": [
+      {
+        "name": "bukkit"
+      },
+      {
+        "name": "economy"
+      },
+      {
+        "name": "java"
+      },
+      {
+        "name": "jobs"
+      },
+      {
+        "name": "minecraft"
+      },
+      {
+        "name": "minecraft-plugin"
+      },
+      {
+        "name": "spigot"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/dynamic-jobs-economy"
+  },
+  {
+    "createdAt": "2025-08-19T15:46:31Z",
+    "description": "WP Schema Automator adds FAQ, HowTo, and Product schema JSON-LD with per-post controls and bulk tools",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": true,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": null,
+    "name": "wp-schema-automator",
+    "primaryLanguage": {
+      "name": "PHP"
+    },
+    "pushedAt": "2025-08-19T16:02:39Z",
+    "repositoryTopics": [
+      {
+        "name": "json-ld"
+      },
+      {
+        "name": "php"
+      },
+      {
+        "name": "schema-org"
+      },
+      {
+        "name": "seo"
+      },
+      {
+        "name": "structured-data"
+      },
+      {
+        "name": "wordpress"
+      },
+      {
+        "name": "wordpress-plugin"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/wp-schema-automator"
+  },
+  {
+    "createdAt": "2021-08-02T12:22:20Z",
+    "description": "Revamp of my previous plugin",
+    "forkCount": 0,
+    "homepageUrl": "",
+    "isArchived": true,
+    "isFork": false,
+    "isPrivate": false,
+    "licenseInfo": {
+      "key": "cc0-1.0",
+      "name": "Creative Commons Zero v1.0 Universal",
+      "nickname": ""
+    },
+    "name": "FirstLoginV2",
+    "primaryLanguage": {
+      "name": "Java"
+    },
+    "pushedAt": "2021-08-02T12:22:21Z",
+    "repositoryTopics": [
+      {
+        "name": "bukkit"
+      },
+      {
+        "name": "java"
+      },
+      {
+        "name": "minecraft"
+      },
+      {
+        "name": "minecraft-plugin"
+      },
+      {
+        "name": "spigot"
+      }
+    ],
+    "stargazerCount": 0,
+    "url": "https://github.com/Booyaka101/FirstLoginV2"
+  }
+]
